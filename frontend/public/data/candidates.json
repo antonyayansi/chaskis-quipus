@@ -1,0 +1,6488 @@
+{
+  "QU0386": {
+    "meta": {
+      "quipu_id": "QU0386",
+      "alias": "UR162",
+      "museum": "Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",
+      "provenance": "Valle de Ica Hacienda Callango Ocucaje",
+      "okr_ids": "[\"KH0402\"]",
+      "image_url": "https://www.khipufieldguide.com/sketchbook/khipus/KH0402/images/khipu/KH0402.jpg"
+    },
+    "cords": [
+      {
+        "cord_id": "okr:cord:3035009",
+        "recorded_order": 1,
+        "total_value": 30,
+        "color_pattern": "HB:W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1013869,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "okr:cord:3035010",
+        "recorded_order": 2,
+        "total_value": null,
+        "color_pattern": "AB:W",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1013869,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "okr:cord:3035011",
+        "recorded_order": 3,
+        "total_value": null,
+        "color_pattern": "AB:W",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1013869,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "okr:cord:3035012",
+        "recorded_order": 4,
+        "total_value": 230,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1013869,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "okr:cord:3035013",
+        "recorded_order": 5,
+        "total_value": 800,
+        "color_pattern": "AB:W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1013870,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3035014",
+        "recorded_order": 6,
+        "total_value": 500,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1013870,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3035015",
+        "recorded_order": 7,
+        "total_value": 2000,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1013870,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3035016",
+        "recorded_order": 8,
+        "total_value": 500,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1013870,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3035017",
+        "recorded_order": 9,
+        "total_value": 1830,
+        "color_pattern": "HB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1013871,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3035018",
+        "recorded_order": 10,
+        "total_value": 670,
+        "color_pattern": "G",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1013871,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3035019",
+        "recorded_order": 11,
+        "total_value": 4100,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1013871,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3035020",
+        "recorded_order": 12,
+        "total_value": null,
+        "color_pattern": "W",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1013871,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3035021",
+        "recorded_order": 13,
+        "total_value": 9980,
+        "color_pattern": "KB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1013871,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3035022",
+        "recorded_order": 14,
+        "total_value": 1500,
+        "color_pattern": "HB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1013872,
+        "group_spacing_cm": 6.5
+      },
+      {
+        "cord_id": "okr:cord:3035023",
+        "recorded_order": 15,
+        "total_value": 3360,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1013872,
+        "group_spacing_cm": 6.5
+      },
+      {
+        "cord_id": "okr:cord:3035024",
+        "recorded_order": 16,
+        "total_value": 2410,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1013872,
+        "group_spacing_cm": 6.5
+      },
+      {
+        "cord_id": "okr:cord:3035025",
+        "recorded_order": 17,
+        "total_value": 500,
+        "color_pattern": "LK",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1013872,
+        "group_spacing_cm": 6.5
+      }
+    ],
+    "assessment": {
+      "quipu_id": "QU0386",
+      "alias": "UR162",
+      "museum": "Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",
+      "n_l1": 17,
+      "n_usable": 14,
+      "block_share": 0.6,
+      "relation_score": 0.25,
+      "genre_score": 0.6173,
+      "adjusted": 0.4985,
+      "block_detail": [
+        {
+          "block": "estatal",
+          "values": [
+            800,
+            700,
+            1500,
+            500,
+            2000
+          ],
+          "found": [
+            500,
+            800,
+            1500,
+            2000
+          ],
+          "missing": [
+            700
+          ],
+          "share": 0.8
+        },
+        {
+          "block": "local",
+          "values": [
+            800,
+            580,
+            1380,
+            500,
+            1880
+          ],
+          "found": [
+            500,
+            800
+          ],
+          "missing": [
+            580,
+            1380,
+            1880
+          ],
+          "share": 0.4
+        }
+      ],
+      "relations": {
+        "hit_count": 1,
+        "hit_total": 4,
+        "score": 0.25,
+        "hits": [
+          {
+            "block": "estatal",
+            "operands": [
+              1500,
+              500
+            ],
+            "result": 2000,
+            "span_ok": true
+          }
+        ]
+      },
+      "top_partition": {
+        "cut_after_order": 11,
+        "cut_index": 10,
+        "a_sum": 10660,
+        "b_sum": 17750,
+        "a_n": 9,
+        "b_n": 5,
+        "ratio": 0.6006,
+        "score": 0.40598084507042254
+      },
+      "present_block_values": [
+        500,
+        500,
+        800,
+        800,
+        1500,
+        2000
+      ],
+      "features": [
+        {
+          "name": "dual_block",
+          "score": 0.40598084507042254,
+          "weight": 0.3,
+          "evidence": {
+            "evaluated": true,
+            "best_partition": {
+              "cut_after_order": 11,
+              "cut_index": 10,
+              "a_sum": 10660,
+              "b_sum": 17750,
+              "a_n": 9,
+              "b_n": 5,
+              "ratio": 0.6006,
+              "score": 0.40598084507042254
+            },
+            "total_sum": 28410
+          }
+        },
+        {
+          "name": "paired_equals",
+          "score": 0.40816326530612246,
+          "weight": 0.15,
+          "evidence": {
+            "pair_count": 1,
+            "pairs": [
+              {
+                "orders": [
+                  6,
+                  8
+                ],
+                "value": 500,
+                "gap": true
+              }
+            ],
+            "density": 0.143
+          }
+        },
+        {
+          "name": "terminal_summaries",
+          "score": 1.0,
+          "weight": 0.15,
+          "evidence": {
+            "terminals": [
+              {
+                "order": 16,
+                "value": 2410,
+                "role": "tail"
+              },
+              {
+                "order": 11,
+                "value": 4100,
+                "role": "end_of_A"
+              }
+            ],
+            "near_scale_terminals": 2,
+            "median": 1500
+          }
+        },
+        {
+          "name": "color_contrast_series",
+          "score": 0.36666666666666675,
+          "weight": 0.1,
+          "evidence": {
+            "series_of_three": 0,
+            "verification": "interpretation",
+            "note": "Colores del modelo QU1001 son asignación analítica; la fuente colonial no los registra.",
+            "a_colors": [
+              "AB",
+              "AB:W",
+              "G",
+              "HB",
+              "HB:W",
+              "MB"
+            ],
+            "b_colors": [
+              "AB",
+              "HB",
+              "KB",
+              "LK",
+              "MB",
+              "W"
+            ],
+            "jaccard": 0.333
+          }
+        },
+        {
+          "name": "hierarchical_subtotals",
+          "score": 1.0,
+          "weight": 0.15,
+          "evidence": {
+            "matches": [
+              {
+                "orders": [
+                  5,
+                  7
+                ],
+                "sum": 3300,
+                "target": 3304.6,
+                "frac": 0.31,
+                "prox": 0.995,
+                "block": "A"
+              },
+              {
+                "orders": [
+                  7,
+                  9
+                ],
+                "sum": 4330,
+                "target": 4264.0,
+                "frac": 0.4,
+                "prox": 0.948,
+                "block": "A"
+              },
+              {
+                "orders": [
+                  5,
+                  8
+                ],
+                "sum": 3800,
+                "target": 3731.0,
+                "frac": 0.35,
+                "prox": 0.938,
+                "block": "A"
+              },
+              {
+                "orders": [
+                  15,
+                  17
+                ],
+                "sum": 6270,
+                "target": 6212.5,
+                "frac": 0.35,
+                "prox": 0.969,
+                "block": "B"
+              },
+              {
+                "orders": [
+                  14,
+                  17
+                ],
+                "sum": 7770,
+                "target": 7632.5,
+                "frac": 0.43,
+                "prox": 0.94,
+                "block": "B"
+              },
+              {
+                "orders": [
+                  14,
+                  16
+                ],
+                "sum": 7270,
+                "target": 7100.0,
+                "frac": 0.4,
+                "prox": 0.92,
+                "block": "B"
+              }
+            ],
+            "match_count": 6
+          }
+        },
+        {
+          "name": "spacing_break",
+          "score": 0.75,
+          "weight": 0.08,
+          "evidence": {
+            "n_groups_with_spacing": 4,
+            "spacings": [
+              {
+                "order": 1,
+                "spacing_cm": 2.0,
+                "group_id": 1013869
+              },
+              {
+                "order": 5,
+                "spacing_cm": 1.0,
+                "group_id": 1013870
+              },
+              {
+                "order": 9,
+                "spacing_cm": 1.5,
+                "group_id": 1013871
+              },
+              {
+                "order": 14,
+                "spacing_cm": 6.5,
+                "group_id": 1013872
+              }
+            ],
+            "source": "bases2026 / exposición modelo Huánuco (corte espacial entre bloques)",
+            "verification": "interpretation",
+            "median_positive_cm": 2.0,
+            "max_spacing_cm": 6.5,
+            "max_over_median": 3.25,
+            "near_partition_cut": false
+          }
+        },
+        {
+          "name": "completeness",
+          "score": 0.783726567550097,
+          "weight": 0.08,
+          "evidence": {
+            "n_l1": 17,
+            "n_usable": 14,
+            "n_color_complete": 17
+          }
+        },
+        {
+          "name": "admin_scale",
+          "score": 0.45960030741954483,
+          "weight": 0.12,
+          "evidence": {
+            "total": 28410,
+            "target": 3880
+          }
+        }
+      ],
+      "notes": [
+        "3 cuerdas L1 sin valor usable (NULL≠0); no entran en sumas.",
+        "Mejor partición tras orden 11: A=10660 / B=17750 (ratio 0.6006)."
+      ],
+      "specificity_p": 0.005,
+      "specificity_significant": true,
+      "decoy_mean_share": 0.0035,
+      "order_perm_p": 0.5075,
+      "order_perm_significant": false,
+      "total_score": 0.4985
+    }
+  },
+  "QU0458": {
+    "meta": {
+      "quipu_id": "QU0458",
+      "alias": "UR237",
+      "museum": "Ethnologisches Museum, Berlin, Germany",
+      "provenance": null,
+      "okr_ids": "[\"KH0473\"]",
+      "image_url": "https://www.khipufieldguide.com/sketchbook/khipus/KH0473/images/khipu/KH0473.jpg"
+    },
+    "cords": [
+      {
+        "cord_id": "okr:cord:3048752",
+        "recorded_order": 1,
+        "total_value": 9,
+        "color_pattern": null,
+        "value_status": "available",
+        "color_status": "absent",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1018324,
+        "group_spacing_cm": 3.5
+      },
+      {
+        "cord_id": "okr:cord:3048753",
+        "recorded_order": 2,
+        "total_value": 80,
+        "color_pattern": null,
+        "value_status": "available",
+        "color_status": "absent",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1018325,
+        "group_spacing_cm": 3.5
+      },
+      {
+        "cord_id": "okr:cord:3048754",
+        "recorded_order": 3,
+        "total_value": 500,
+        "color_pattern": null,
+        "value_status": "available",
+        "color_status": "absent",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1018326,
+        "group_spacing_cm": 18.5
+      },
+      {
+        "cord_id": "okr:cord:3048755",
+        "recorded_order": 4,
+        "total_value": 10,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1018327,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3048756",
+        "recorded_order": 5,
+        "total_value": 10,
+        "color_pattern": "MB:AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1018328,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3048757",
+        "recorded_order": 6,
+        "total_value": 10,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1018329,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3048758",
+        "recorded_order": 7,
+        "total_value": 18,
+        "color_pattern": "KB:MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1018329,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3048759",
+        "recorded_order": 8,
+        "total_value": 65,
+        "color_pattern": "GG:YB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1018330,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "okr:cord:3048760",
+        "recorded_order": 9,
+        "total_value": 30,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1018330,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "okr:cord:3048761",
+        "recorded_order": 10,
+        "total_value": 10,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1018330,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "okr:cord:3048762",
+        "recorded_order": 11,
+        "total_value": 131,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1018330,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "okr:cord:3048763",
+        "recorded_order": 12,
+        "total_value": 207,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1018330,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "okr:cord:3048764",
+        "recorded_order": 13,
+        "total_value": null,
+        "color_pattern": null,
+        "value_status": "no_knots",
+        "color_status": "absent",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1018331,
+        "group_spacing_cm": 0.0
+      },
+      {
+        "cord_id": "okr:cord:3048765",
+        "recorded_order": 14,
+        "total_value": 210,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1018332,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3048766",
+        "recorded_order": 15,
+        "total_value": 215,
+        "color_pattern": "MB:AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1018332,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3048767",
+        "recorded_order": 16,
+        "total_value": 105,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1018332,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3048768",
+        "recorded_order": 17,
+        "total_value": 101,
+        "color_pattern": "HB:RL",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1018332,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3048769",
+        "recorded_order": 18,
+        "total_value": 6,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1018332,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3048770",
+        "recorded_order": 19,
+        "total_value": 34,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1018333,
+        "group_spacing_cm": 5.5
+      },
+      {
+        "cord_id": "okr:cord:3048771",
+        "recorded_order": 20,
+        "total_value": null,
+        "color_pattern": "MB",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1018333,
+        "group_spacing_cm": 5.5
+      },
+      {
+        "cord_id": "okr:cord:3048772",
+        "recorded_order": 21,
+        "total_value": 40,
+        "color_pattern": "HB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1018334,
+        "group_spacing_cm": 3.5
+      },
+      {
+        "cord_id": "okr:cord:3048773",
+        "recorded_order": 22,
+        "total_value": 40,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1018334,
+        "group_spacing_cm": 3.5
+      },
+      {
+        "cord_id": "okr:cord:3048774",
+        "recorded_order": 23,
+        "total_value": 800,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1018334,
+        "group_spacing_cm": 3.5
+      },
+      {
+        "cord_id": "okr:cord:3048775",
+        "recorded_order": 24,
+        "total_value": 66,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1018335,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "okr:cord:3048776",
+        "recorded_order": 25,
+        "total_value": 57,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1018335,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "okr:cord:3048777",
+        "recorded_order": 26,
+        "total_value": 28,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1018335,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "okr:cord:3048778",
+        "recorded_order": 27,
+        "total_value": null,
+        "color_pattern": "AB",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1018335,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "okr:cord:3048779",
+        "recorded_order": 28,
+        "total_value": null,
+        "color_pattern": "AB",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1018335,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "okr:cord:3048780",
+        "recorded_order": 29,
+        "total_value": 40,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1018336,
+        "group_spacing_cm": 64.0
+      },
+      {
+        "cord_id": "okr:cord:3048781",
+        "recorded_order": 30,
+        "total_value": 30,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1018336,
+        "group_spacing_cm": 64.0
+      }
+    ],
+    "assessment": {
+      "quipu_id": "QU0458",
+      "alias": "UR237",
+      "museum": "Ethnologisches Museum, Berlin, Germany",
+      "n_l1": 30,
+      "n_usable": 26,
+      "block_share": 0.4,
+      "relation_score": 0.0,
+      "genre_score": 0.8078,
+      "adjusted": 0.3616,
+      "block_detail": [
+        {
+          "block": "estatal",
+          "values": [
+            800,
+            700,
+            1500,
+            500,
+            2000
+          ],
+          "found": [
+            500,
+            800
+          ],
+          "missing": [
+            700,
+            1500,
+            2000
+          ],
+          "share": 0.4
+        },
+        {
+          "block": "local",
+          "values": [
+            800,
+            580,
+            1380,
+            500,
+            1880
+          ],
+          "found": [
+            500,
+            800
+          ],
+          "missing": [
+            580,
+            1380,
+            1880
+          ],
+          "share": 0.4
+        }
+      ],
+      "relations": {
+        "hit_count": 0,
+        "hit_total": 4,
+        "score": 0.0,
+        "hits": []
+      },
+      "top_partition": {
+        "cut_after_order": 15,
+        "cut_index": 14,
+        "a_sum": 1505,
+        "b_sum": 1347,
+        "a_n": 14,
+        "b_n": 12,
+        "ratio": 1.1173,
+        "score": 0.8668631158549516
+      },
+      "present_block_values": [
+        500,
+        500,
+        800,
+        800
+      ],
+      "features": [
+        {
+          "name": "dual_block",
+          "score": 0.8668631158549516,
+          "weight": 0.3,
+          "evidence": {
+            "evaluated": true,
+            "best_partition": {
+              "cut_after_order": 15,
+              "cut_index": 14,
+              "a_sum": 1505,
+              "b_sum": 1347,
+              "a_n": 14,
+              "b_n": 12,
+              "ratio": 1.1173,
+              "score": 0.8668631158549516
+            },
+            "total_sum": 2852
+          }
+        },
+        {
+          "name": "paired_equals",
+          "score": 0.6593406593406594,
+          "weight": 0.15,
+          "evidence": {
+            "pair_count": 3,
+            "pairs": [
+              {
+                "orders": [
+                  4,
+                  5
+                ],
+                "value": 10
+              },
+              {
+                "orders": [
+                  5,
+                  6
+                ],
+                "value": 10
+              },
+              {
+                "orders": [
+                  21,
+                  22
+                ],
+                "value": 40
+              }
+            ],
+            "density": 0.231
+          }
+        },
+        {
+          "name": "terminal_summaries",
+          "score": 0.4,
+          "weight": 0.15,
+          "evidence": {
+            "terminals": [
+              {
+                "order": 15,
+                "value": 215,
+                "role": "end_of_A"
+              }
+            ],
+            "near_scale_terminals": 0,
+            "median": 40
+          }
+        },
+        {
+          "name": "color_contrast_series",
+          "score": 0.8625,
+          "weight": 0.1,
+          "evidence": {
+            "series_of_three": 2,
+            "verification": "interpretation",
+            "note": "Colores del modelo QU1001 son asignación analítica; la fuente colonial no los registra.",
+            "a_colors": [
+              "AB",
+              "GG:YB",
+              "KB:MB",
+              "MB",
+              "MB:AB"
+            ],
+            "b_colors": [
+              "AB",
+              "HB",
+              "HB:RL",
+              "MB",
+              "W"
+            ],
+            "jaccard": 0.25
+          }
+        },
+        {
+          "name": "hierarchical_subtotals",
+          "score": 1.0,
+          "weight": 0.15,
+          "evidence": {
+            "matches": [
+              {
+                "orders": [
+                  2,
+                  5
+                ],
+                "sum": 600,
+                "target": 602.0,
+                "frac": 0.4,
+                "prox": 0.989,
+                "block": "A"
+              },
+              {
+                "orders": [
+                  9,
+                  12
+                ],
+                "sum": 378,
+                "target": 376.2,
+                "frac": 0.25,
+                "prox": 0.984,
+                "block": "A"
+              },
+              {
+                "orders": [
+                  1,
+                  4
+                ],
+                "sum": 599,
+                "target": 602.0,
+                "frac": 0.4,
+                "prox": 0.983,
+                "block": "A"
+              },
+              {
+                "orders": [
+                  16,
+                  22
+                ],
+                "sum": 326,
+                "target": 336.8,
+                "frac": 0.25,
+                "prox": 0.894,
+                "block": "B"
+              }
+            ],
+            "match_count": 4
+          }
+        },
+        {
+          "name": "spacing_break",
+          "score": 1.0,
+          "weight": 0.08,
+          "evidence": {
+            "n_groups_with_spacing": 13,
+            "spacings": [
+              {
+                "order": 1,
+                "spacing_cm": 3.5,
+                "group_id": 1018324
+              },
+              {
+                "order": 2,
+                "spacing_cm": 3.5,
+                "group_id": 1018325
+              },
+              {
+                "order": 3,
+                "spacing_cm": 18.5,
+                "group_id": 1018326
+              },
+              {
+                "order": 4,
+                "spacing_cm": 0.5,
+                "group_id": 1018327
+              },
+              {
+                "order": 5,
+                "spacing_cm": 0.5,
+                "group_id": 1018328
+              },
+              {
+                "order": 6,
+                "spacing_cm": 0.5,
+                "group_id": 1018329
+              },
+              {
+                "order": 8,
+                "spacing_cm": 2.0,
+                "group_id": 1018330
+              },
+              {
+                "order": 13,
+                "spacing_cm": 0.0,
+                "group_id": 1018331
+              },
+              {
+                "order": 14,
+                "spacing_cm": 0.5,
+                "group_id": 1018332
+              },
+              {
+                "order": 19,
+                "spacing_cm": 5.5,
+                "group_id": 1018333
+              },
+              {
+                "order": 21,
+                "spacing_cm": 3.5,
+                "group_id": 1018334
+              },
+              {
+                "order": 24,
+                "spacing_cm": 2.0,
+                "group_id": 1018335
+              }
+            ],
+            "source": "bases2026 / exposición modelo Huánuco (corte espacial entre bloques)",
+            "verification": "interpretation",
+            "median_positive_cm": 3.5,
+            "max_spacing_cm": 64.0,
+            "max_over_median": 18.286,
+            "near_partition_cut": false
+          }
+        },
+        {
+          "name": "completeness",
+          "score": 0.845054945054945,
+          "weight": 0.08,
+          "evidence": {
+            "n_l1": 30,
+            "n_usable": 26,
+            "n_color_complete": 26
+          }
+        },
+        {
+          "name": "admin_scale",
+          "score": 0.9164486222410129,
+          "weight": 0.12,
+          "evidence": {
+            "total": 2852,
+            "target": 3880
+          }
+        }
+      ],
+      "notes": [
+        "4 cuerdas L1 sin valor usable (NULL≠0); no entran en sumas.",
+        "Mejor partición tras orden 15: A=1505 / B=1347 (ratio 1.1173)."
+      ],
+      "specificity_p": 0.005,
+      "specificity_significant": true,
+      "decoy_mean_share": 0.0,
+      "order_perm_p": 0.0846,
+      "order_perm_significant": false,
+      "total_score": 0.3616
+    }
+  },
+  "QU0497": {
+    "meta": {
+      "quipu_id": "QU0497",
+      "alias": "UR274A",
+      "museum": "Complejo arqueológico Inkawasi, Cañete, Lima, Peru",
+      "provenance": "Incahuasi",
+      "okr_ids": "[\"KH0512\"]",
+      "image_url": "https://www.khipufieldguide.com/sketchbook/khipus/KH0512/images/khipu/KH0512.jpg"
+    },
+    "cords": [
+      {
+        "cord_id": "okr:cord:3055617",
+        "recorded_order": 1,
+        "total_value": 280,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019453,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3055618",
+        "recorded_order": 2,
+        "total_value": 30,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019453,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3055619",
+        "recorded_order": 3,
+        "total_value": null,
+        "color_pattern": "W",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019454,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "okr:cord:3055620",
+        "recorded_order": 4,
+        "total_value": null,
+        "color_pattern": "NB",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019454,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "okr:cord:3055621",
+        "recorded_order": 5,
+        "total_value": 30,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019454,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "okr:cord:3055622",
+        "recorded_order": 6,
+        "total_value": null,
+        "color_pattern": "KB",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019454,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "okr:cord:3055623",
+        "recorded_order": 7,
+        "total_value": 862,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019455,
+        "group_spacing_cm": 2.5
+      },
+      {
+        "cord_id": "okr:cord:3055624",
+        "recorded_order": 8,
+        "total_value": null,
+        "color_pattern": "NB",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019455,
+        "group_spacing_cm": 2.5
+      },
+      {
+        "cord_id": "okr:cord:3055625",
+        "recorded_order": 9,
+        "total_value": 30,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019455,
+        "group_spacing_cm": 2.5
+      },
+      {
+        "cord_id": "okr:cord:3055626",
+        "recorded_order": 10,
+        "total_value": null,
+        "color_pattern": "KB",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019455,
+        "group_spacing_cm": 2.5
+      },
+      {
+        "cord_id": "okr:cord:3055627",
+        "recorded_order": 11,
+        "total_value": 700,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019456,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3055628",
+        "recorded_order": 12,
+        "total_value": 30,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019456,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3055629",
+        "recorded_order": 13,
+        "total_value": null,
+        "color_pattern": "MB",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019456,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3055630",
+        "recorded_order": 14,
+        "total_value": null,
+        "color_pattern": null,
+        "value_status": "no_knots",
+        "color_status": "absent",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019457,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3055631",
+        "recorded_order": 15,
+        "total_value": 1020,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019458,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3055632",
+        "recorded_order": 16,
+        "total_value": 970,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019458,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3055633",
+        "recorded_order": 17,
+        "total_value": 30,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019458,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3055634",
+        "recorded_order": 18,
+        "total_value": null,
+        "color_pattern": null,
+        "value_status": "no_knots",
+        "color_status": "absent",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019459,
+        "group_spacing_cm": 0.0
+      },
+      {
+        "cord_id": "okr:cord:3055635",
+        "recorded_order": 19,
+        "total_value": 391,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019460,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "okr:cord:3055636",
+        "recorded_order": 20,
+        "total_value": null,
+        "color_pattern": "NB",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019460,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "okr:cord:3055637",
+        "recorded_order": 21,
+        "total_value": 30,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019460,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "okr:cord:3055638",
+        "recorded_order": 22,
+        "total_value": 891,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019461,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3055639",
+        "recorded_order": 23,
+        "total_value": null,
+        "color_pattern": "NB",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019461,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3055640",
+        "recorded_order": 24,
+        "total_value": 30,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019461,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3055641",
+        "recorded_order": 25,
+        "total_value": null,
+        "color_pattern": null,
+        "value_status": "no_knots",
+        "color_status": "absent",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019462,
+        "group_spacing_cm": 0.0
+      },
+      {
+        "cord_id": "okr:cord:3055642",
+        "recorded_order": 26,
+        "total_value": 490,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019463,
+        "group_spacing_cm": 3.5
+      },
+      {
+        "cord_id": "okr:cord:3055643",
+        "recorded_order": 27,
+        "total_value": null,
+        "color_pattern": "NB",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019463,
+        "group_spacing_cm": 3.5
+      },
+      {
+        "cord_id": "okr:cord:3055644",
+        "recorded_order": 28,
+        "total_value": 30,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019463,
+        "group_spacing_cm": 3.5
+      },
+      {
+        "cord_id": "okr:cord:3055645",
+        "recorded_order": 29,
+        "total_value": 772,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019464,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3055646",
+        "recorded_order": 30,
+        "total_value": null,
+        "color_pattern": "NB",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019464,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3055647",
+        "recorded_order": 31,
+        "total_value": 30,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019464,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3055648",
+        "recorded_order": 32,
+        "total_value": 453,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019465,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3055649",
+        "recorded_order": 33,
+        "total_value": null,
+        "color_pattern": "NB",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019465,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3055650",
+        "recorded_order": 34,
+        "total_value": 30,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019465,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3055651",
+        "recorded_order": 35,
+        "total_value": null,
+        "color_pattern": null,
+        "value_status": "no_knots",
+        "color_status": "absent",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019466,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3055652",
+        "recorded_order": 36,
+        "total_value": 448,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019467,
+        "group_spacing_cm": 2.5
+      },
+      {
+        "cord_id": "okr:cord:3055653",
+        "recorded_order": 37,
+        "total_value": null,
+        "color_pattern": "NB",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019467,
+        "group_spacing_cm": 2.5
+      },
+      {
+        "cord_id": "okr:cord:3055654",
+        "recorded_order": 38,
+        "total_value": 30,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019467,
+        "group_spacing_cm": 2.5
+      },
+      {
+        "cord_id": "okr:cord:3055655",
+        "recorded_order": 39,
+        "total_value": 607,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019468,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "okr:cord:3055656",
+        "recorded_order": 40,
+        "total_value": 563,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019468,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "okr:cord:3055657",
+        "recorded_order": 41,
+        "total_value": 30,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019468,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "okr:cord:3055658",
+        "recorded_order": 42,
+        "total_value": 448,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019469,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3055659",
+        "recorded_order": 43,
+        "total_value": 404,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019469,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3055660",
+        "recorded_order": 44,
+        "total_value": 30,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019469,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3055661",
+        "recorded_order": 45,
+        "total_value": 591,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019470,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "okr:cord:3055662",
+        "recorded_order": 46,
+        "total_value": 500,
+        "color_pattern": "NB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019470,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "okr:cord:3055663",
+        "recorded_order": 47,
+        "total_value": 30,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019470,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "okr:cord:3055664",
+        "recorded_order": 48,
+        "total_value": null,
+        "color_pattern": "KB",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019470,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "okr:cord:3055665",
+        "recorded_order": 49,
+        "total_value": 671,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019471,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3055666",
+        "recorded_order": 50,
+        "total_value": null,
+        "color_pattern": "NB",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019471,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3055667",
+        "recorded_order": 51,
+        "total_value": null,
+        "color_pattern": "MB",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019471,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3055668",
+        "recorded_order": 52,
+        "total_value": null,
+        "color_pattern": "W",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019472,
+        "group_spacing_cm": 4.0
+      },
+      {
+        "cord_id": "okr:cord:3055669",
+        "recorded_order": 53,
+        "total_value": null,
+        "color_pattern": "AB",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019472,
+        "group_spacing_cm": 4.0
+      },
+      {
+        "cord_id": "okr:cord:3055670",
+        "recorded_order": 54,
+        "total_value": null,
+        "color_pattern": "MB",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019473,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "okr:cord:3055671",
+        "recorded_order": 55,
+        "total_value": null,
+        "color_pattern": "LG",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019474,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3055672",
+        "recorded_order": 56,
+        "total_value": null,
+        "color_pattern": "0G",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019474,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3055673",
+        "recorded_order": 57,
+        "total_value": null,
+        "color_pattern": "LG",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019475,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3055674",
+        "recorded_order": 58,
+        "total_value": null,
+        "color_pattern": "MB",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019475,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3055675",
+        "recorded_order": 59,
+        "total_value": null,
+        "color_pattern": "0B",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019475,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3055676",
+        "recorded_order": 60,
+        "total_value": null,
+        "color_pattern": null,
+        "value_status": "no_knots",
+        "color_status": "absent",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019476,
+        "group_spacing_cm": 0.0
+      },
+      {
+        "cord_id": "okr:cord:3055677",
+        "recorded_order": 61,
+        "total_value": null,
+        "color_pattern": "LG",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019477,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3055678",
+        "recorded_order": 62,
+        "total_value": null,
+        "color_pattern": "MB",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019477,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3055679",
+        "recorded_order": 63,
+        "total_value": 30,
+        "color_pattern": "0B",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019477,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3055680",
+        "recorded_order": 64,
+        "total_value": 264,
+        "color_pattern": "LG",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019478,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3055681",
+        "recorded_order": 65,
+        "total_value": null,
+        "color_pattern": "0B",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019478,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3055682",
+        "recorded_order": 66,
+        "total_value": 30,
+        "color_pattern": "0B",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019478,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3055683",
+        "recorded_order": 67,
+        "total_value": 143,
+        "color_pattern": "LG",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019479,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3055684",
+        "recorded_order": 68,
+        "total_value": 113,
+        "color_pattern": "0B",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019479,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3055685",
+        "recorded_order": 69,
+        "total_value": 30,
+        "color_pattern": null,
+        "value_status": "available",
+        "color_status": "absent",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019479,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3055686",
+        "recorded_order": 70,
+        "total_value": null,
+        "color_pattern": "LG",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019480,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3055687",
+        "recorded_order": 71,
+        "total_value": null,
+        "color_pattern": "0B",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019480,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3055688",
+        "recorded_order": 72,
+        "total_value": null,
+        "color_pattern": "LG",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019480,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3055689",
+        "recorded_order": 73,
+        "total_value": null,
+        "color_pattern": "LG",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019481,
+        "group_spacing_cm": 12.0
+      },
+      {
+        "cord_id": "okr:cord:3055690",
+        "recorded_order": 74,
+        "total_value": 10,
+        "color_pattern": "0B",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019481,
+        "group_spacing_cm": 12.0
+      },
+      {
+        "cord_id": "okr:cord:3055691",
+        "recorded_order": 75,
+        "total_value": null,
+        "color_pattern": "0G",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019481,
+        "group_spacing_cm": 12.0
+      },
+      {
+        "cord_id": "okr:cord:3055692",
+        "recorded_order": 76,
+        "total_value": null,
+        "color_pattern": "LG",
+        "value_status": "invalid_contribution",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019482,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3055693",
+        "recorded_order": 77,
+        "total_value": null,
+        "color_pattern": "LG",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019482,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3055694",
+        "recorded_order": 78,
+        "total_value": 1,
+        "color_pattern": "0G",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019482,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3055695",
+        "recorded_order": 79,
+        "total_value": null,
+        "color_pattern": "0G",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019482,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3055696",
+        "recorded_order": 80,
+        "total_value": 20,
+        "color_pattern": "0G",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019482,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3055697",
+        "recorded_order": 81,
+        "total_value": 45,
+        "color_pattern": "0B",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019482,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3055698",
+        "recorded_order": 82,
+        "total_value": null,
+        "color_pattern": "0G",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019482,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3055699",
+        "recorded_order": 83,
+        "total_value": 1,
+        "color_pattern": "0G",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019482,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3055700",
+        "recorded_order": 84,
+        "total_value": null,
+        "color_pattern": "0B",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019482,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3055701",
+        "recorded_order": 85,
+        "total_value": null,
+        "color_pattern": "KB",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019482,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3055702",
+        "recorded_order": 86,
+        "total_value": 28,
+        "color_pattern": "0G",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019482,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3055703",
+        "recorded_order": 87,
+        "total_value": 49,
+        "color_pattern": "LG",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019482,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3055704",
+        "recorded_order": 88,
+        "total_value": 2,
+        "color_pattern": "0G",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019482,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3055705",
+        "recorded_order": 89,
+        "total_value": 64,
+        "color_pattern": "0G",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019483,
+        "group_spacing_cm": 21.5
+      },
+      {
+        "cord_id": "okr:cord:3055706",
+        "recorded_order": 90,
+        "total_value": null,
+        "color_pattern": "0G",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019483,
+        "group_spacing_cm": 21.5
+      },
+      {
+        "cord_id": "okr:cord:3055707",
+        "recorded_order": 91,
+        "total_value": 2,
+        "color_pattern": "0G",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019483,
+        "group_spacing_cm": 21.5
+      },
+      {
+        "cord_id": "okr:cord:3055708",
+        "recorded_order": 92,
+        "total_value": 22,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019483,
+        "group_spacing_cm": 21.5
+      },
+      {
+        "cord_id": "okr:cord:3055709",
+        "recorded_order": 93,
+        "total_value": null,
+        "color_pattern": "KB",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019483,
+        "group_spacing_cm": 21.5
+      },
+      {
+        "cord_id": "okr:cord:3055710",
+        "recorded_order": 1,
+        "total_value": null,
+        "color_pattern": "W",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 2,
+        "parent_cord_id": "okr:cord:3055642",
+        "okr_group_id": 1019484,
+        "group_spacing_cm": null
+      }
+    ],
+    "assessment": {
+      "quipu_id": "QU0497",
+      "alias": "UR274A",
+      "museum": "Complejo arqueológico Inkawasi, Cañete, Lima, Peru",
+      "n_l1": 93,
+      "n_usable": 49,
+      "block_share": 0.3,
+      "relation_score": 0.0,
+      "genre_score": 0.5886,
+      "adjusted": 0.2677,
+      "block_detail": [
+        {
+          "block": "estatal",
+          "values": [
+            800,
+            700,
+            1500,
+            500,
+            2000
+          ],
+          "found": [
+            500,
+            700
+          ],
+          "missing": [
+            800,
+            1500,
+            2000
+          ],
+          "share": 0.4
+        },
+        {
+          "block": "local",
+          "values": [
+            800,
+            580,
+            1380,
+            500,
+            1880
+          ],
+          "found": [
+            500
+          ],
+          "missing": [
+            580,
+            800,
+            1380,
+            1880
+          ],
+          "share": 0.2
+        }
+      ],
+      "relations": {
+        "hit_count": 0,
+        "hit_total": 4,
+        "score": 0.0,
+        "hits": []
+      },
+      "top_partition": {
+        "cut_after_order": 29,
+        "cut_index": 28,
+        "a_sum": 6616,
+        "b_sum": 5719,
+        "a_n": 17,
+        "b_n": 32,
+        "ratio": 1.1568,
+        "score": 0.6271639995883609
+      },
+      "present_block_values": [
+        500,
+        500,
+        700
+      ],
+      "features": [
+        {
+          "name": "dual_block",
+          "score": 0.6271639995883609,
+          "weight": 0.3,
+          "evidence": {
+            "evaluated": true,
+            "best_partition": {
+              "cut_after_order": 29,
+              "cut_index": 28,
+              "a_sum": 6616,
+              "b_sum": 5719,
+              "a_n": 17,
+              "b_n": 32,
+              "ratio": 1.1568,
+              "score": 0.6271639995883609
+            },
+            "total_sum": 12335
+          }
+        },
+        {
+          "name": "paired_equals",
+          "score": 0.0,
+          "weight": 0.15,
+          "evidence": {
+            "pair_count": 0,
+            "pairs": [],
+            "density": 0.0
+          }
+        },
+        {
+          "name": "terminal_summaries",
+          "score": 0.4,
+          "weight": 0.15,
+          "evidence": {
+            "terminals": [
+              {
+                "order": 29,
+                "value": 772,
+                "role": "end_of_A"
+              }
+            ],
+            "near_scale_terminals": 0,
+            "median": 30
+          }
+        },
+        {
+          "name": "color_contrast_series",
+          "score": 0.65625,
+          "weight": 0.1,
+          "evidence": {
+            "series_of_three": 2,
+            "verification": "interpretation",
+            "note": "Colores del modelo QU1001 son asignación analítica; la fuente colonial no los registra.",
+            "a_colors": [
+              "AB",
+              "KB",
+              "MB",
+              "NB",
+              "W"
+            ],
+            "b_colors": [
+              "0B",
+              "0G",
+              "AB",
+              "KB",
+              "LG",
+              "MB",
+              "NB",
+              "W"
+            ],
+            "jaccard": 0.625
+          }
+        },
+        {
+          "name": "hierarchical_subtotals",
+          "score": 1.0,
+          "weight": 0.15,
+          "evidence": {
+            "matches": [
+              {
+                "orders": [
+                  12,
+                  17
+                ],
+                "sum": 2050,
+                "target": 2051.0,
+                "frac": 0.31,
+                "prox": 0.998,
+                "block": "A"
+              },
+              {
+                "orders": [
+                  2,
+                  11
+                ],
+                "sum": 1652,
+                "target": 1654.0,
+                "frac": 0.25,
+                "prox": 0.996,
+                "block": "A"
+              },
+              {
+                "orders": [
+                  3,
+                  12
+                ],
+                "sum": 1652,
+                "target": 1654.0,
+                "frac": 0.25,
+                "prox": 0.996,
+                "block": "A"
+              },
+              {
+                "orders": [
+                  41,
+                  46
+                ],
+                "sum": 2003,
+                "target": 2001.6,
+                "frac": 0.35,
+                "prox": 0.998,
+                "block": "B"
+              },
+              {
+                "orders": [
+                  42,
+                  47
+                ],
+                "sum": 2003,
+                "target": 2001.6,
+                "frac": 0.35,
+                "prox": 0.998,
+                "block": "B"
+              },
+              {
+                "orders": [
+                  44,
+                  67
+                ],
+                "sum": 2289,
+                "target": 2287.6,
+                "frac": 0.4,
+                "prox": 0.998,
+                "block": "B"
+              }
+            ],
+            "match_count": 6
+          }
+        },
+        {
+          "name": "spacing_break",
+          "score": 1.0,
+          "weight": 0.08,
+          "evidence": {
+            "n_groups_with_spacing": 31,
+            "spacings": [
+              {
+                "order": 1,
+                "spacing_cm": 1.5,
+                "group_id": 1019453
+              },
+              {
+                "order": 3,
+                "spacing_cm": 2.0,
+                "group_id": 1019454
+              },
+              {
+                "order": 7,
+                "spacing_cm": 2.5,
+                "group_id": 1019455
+              },
+              {
+                "order": 11,
+                "spacing_cm": 0.5,
+                "group_id": 1019456
+              },
+              {
+                "order": 14,
+                "spacing_cm": 1.0,
+                "group_id": 1019457
+              },
+              {
+                "order": 15,
+                "spacing_cm": 1.5,
+                "group_id": 1019458
+              },
+              {
+                "order": 18,
+                "spacing_cm": 0.0,
+                "group_id": 1019459
+              },
+              {
+                "order": 19,
+                "spacing_cm": 2.0,
+                "group_id": 1019460
+              },
+              {
+                "order": 22,
+                "spacing_cm": 0.5,
+                "group_id": 1019461
+              },
+              {
+                "order": 25,
+                "spacing_cm": 0.0,
+                "group_id": 1019462
+              },
+              {
+                "order": 26,
+                "spacing_cm": 3.5,
+                "group_id": 1019463
+              },
+              {
+                "order": 29,
+                "spacing_cm": 1.5,
+                "group_id": 1019464
+              }
+            ],
+            "source": "bases2026 / exposición modelo Huánuco (corte espacial entre bloques)",
+            "verification": "interpretation",
+            "median_positive_cm": 1.5,
+            "max_spacing_cm": 21.5,
+            "max_over_median": 14.333,
+            "near_partition_cut": false
+          }
+        },
+        {
+          "name": "completeness",
+          "score": 0.48709677419354835,
+          "weight": 0.08,
+          "evidence": {
+            "n_l1": 93,
+            "n_usable": 49,
+            "n_color_complete": 87
+          }
+        },
+        {
+          "name": "admin_scale",
+          "score": 0.6860578573552827,
+          "weight": 0.12,
+          "evidence": {
+            "total": 12335,
+            "target": 3880
+          }
+        }
+      ],
+      "notes": [
+        "44 cuerdas L1 sin valor usable (NULL≠0); no entran en sumas.",
+        "Mejor partición tras orden 29: A=6616 / B=5719 (ratio 1.1568)."
+      ],
+      "specificity_p": 0.005,
+      "specificity_significant": true,
+      "decoy_mean_share": 0.002,
+      "order_perm_p": 0.9502,
+      "order_perm_significant": false,
+      "total_score": 0.2677
+    }
+  },
+  "QU0078": {
+    "meta": {
+      "quipu_id": "QU0078",
+      "alias": "AS068;UR281",
+      "museum": "Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",
+      "provenance": "Monte de Cacatilla, Valle de Nazca",
+      "okr_ids": "[\"KH0081\"]",
+      "image_url": "https://www.khipufieldguide.com/sketchbook/khipus/KH0081/images/thumbnail/KH0081.jpg"
+    },
+    "cords": [
+      {
+        "cord_id": "okr:cord:3058049",
+        "recorded_order": 1,
+        "total_value": 5928,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019721,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058050",
+        "recorded_order": 2,
+        "total_value": 1120,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019721,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058051",
+        "recorded_order": 3,
+        "total_value": 2200,
+        "color_pattern": "W:KB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019721,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058052",
+        "recorded_order": 4,
+        "total_value": 930,
+        "color_pattern": "W:KB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019721,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058053",
+        "recorded_order": 5,
+        "total_value": 1948,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019721,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058054",
+        "recorded_order": 6,
+        "total_value": null,
+        "color_pattern": "KB",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019721,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058055",
+        "recorded_order": 7,
+        "total_value": null,
+        "color_pattern": "AB",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019721,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058056",
+        "recorded_order": 8,
+        "total_value": 1547,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019722,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058057",
+        "recorded_order": 9,
+        "total_value": 356,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019722,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058058",
+        "recorded_order": 10,
+        "total_value": 420,
+        "color_pattern": "KB:AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019722,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058059",
+        "recorded_order": 11,
+        "total_value": 564,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019723,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058060",
+        "recorded_order": 12,
+        "total_value": 115,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019723,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058061",
+        "recorded_order": 13,
+        "total_value": 1222,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019724,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058062",
+        "recorded_order": 14,
+        "total_value": 173,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019724,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058063",
+        "recorded_order": 15,
+        "total_value": 212,
+        "color_pattern": "KB:AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019724,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058064",
+        "recorded_order": 16,
+        "total_value": 379,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019725,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058065",
+        "recorded_order": 17,
+        "total_value": 356,
+        "color_pattern": "KB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019725,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058066",
+        "recorded_order": 18,
+        "total_value": 53,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019725,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058067",
+        "recorded_order": 19,
+        "total_value": 1043,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019726,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058068",
+        "recorded_order": 20,
+        "total_value": 189,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019726,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058069",
+        "recorded_order": 21,
+        "total_value": 220,
+        "color_pattern": "KB:AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019726,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058070",
+        "recorded_order": 22,
+        "total_value": 238,
+        "color_pattern": "KB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019726,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058071",
+        "recorded_order": 23,
+        "total_value": 417,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019726,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058072",
+        "recorded_order": 24,
+        "total_value": 718,
+        "color_pattern": "BG",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019726,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058073",
+        "recorded_order": 25,
+        "total_value": 67,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019726,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058074",
+        "recorded_order": 26,
+        "total_value": 1334,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019727,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058075",
+        "recorded_order": 27,
+        "total_value": 196,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019727,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058076",
+        "recorded_order": 28,
+        "total_value": 200,
+        "color_pattern": "KB:AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019727,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058077",
+        "recorded_order": 29,
+        "total_value": 174,
+        "color_pattern": "KB:AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019727,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058078",
+        "recorded_order": 30,
+        "total_value": 309,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019727,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058079",
+        "recorded_order": 31,
+        "total_value": 361,
+        "color_pattern": "BG",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019727,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058080",
+        "recorded_order": 32,
+        "total_value": 81,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019727,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058081",
+        "recorded_order": 33,
+        "total_value": 782,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019728,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058082",
+        "recorded_order": 34,
+        "total_value": 206,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019728,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058083",
+        "recorded_order": 35,
+        "total_value": 143,
+        "color_pattern": "KB:AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019728,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058084",
+        "recorded_order": 36,
+        "total_value": 127,
+        "color_pattern": "KB:AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019728,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058085",
+        "recorded_order": 37,
+        "total_value": 235,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019728,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058086",
+        "recorded_order": 38,
+        "total_value": 227,
+        "color_pattern": "BG",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019728,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058087",
+        "recorded_order": 39,
+        "total_value": 69,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019728,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058088",
+        "recorded_order": 40,
+        "total_value": 11,
+        "color_pattern": "W-KB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019729,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058089",
+        "recorded_order": 41,
+        "total_value": 116,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019730,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058090",
+        "recorded_order": 42,
+        "total_value": 34,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019730,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058091",
+        "recorded_order": 43,
+        "total_value": 35,
+        "color_pattern": "KB:AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019730,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058092",
+        "recorded_order": 44,
+        "total_value": 24,
+        "color_pattern": "KB:AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019730,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058093",
+        "recorded_order": 45,
+        "total_value": 40,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019730,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058094",
+        "recorded_order": 46,
+        "total_value": 39,
+        "color_pattern": "BG",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019730,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058095",
+        "recorded_order": 47,
+        "total_value": 3,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019730,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058096",
+        "recorded_order": 48,
+        "total_value": 117,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019731,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058097",
+        "recorded_order": 49,
+        "total_value": 30,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019731,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058098",
+        "recorded_order": 50,
+        "total_value": null,
+        "color_pattern": "KB:AB",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019731,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058099",
+        "recorded_order": 51,
+        "total_value": 32,
+        "color_pattern": "KB:W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019731,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058100",
+        "recorded_order": 52,
+        "total_value": 33,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019732,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058101",
+        "recorded_order": 53,
+        "total_value": 23,
+        "color_pattern": "BG",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019732,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058102",
+        "recorded_order": 54,
+        "total_value": 12,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019732,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058103",
+        "recorded_order": 55,
+        "total_value": 66,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019733,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058104",
+        "recorded_order": 56,
+        "total_value": 25,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019733,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058105",
+        "recorded_order": 57,
+        "total_value": 10,
+        "color_pattern": "KB:AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019733,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058106",
+        "recorded_order": 58,
+        "total_value": 12,
+        "color_pattern": "KB:W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019733,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058107",
+        "recorded_order": 59,
+        "total_value": 30,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019733,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058108",
+        "recorded_order": 60,
+        "total_value": 23,
+        "color_pattern": "BG",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019733,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058109",
+        "recorded_order": 61,
+        "total_value": null,
+        "color_pattern": "AB",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019733,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058110",
+        "recorded_order": 62,
+        "total_value": 126,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019734,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058111",
+        "recorded_order": 63,
+        "total_value": 33,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019734,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058112",
+        "recorded_order": 64,
+        "total_value": 20,
+        "color_pattern": "KB:AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019734,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058113",
+        "recorded_order": 65,
+        "total_value": 12,
+        "color_pattern": "KB:W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019734,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058114",
+        "recorded_order": 66,
+        "total_value": 35,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019734,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058115",
+        "recorded_order": 67,
+        "total_value": 45,
+        "color_pattern": "BG",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019734,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058116",
+        "recorded_order": 68,
+        "total_value": null,
+        "color_pattern": "AB",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019734,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058117",
+        "recorded_order": 69,
+        "total_value": null,
+        "color_pattern": "W",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019735,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058118",
+        "recorded_order": 70,
+        "total_value": 32,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019735,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058119",
+        "recorded_order": 71,
+        "total_value": 37,
+        "color_pattern": "KB:AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019735,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058120",
+        "recorded_order": 72,
+        "total_value": 41,
+        "color_pattern": "KB:W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019735,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058121",
+        "recorded_order": 73,
+        "total_value": 26,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019735,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058122",
+        "recorded_order": 74,
+        "total_value": 50,
+        "color_pattern": "BG",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019735,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058123",
+        "recorded_order": 75,
+        "total_value": 15,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019735,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058124",
+        "recorded_order": 76,
+        "total_value": 122,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019736,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058125",
+        "recorded_order": 77,
+        "total_value": 31,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019736,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058126",
+        "recorded_order": 78,
+        "total_value": 39,
+        "color_pattern": "KB:AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019736,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058127",
+        "recorded_order": 79,
+        "total_value": 25,
+        "color_pattern": "KB:W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019736,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058128",
+        "recorded_order": 80,
+        "total_value": 14,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019736,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058129",
+        "recorded_order": 81,
+        "total_value": 49,
+        "color_pattern": "BG",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019736,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058130",
+        "recorded_order": 82,
+        "total_value": 22,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019736,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058131",
+        "recorded_order": 83,
+        "total_value": 113,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019737,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058132",
+        "recorded_order": 84,
+        "total_value": 29,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019737,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058133",
+        "recorded_order": 85,
+        "total_value": 11,
+        "color_pattern": "KB:AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019737,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058134",
+        "recorded_order": 86,
+        "total_value": 32,
+        "color_pattern": "KB:W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019737,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058135",
+        "recorded_order": 87,
+        "total_value": 14,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019737,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058136",
+        "recorded_order": 88,
+        "total_value": 32,
+        "color_pattern": "BG",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019737,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058137",
+        "recorded_order": 89,
+        "total_value": 6,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019737,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058138",
+        "recorded_order": 90,
+        "total_value": 73,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019738,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058139",
+        "recorded_order": 91,
+        "total_value": 13,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019738,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058140",
+        "recorded_order": 92,
+        "total_value": 15,
+        "color_pattern": "KB:AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019738,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058141",
+        "recorded_order": 93,
+        "total_value": 17,
+        "color_pattern": "KB:W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019738,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058142",
+        "recorded_order": 94,
+        "total_value": 14,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019738,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058143",
+        "recorded_order": 95,
+        "total_value": 14,
+        "color_pattern": "BG",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019738,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058144",
+        "recorded_order": 96,
+        "total_value": 2,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019738,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058145",
+        "recorded_order": 97,
+        "total_value": null,
+        "color_pattern": "W",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019739,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058146",
+        "recorded_order": 98,
+        "total_value": 9,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019739,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058147",
+        "recorded_order": 99,
+        "total_value": 12,
+        "color_pattern": "KB:AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019739,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058148",
+        "recorded_order": 100,
+        "total_value": 14,
+        "color_pattern": "KB:W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019739,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058149",
+        "recorded_order": 101,
+        "total_value": 14,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019739,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058150",
+        "recorded_order": 102,
+        "total_value": 24,
+        "color_pattern": "BG",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019739,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058151",
+        "recorded_order": 103,
+        "total_value": 3,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019739,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058152",
+        "recorded_order": 104,
+        "total_value": 115,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019740,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "okr:cord:3058153",
+        "recorded_order": 105,
+        "total_value": 14,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019740,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "okr:cord:3058154",
+        "recorded_order": 106,
+        "total_value": 23,
+        "color_pattern": "KB:AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019740,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "okr:cord:3058155",
+        "recorded_order": 107,
+        "total_value": 15,
+        "color_pattern": "KB:W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019740,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "okr:cord:3058156",
+        "recorded_order": 108,
+        "total_value": 24,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019740,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "okr:cord:3058157",
+        "recorded_order": 109,
+        "total_value": 57,
+        "color_pattern": "BG",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019740,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "okr:cord:3058158",
+        "recorded_order": 110,
+        "total_value": 9,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019740,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "okr:cord:3058159",
+        "recorded_order": 111,
+        "total_value": 5513,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019741,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058160",
+        "recorded_order": 112,
+        "total_value": 934,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019741,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058161",
+        "recorded_order": 113,
+        "total_value": 2000,
+        "color_pattern": "KB:W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019741,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058162",
+        "recorded_order": 114,
+        "total_value": 1283,
+        "color_pattern": "BG",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019741,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058163",
+        "recorded_order": 115,
+        "total_value": 1287,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019741,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058164",
+        "recorded_order": 116,
+        "total_value": 686,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019741,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058165",
+        "recorded_order": 117,
+        "total_value": 1905,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019742,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3058166",
+        "recorded_order": 118,
+        "total_value": 340,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019742,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3058167",
+        "recorded_order": 119,
+        "total_value": 1008,
+        "color_pattern": "KB:W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019742,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3058168",
+        "recorded_order": 120,
+        "total_value": 305,
+        "color_pattern": "BG",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019742,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3058169",
+        "recorded_order": 121,
+        "total_value": 332,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019742,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3058170",
+        "recorded_order": 122,
+        "total_value": 147,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019742,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3058171",
+        "recorded_order": 123,
+        "total_value": 939,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019743,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058172",
+        "recorded_order": 124,
+        "total_value": 152,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019743,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058173",
+        "recorded_order": 125,
+        "total_value": 243,
+        "color_pattern": "KB:W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019743,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058174",
+        "recorded_order": 126,
+        "total_value": 253,
+        "color_pattern": "BG",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019743,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058175",
+        "recorded_order": 127,
+        "total_value": 295,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019743,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058176",
+        "recorded_order": 128,
+        "total_value": 330,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019743,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058177",
+        "recorded_order": 129,
+        "total_value": 823,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019744,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "okr:cord:3058178",
+        "recorded_order": 130,
+        "total_value": null,
+        "color_pattern": "MB",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019744,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "okr:cord:3058179",
+        "recorded_order": 131,
+        "total_value": 500,
+        "color_pattern": "KB:W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019744,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "okr:cord:3058180",
+        "recorded_order": 132,
+        "total_value": 256,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019744,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "okr:cord:3058181",
+        "recorded_order": 133,
+        "total_value": 220,
+        "color_pattern": "GA",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019744,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "okr:cord:3058182",
+        "recorded_order": 134,
+        "total_value": 53,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019744,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "okr:cord:3058183",
+        "recorded_order": 135,
+        "total_value": 1078,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019745,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058184",
+        "recorded_order": 136,
+        "total_value": 130,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019745,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058185",
+        "recorded_order": 137,
+        "total_value": 520,
+        "color_pattern": "KB:W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019745,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058186",
+        "recorded_order": 138,
+        "total_value": 260,
+        "color_pattern": "BG",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019745,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058187",
+        "recorded_order": 139,
+        "total_value": 175,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019745,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058188",
+        "recorded_order": 140,
+        "total_value": 87,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019745,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058189",
+        "recorded_order": 141,
+        "total_value": 767,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019746,
+        "group_spacing_cm": 12.0
+      },
+      {
+        "cord_id": "okr:cord:3058190",
+        "recorded_order": 142,
+        "total_value": 131,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019746,
+        "group_spacing_cm": 12.0
+      },
+      {
+        "cord_id": "okr:cord:3058191",
+        "recorded_order": 143,
+        "total_value": 300,
+        "color_pattern": "KB:W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019746,
+        "group_spacing_cm": 12.0
+      },
+      {
+        "cord_id": "okr:cord:3058192",
+        "recorded_order": 144,
+        "total_value": 214,
+        "color_pattern": "BG",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019746,
+        "group_spacing_cm": 12.0
+      },
+      {
+        "cord_id": "okr:cord:3058193",
+        "recorded_order": 145,
+        "total_value": 259,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019746,
+        "group_spacing_cm": 12.0
+      },
+      {
+        "cord_id": "okr:cord:3058194",
+        "recorded_order": 146,
+        "total_value": 69,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019746,
+        "group_spacing_cm": 12.0
+      },
+      {
+        "cord_id": "okr:cord:3058195",
+        "recorded_order": 147,
+        "total_value": 98,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019747,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058196",
+        "recorded_order": 148,
+        "total_value": 33,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019747,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058197",
+        "recorded_order": 149,
+        "total_value": 75,
+        "color_pattern": "KB:W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019747,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058198",
+        "recorded_order": 150,
+        "total_value": 22,
+        "color_pattern": "GL",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019747,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058199",
+        "recorded_order": 151,
+        "total_value": 18,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019747,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058200",
+        "recorded_order": 152,
+        "total_value": null,
+        "color_pattern": "DB",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019747,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058201",
+        "recorded_order": 153,
+        "total_value": 3,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019747,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058202",
+        "recorded_order": 154,
+        "total_value": 100,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019748,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058203",
+        "recorded_order": 155,
+        "total_value": 24,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019748,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058204",
+        "recorded_order": 156,
+        "total_value": 40,
+        "color_pattern": "KB:W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019748,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058205",
+        "recorded_order": 157,
+        "total_value": 19,
+        "color_pattern": "GL",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019748,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058206",
+        "recorded_order": 158,
+        "total_value": 15,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019748,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058207",
+        "recorded_order": 159,
+        "total_value": 50,
+        "color_pattern": "DB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019748,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058208",
+        "recorded_order": 160,
+        "total_value": 5,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019748,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058209",
+        "recorded_order": 161,
+        "total_value": 56,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019749,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058210",
+        "recorded_order": 162,
+        "total_value": 17,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019749,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058211",
+        "recorded_order": 163,
+        "total_value": 68,
+        "color_pattern": "KB:W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019749,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058212",
+        "recorded_order": 164,
+        "total_value": 38,
+        "color_pattern": "BG",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019749,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058213",
+        "recorded_order": 165,
+        "total_value": 33,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019749,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058214",
+        "recorded_order": 166,
+        "total_value": null,
+        "color_pattern": "DB",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019749,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058215",
+        "recorded_order": 167,
+        "total_value": 3,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019749,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058216",
+        "recorded_order": 168,
+        "total_value": 92,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019750,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058217",
+        "recorded_order": 169,
+        "total_value": 16,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019750,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058218",
+        "recorded_order": 170,
+        "total_value": 44,
+        "color_pattern": "KB:W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019750,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058219",
+        "recorded_order": 171,
+        "total_value": 41,
+        "color_pattern": "GL",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019750,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058220",
+        "recorded_order": 172,
+        "total_value": 19,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019750,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058221",
+        "recorded_order": 173,
+        "total_value": null,
+        "color_pattern": "DB",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019750,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058222",
+        "recorded_order": 174,
+        "total_value": 6,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019750,
+        "group_spacing_cm": 1.0
+      },
+      {
+        "cord_id": "okr:cord:3058223",
+        "recorded_order": 175,
+        "total_value": 87,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019751,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058224",
+        "recorded_order": 176,
+        "total_value": 19,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019751,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058225",
+        "recorded_order": 177,
+        "total_value": 53,
+        "color_pattern": "KB:W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019751,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058226",
+        "recorded_order": 178,
+        "total_value": 48,
+        "color_pattern": "GL",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019751,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058227",
+        "recorded_order": 179,
+        "total_value": 17,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019751,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058228",
+        "recorded_order": 180,
+        "total_value": 40,
+        "color_pattern": "DB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019751,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058229",
+        "recorded_order": 181,
+        "total_value": 5,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019751,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058230",
+        "recorded_order": 182,
+        "total_value": 97,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019752,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058231",
+        "recorded_order": 183,
+        "total_value": 15,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019752,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058232",
+        "recorded_order": 184,
+        "total_value": 73,
+        "color_pattern": "KB:W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019752,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058233",
+        "recorded_order": 185,
+        "total_value": 20,
+        "color_pattern": "GL",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019752,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058234",
+        "recorded_order": 186,
+        "total_value": 39,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019752,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058235",
+        "recorded_order": 187,
+        "total_value": null,
+        "color_pattern": "KB",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019752,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058236",
+        "recorded_order": 188,
+        "total_value": 10,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019752,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058237",
+        "recorded_order": 189,
+        "total_value": 98,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019753,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058238",
+        "recorded_order": 190,
+        "total_value": 16,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019753,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058239",
+        "recorded_order": 191,
+        "total_value": 64,
+        "color_pattern": "KB:W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019753,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058240",
+        "recorded_order": 192,
+        "total_value": 10,
+        "color_pattern": "GL",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019753,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058241",
+        "recorded_order": 193,
+        "total_value": 37,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019753,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058242",
+        "recorded_order": 194,
+        "total_value": null,
+        "color_pattern": "KB",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019753,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058243",
+        "recorded_order": 195,
+        "total_value": 6,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019753,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058244",
+        "recorded_order": 196,
+        "total_value": 44,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019754,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058245",
+        "recorded_order": 197,
+        "total_value": 10,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019754,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058246",
+        "recorded_order": 198,
+        "total_value": 33,
+        "color_pattern": "GL",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019754,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058247",
+        "recorded_order": 199,
+        "total_value": 8,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019754,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058248",
+        "recorded_order": 200,
+        "total_value": null,
+        "color_pattern": "KB",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019754,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058249",
+        "recorded_order": 201,
+        "total_value": 3,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019754,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058250",
+        "recorded_order": 202,
+        "total_value": 46,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019755,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058251",
+        "recorded_order": 203,
+        "total_value": 7,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019755,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058252",
+        "recorded_order": 204,
+        "total_value": 34,
+        "color_pattern": "KB:W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019755,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058253",
+        "recorded_order": 205,
+        "total_value": 11,
+        "color_pattern": "GL",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019755,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058254",
+        "recorded_order": 206,
+        "total_value": 21,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019755,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058255",
+        "recorded_order": 207,
+        "total_value": 30,
+        "color_pattern": "KB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019755,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058256",
+        "recorded_order": 208,
+        "total_value": 10,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019755,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058257",
+        "recorded_order": 209,
+        "total_value": 97,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019756,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058258",
+        "recorded_order": 210,
+        "total_value": 10,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019756,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058259",
+        "recorded_order": 211,
+        "total_value": 68,
+        "color_pattern": "KB:W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019756,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058260",
+        "recorded_order": 212,
+        "total_value": 53,
+        "color_pattern": "GL",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019756,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058261",
+        "recorded_order": 213,
+        "total_value": 53,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019756,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058262",
+        "recorded_order": 214,
+        "total_value": null,
+        "color_pattern": "KB",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019756,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058263",
+        "recorded_order": 215,
+        "total_value": 6,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1019756,
+        "group_spacing_cm": 0.5
+      },
+      {
+        "cord_id": "okr:cord:3058264",
+        "recorded_order": 1,
+        "total_value": 3,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 2,
+        "parent_cord_id": "okr:cord:3058244",
+        "okr_group_id": 1019757,
+        "group_spacing_cm": null
+      }
+    ],
+    "assessment": {
+      "quipu_id": "QU0078",
+      "alias": "AS068;UR281",
+      "museum": "Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",
+      "n_l1": 215,
+      "n_usable": 200,
+      "block_share": 0.3,
+      "relation_score": 0.0,
+      "genre_score": 0.5882,
+      "adjusted": 0.2676,
+      "block_detail": [
+        {
+          "block": "estatal",
+          "values": [
+            800,
+            700,
+            1500,
+            500,
+            2000
+          ],
+          "found": [
+            500,
+            2000
+          ],
+          "missing": [
+            700,
+            800,
+            1500
+          ],
+          "share": 0.4
+        },
+        {
+          "block": "local",
+          "values": [
+            800,
+            580,
+            1380,
+            500,
+            1880
+          ],
+          "found": [
+            500
+          ],
+          "missing": [
+            580,
+            800,
+            1380,
+            1880
+          ],
+          "share": 0.2
+        }
+      ],
+      "relations": {
+        "hit_count": 0,
+        "hit_total": 4,
+        "score": 0.0,
+        "hits": []
+      },
+      "top_partition": {
+        "cut_after_order": 110,
+        "cut_index": 109,
+        "a_sum": 27066,
+        "b_sum": 26027,
+        "a_n": 103,
+        "b_n": 97,
+        "ratio": 1.0399,
+        "score": 0.6794936576997523
+      },
+      "present_block_values": [
+        500,
+        500,
+        2000
+      ],
+      "features": [
+        {
+          "name": "dual_block",
+          "score": 0.6794936576997523,
+          "weight": 0.3,
+          "evidence": {
+            "evaluated": true,
+            "best_partition": {
+              "cut_after_order": 110,
+              "cut_index": 109,
+              "a_sum": 27066,
+              "b_sum": 26027,
+              "a_n": 103,
+              "b_n": 97,
+              "ratio": 1.0399,
+              "score": 0.6794936576997523
+            },
+            "total_sum": 53093
+          }
+        },
+        {
+          "name": "paired_equals",
+          "score": 0.14285714285714288,
+          "weight": 0.15,
+          "evidence": {
+            "pair_count": 5,
+            "pairs": [
+              {
+                "orders": [
+                  86,
+                  88
+                ],
+                "value": 32,
+                "gap": true
+              },
+              {
+                "orders": [
+                  94,
+                  95
+                ],
+                "value": 14
+              },
+              {
+                "orders": [
+                  100,
+                  101
+                ],
+                "value": 14
+              },
+              {
+                "orders": [
+                  208,
+                  210
+                ],
+                "value": 10,
+                "gap": true
+              },
+              {
+                "orders": [
+                  212,
+                  213
+                ],
+                "value": 53
+              }
+            ],
+            "density": 0.05
+          }
+        },
+        {
+          "name": "terminal_summaries",
+          "score": 0.6000000000000001,
+          "weight": 0.15,
+          "evidence": {
+            "terminals": [],
+            "near_scale_terminals": 2,
+            "median": 49
+          }
+        },
+        {
+          "name": "color_contrast_series",
+          "score": 0.275,
+          "weight": 0.1,
+          "evidence": {
+            "series_of_three": 0,
+            "verification": "interpretation",
+            "note": "Colores del modelo QU1001 son asignación analítica; la fuente colonial no los registra.",
+            "a_colors": [
+              "AB",
+              "BG",
+              "KB",
+              "KB:AB",
+              "KB:W",
+              "MB",
+              "W",
+              "W-KB"
+            ],
+            "b_colors": [
+              "AB",
+              "BG",
+              "DB",
+              "GA",
+              "GL",
+              "KB",
+              "KB:W",
+              "MB"
+            ],
+            "jaccard": 0.5
+          }
+        },
+        {
+          "name": "hierarchical_subtotals",
+          "score": 1.0,
+          "weight": 0.15,
+          "evidence": {
+            "matches": [
+              {
+                "orders": [
+                  13,
+                  72
+                ],
+                "sum": 10827,
+                "target": 10826.4,
+                "frac": 0.4,
+                "prox": 1.0,
+                "block": "A"
+              },
+              {
+                "orders": [
+                  13,
+                  100
+                ],
+                "sum": 11640,
+                "target": 11638.4,
+                "frac": 0.43,
+                "prox": 1.0,
+                "block": "A"
+              },
+              {
+                "orders": [
+                  19,
+                  71
+                ],
+                "sum": 8391,
+                "target": 8390.5,
+                "frac": 0.31,
+                "prox": 1.0,
+                "block": "A"
+              },
+              {
+                "orders": [
+                  120,
+                  190
+                ],
+                "sum": 10410,
+                "target": 10410.8,
+                "frac": 0.4,
+                "prox": 1.0,
+                "block": "B"
+              },
+              {
+                "orders": [
+                  129,
+                  213
+                ],
+                "sum": 8069,
+                "target": 8068.4,
+                "frac": 0.31,
+                "prox": 1.0,
+                "block": "B"
+              },
+              {
+                "orders": [
+                  114,
+                  119
+                ],
+                "sum": 6509,
+                "target": 6506.8,
+                "frac": 0.25,
+                "prox": 0.999,
+                "block": "B"
+              }
+            ],
+            "match_count": 6
+          }
+        },
+        {
+          "name": "spacing_break",
+          "score": 1.0,
+          "weight": 0.08,
+          "evidence": {
+            "n_groups_with_spacing": 36,
+            "spacings": [
+              {
+                "order": 1,
+                "spacing_cm": 1.0,
+                "group_id": 1019721
+              },
+              {
+                "order": 8,
+                "spacing_cm": 0.5,
+                "group_id": 1019722
+              },
+              {
+                "order": 11,
+                "spacing_cm": 1.0,
+                "group_id": 1019723
+              },
+              {
+                "order": 13,
+                "spacing_cm": 0.5,
+                "group_id": 1019724
+              },
+              {
+                "order": 16,
+                "spacing_cm": 1.0,
+                "group_id": 1019725
+              },
+              {
+                "order": 19,
+                "spacing_cm": 1.0,
+                "group_id": 1019726
+              },
+              {
+                "order": 26,
+                "spacing_cm": 1.0,
+                "group_id": 1019727
+              },
+              {
+                "order": 33,
+                "spacing_cm": 1.0,
+                "group_id": 1019728
+              },
+              {
+                "order": 40,
+                "spacing_cm": 1.0,
+                "group_id": 1019729
+              },
+              {
+                "order": 41,
+                "spacing_cm": 0.5,
+                "group_id": 1019730
+              },
+              {
+                "order": 48,
+                "spacing_cm": 0.5,
+                "group_id": 1019731
+              },
+              {
+                "order": 52,
+                "spacing_cm": 1.0,
+                "group_id": 1019732
+              }
+            ],
+            "source": "bases2026 / exposición modelo Huánuco (corte espacial entre bloques)",
+            "verification": "interpretation",
+            "median_positive_cm": 1.0,
+            "max_spacing_cm": 12.0,
+            "max_over_median": 12.0,
+            "near_partition_cut": false
+          }
+        },
+        {
+          "name": "completeness",
+          "score": 0.7133720930232557,
+          "weight": 0.08,
+          "evidence": {
+            "n_l1": 215,
+            "n_usable": 200,
+            "n_color_complete": 215
+          }
+        },
+        {
+          "name": "admin_scale",
+          "score": 0.2898715374458338,
+          "weight": 0.12,
+          "evidence": {
+            "total": 53093,
+            "target": 3880
+          }
+        }
+      ],
+      "notes": [
+        "15 cuerdas L1 sin valor usable (NULL≠0); no entran en sumas.",
+        "Mejor partición tras orden 110: A=27066 / B=26027 (ratio 1.0399)."
+      ],
+      "specificity_p": 0.194,
+      "specificity_significant": false,
+      "decoy_mean_share": 0.166,
+      "order_perm_p": 0.9801,
+      "order_perm_significant": false,
+      "total_score": 0.2676
+    }
+  },
+  "QU0528": {
+    "meta": {
+      "quipu_id": "QU0528",
+      "alias": "PE011",
+      "museum": "Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",
+      "provenance": "Pachacamac",
+      "okr_ids": "[\"KH0543\"]",
+      "image_url": "https://www.khipufieldguide.com/sketchbook/khipus/KH0543/images/khipu/KH0543.jpg"
+    },
+    "cords": [
+      {
+        "cord_id": "okr:cord:3037306",
+        "recorded_order": 1,
+        "total_value": null,
+        "color_pattern": "AB",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1014875,
+        "group_spacing_cm": 0.8
+      },
+      {
+        "cord_id": "okr:cord:3037307",
+        "recorded_order": 2,
+        "total_value": 2000,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1014875,
+        "group_spacing_cm": 0.8
+      },
+      {
+        "cord_id": "okr:cord:3037308",
+        "recorded_order": 3,
+        "total_value": 781,
+        "color_pattern": "W | RB | MB:GG",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1014875,
+        "group_spacing_cm": 0.8
+      },
+      {
+        "cord_id": "okr:cord:3037309",
+        "recorded_order": 4,
+        "total_value": 720,
+        "color_pattern": "W:MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1014875,
+        "group_spacing_cm": 0.8
+      },
+      {
+        "cord_id": "okr:cord:3037310",
+        "recorded_order": 5,
+        "total_value": null,
+        "color_pattern": "KB",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1014875,
+        "group_spacing_cm": 0.8
+      },
+      {
+        "cord_id": "okr:cord:3037311",
+        "recorded_order": 6,
+        "total_value": 500,
+        "color_pattern": "GG:RB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1014875,
+        "group_spacing_cm": 0.8
+      },
+      {
+        "cord_id": "okr:cord:3037312",
+        "recorded_order": 7,
+        "total_value": 150,
+        "color_pattern": "W:KB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1014876,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3037313",
+        "recorded_order": 8,
+        "total_value": 1737,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1014876,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3037314",
+        "recorded_order": 9,
+        "total_value": 273,
+        "color_pattern": "RM",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1014876,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3037315",
+        "recorded_order": 10,
+        "total_value": 1740,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1014876,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3037316",
+        "recorded_order": 11,
+        "total_value": 284,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1014876,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3037317",
+        "recorded_order": 12,
+        "total_value": 30,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1014876,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3037318",
+        "recorded_order": 13,
+        "total_value": 100,
+        "color_pattern": "RB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1014876,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3037319",
+        "recorded_order": 14,
+        "total_value": 10,
+        "color_pattern": "W-KB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1014876,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3037320",
+        "recorded_order": 15,
+        "total_value": null,
+        "color_pattern": "W",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1014876,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3037321",
+        "recorded_order": 16,
+        "total_value": null,
+        "color_pattern": "MB",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1014876,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3037322",
+        "recorded_order": 17,
+        "total_value": 10,
+        "color_pattern": "MB%W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1014876,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3037323",
+        "recorded_order": 18,
+        "total_value": 1000,
+        "color_pattern": "KB | MB:KB-GG",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1014876,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3037324",
+        "recorded_order": 19,
+        "total_value": 80,
+        "color_pattern": "GG%AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1014876,
+        "group_spacing_cm": 1.5
+      },
+      {
+        "cord_id": "okr:cord:3037325",
+        "recorded_order": 20,
+        "total_value": 241,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1014877,
+        "group_spacing_cm": 21.2
+      },
+      {
+        "cord_id": "okr:cord:3037326",
+        "recorded_order": 21,
+        "total_value": 400,
+        "color_pattern": "MB%W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1014877,
+        "group_spacing_cm": 21.2
+      },
+      {
+        "cord_id": "okr:cord:3037327",
+        "recorded_order": 22,
+        "total_value": null,
+        "color_pattern": "GG",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1014877,
+        "group_spacing_cm": 21.2
+      },
+      {
+        "cord_id": "okr:cord:3037328",
+        "recorded_order": 23,
+        "total_value": 24,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1014877,
+        "group_spacing_cm": 21.2
+      },
+      {
+        "cord_id": "okr:cord:3037329",
+        "recorded_order": 24,
+        "total_value": null,
+        "color_pattern": "KB",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1014877,
+        "group_spacing_cm": 21.2
+      },
+      {
+        "cord_id": "okr:cord:3037330",
+        "recorded_order": 25,
+        "total_value": 341,
+        "color_pattern": "RB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1014877,
+        "group_spacing_cm": 21.2
+      },
+      {
+        "cord_id": "okr:cord:3037331",
+        "recorded_order": 26,
+        "total_value": null,
+        "color_pattern": "GG:W",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1014877,
+        "group_spacing_cm": 21.2
+      },
+      {
+        "cord_id": "okr:cord:3037332",
+        "recorded_order": 27,
+        "total_value": null,
+        "color_pattern": "KB",
+        "value_status": "no_knots",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1014877,
+        "group_spacing_cm": 21.2
+      },
+      {
+        "cord_id": "okr:cord:3037333",
+        "recorded_order": 28,
+        "total_value": 41,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": 1014877,
+        "group_spacing_cm": 21.2
+      },
+      {
+        "cord_id": "okr:cord:3037334",
+        "recorded_order": 1,
+        "total_value": 2,
+        "color_pattern": "W:MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 2,
+        "parent_cord_id": "okr:cord:3037306",
+        "okr_group_id": 1014878,
+        "group_spacing_cm": 0.0
+      },
+      {
+        "cord_id": "okr:cord:3037335",
+        "recorded_order": 1,
+        "total_value": 230,
+        "color_pattern": "W:MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 2,
+        "parent_cord_id": "okr:cord:3037312",
+        "okr_group_id": 1014880,
+        "group_spacing_cm": 0.0
+      },
+      {
+        "cord_id": "okr:cord:3037336",
+        "recorded_order": 1,
+        "total_value": 1040,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 2,
+        "parent_cord_id": "okr:cord:3037313",
+        "okr_group_id": 1014881,
+        "group_spacing_cm": 0.0
+      },
+      {
+        "cord_id": "okr:cord:3037337",
+        "recorded_order": 1,
+        "total_value": 240,
+        "color_pattern": "W:MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 2,
+        "parent_cord_id": "okr:cord:3037314",
+        "okr_group_id": 1014883,
+        "group_spacing_cm": 0.0
+      },
+      {
+        "cord_id": "okr:cord:3037338",
+        "recorded_order": 1,
+        "total_value": 1500,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 2,
+        "parent_cord_id": "okr:cord:3037315",
+        "okr_group_id": 1014884,
+        "group_spacing_cm": 0.0
+      },
+      {
+        "cord_id": "okr:cord:3037339",
+        "recorded_order": 1,
+        "total_value": 210,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 2,
+        "parent_cord_id": "okr:cord:3037316",
+        "okr_group_id": 1014885,
+        "group_spacing_cm": 0.0
+      },
+      {
+        "cord_id": "okr:cord:3037340",
+        "recorded_order": 1,
+        "total_value": 60,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 2,
+        "parent_cord_id": "okr:cord:3037317",
+        "okr_group_id": 1014886,
+        "group_spacing_cm": 0.0
+      },
+      {
+        "cord_id": "okr:cord:3037341",
+        "recorded_order": 1,
+        "total_value": 190,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 2,
+        "parent_cord_id": "okr:cord:3037318",
+        "okr_group_id": 1014887,
+        "group_spacing_cm": 0.0
+      },
+      {
+        "cord_id": "okr:cord:3037342",
+        "recorded_order": 1,
+        "total_value": 34,
+        "color_pattern": "MB-AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 2,
+        "parent_cord_id": "okr:cord:3037319",
+        "okr_group_id": 1014888,
+        "group_spacing_cm": 0.0
+      },
+      {
+        "cord_id": "okr:cord:3037343",
+        "recorded_order": 1,
+        "total_value": 21,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 2,
+        "parent_cord_id": "okr:cord:3037320",
+        "okr_group_id": 1014889,
+        "group_spacing_cm": 0.0
+      },
+      {
+        "cord_id": "okr:cord:3037344",
+        "recorded_order": 1,
+        "total_value": 11,
+        "color_pattern": "RM",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 2,
+        "parent_cord_id": "okr:cord:3037321",
+        "okr_group_id": 1014890,
+        "group_spacing_cm": 0.0
+      },
+      {
+        "cord_id": "okr:cord:3037345",
+        "recorded_order": 1,
+        "total_value": 200,
+        "color_pattern": "W:KB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 2,
+        "parent_cord_id": "okr:cord:3037323",
+        "okr_group_id": 1014891,
+        "group_spacing_cm": 0.0
+      },
+      {
+        "cord_id": "okr:cord:3037346",
+        "recorded_order": 1,
+        "total_value": 110,
+        "color_pattern": "MB%W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 2,
+        "parent_cord_id": "okr:cord:3037324",
+        "okr_group_id": 1014892,
+        "group_spacing_cm": 0.0
+      },
+      {
+        "cord_id": "okr:cord:3037347",
+        "recorded_order": 1,
+        "total_value": 140,
+        "color_pattern": "MB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 2,
+        "parent_cord_id": "okr:cord:3037325",
+        "okr_group_id": 1014893,
+        "group_spacing_cm": 0.0
+      },
+      {
+        "cord_id": "okr:cord:3037348",
+        "recorded_order": 1,
+        "total_value": 406,
+        "color_pattern": "MB%W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 2,
+        "parent_cord_id": "okr:cord:3037326",
+        "okr_group_id": 1014894,
+        "group_spacing_cm": 0.0
+      }
+    ],
+    "assessment": {
+      "quipu_id": "QU0528",
+      "alias": "PE011",
+      "museum": "Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",
+      "n_l1": 28,
+      "n_usable": 20,
+      "block_share": 0.3,
+      "relation_score": 0.0,
+      "genre_score": 0.5817,
+      "adjusted": 0.2663,
+      "block_detail": [
+        {
+          "block": "estatal",
+          "values": [
+            800,
+            700,
+            1500,
+            500,
+            2000
+          ],
+          "found": [
+            500,
+            2000
+          ],
+          "missing": [
+            700,
+            800,
+            1500
+          ],
+          "share": 0.4
+        },
+        {
+          "block": "local",
+          "values": [
+            800,
+            580,
+            1380,
+            500,
+            1880
+          ],
+          "found": [
+            500
+          ],
+          "missing": [
+            580,
+            800,
+            1380,
+            1880
+          ],
+          "share": 0.2
+        }
+      ],
+      "relations": {
+        "hit_count": 0,
+        "hit_total": 4,
+        "score": 0.0,
+        "hits": []
+      },
+      "top_partition": {
+        "cut_after_order": 8,
+        "cut_index": 7,
+        "a_sum": 5888,
+        "b_sum": 4574,
+        "a_n": 6,
+        "b_n": 14,
+        "ratio": 1.2873,
+        "score": 0.5636180330712304
+      },
+      "present_block_values": [
+        500,
+        500,
+        2000
+      ],
+      "features": [
+        {
+          "name": "dual_block",
+          "score": 0.5636180330712304,
+          "weight": 0.3,
+          "evidence": {
+            "evaluated": true,
+            "best_partition": {
+              "cut_after_order": 8,
+              "cut_index": 7,
+              "a_sum": 5888,
+              "b_sum": 4574,
+              "a_n": 6,
+              "b_n": 14,
+              "ratio": 1.2873,
+              "score": 0.5636180330712304
+            },
+            "total_sum": 10462
+          }
+        },
+        {
+          "name": "paired_equals",
+          "score": 0.0,
+          "weight": 0.15,
+          "evidence": {
+            "pair_count": 0,
+            "pairs": [],
+            "density": 0.0
+          }
+        },
+        {
+          "name": "terminal_summaries",
+          "score": 0.4,
+          "weight": 0.15,
+          "evidence": {
+            "terminals": [
+              {
+                "order": 8,
+                "value": 1737,
+                "role": "end_of_A"
+              }
+            ],
+            "near_scale_terminals": 0,
+            "median": 284
+          }
+        },
+        {
+          "name": "color_contrast_series",
+          "score": 0.446875,
+          "weight": 0.1,
+          "evidence": {
+            "series_of_three": 0,
+            "verification": "interpretation",
+            "note": "Colores del modelo QU1001 son asignación analítica; la fuente colonial no los registra.",
+            "a_colors": [
+              "AB",
+              "GG:RB",
+              "KB",
+              "W",
+              "W | RB | MB:GG",
+              "W:KB",
+              "W:MB"
+            ],
+            "b_colors": [
+              "AB",
+              "GG",
+              "GG%AB",
+              "GG:W",
+              "KB",
+              "KB | MB:KB-GG",
+              "MB",
+              "MB%W"
+            ],
+            "jaccard": 0.188
+          }
+        },
+        {
+          "name": "hierarchical_subtotals",
+          "score": 1.0,
+          "weight": 0.15,
+          "evidence": {
+            "matches": [
+              {
+                "orders": [
+                  5,
+                  8
+                ],
+                "sum": 2387,
+                "target": 2355.2,
+                "frac": 0.4,
+                "prox": 0.955,
+                "block": "A"
+              },
+              {
+                "orders": [
+                  6,
+                  8
+                ],
+                "sum": 2387,
+                "target": 2355.2,
+                "frac": 0.4,
+                "prox": 0.955,
+                "block": "A"
+              },
+              {
+                "orders": [
+                  3,
+                  4
+                ],
+                "sum": 1501,
+                "target": 1472.0,
+                "frac": 0.25,
+                "prox": 0.934,
+                "block": "A"
+              },
+              {
+                "orders": [
+                  12,
+                  18
+                ],
+                "sum": 1150,
+                "target": 1143.5,
+                "frac": 0.25,
+                "prox": 0.981,
+                "block": "B"
+              },
+              {
+                "orders": [
+                  13,
+                  21
+                ],
+                "sum": 1841,
+                "target": 1829.6,
+                "frac": 0.4,
+                "prox": 0.979,
+                "block": "B"
+              },
+              {
+                "orders": [
+                  11,
+                  18
+                ],
+                "sum": 1434,
+                "target": 1417.9,
+                "frac": 0.31,
+                "prox": 0.962,
+                "block": "B"
+              }
+            ],
+            "match_count": 6
+          }
+        },
+        {
+          "name": "spacing_break",
+          "score": 1.0,
+          "weight": 0.08,
+          "evidence": {
+            "n_groups_with_spacing": 3,
+            "spacings": [
+              {
+                "order": 1,
+                "spacing_cm": 0.8,
+                "group_id": 1014875
+              },
+              {
+                "order": 7,
+                "spacing_cm": 1.5,
+                "group_id": 1014876
+              },
+              {
+                "order": 20,
+                "spacing_cm": 21.2,
+                "group_id": 1014877
+              }
+            ],
+            "source": "bases2026 / exposición modelo Huánuco (corte espacial entre bloques)",
+            "verification": "interpretation",
+            "median_positive_cm": 1.5,
+            "max_spacing_cm": 21.2,
+            "max_over_median": 14.133,
+            "near_partition_cut": false
+          }
+        },
+        {
+          "name": "completeness",
+          "score": 0.8225274725274726,
+          "weight": 0.08,
+          "evidence": {
+            "n_l1": 28,
+            "n_usable": 20,
+            "n_color_complete": 28
+          }
+        },
+        {
+          "name": "admin_scale",
+          "score": 0.7307606311892438,
+          "weight": 0.12,
+          "evidence": {
+            "total": 10462,
+            "target": 3880
+          }
+        }
+      ],
+      "notes": [
+        "8 cuerdas L1 sin valor usable (NULL≠0); no entran en sumas.",
+        "Mejor partición tras orden 8: A=5888 / B=4574 (ratio 1.2873)."
+      ],
+      "specificity_p": 0.2289,
+      "specificity_significant": false,
+      "decoy_mean_share": 0.175,
+      "order_perm_p": 0.791,
+      "order_perm_significant": false,
+      "total_score": 0.2663
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "id": "huanuco",
+  "name": "Modelo etnohistórico de Huánuco",
+  "version": "0.2.0",
+  "status": "provisional",
+  "summary": "Estructura aritmética de dos bloques de servicios (estatales y locales) recogida en las bases oficiales. Se buscan sus valores y relaciones en los registros y se contrastan con modelos nulos y con estructuras señuelo. Una coincidencia no identifica ni descifra ningún quipu.",
+  "verification_note": "Los valores y sumas de los bloques están confirmados por las bases oficiales. Que esas sumas aparezcan como cuerdas agrupadas o contiguas, el peso de cada expectativa y las expectativas genéricas (cifras redondas, sumas adyacentes) son interpretaciones de este proyecto.",
+  "sources": [
+    {
+      "id": "bases2026",
+      "citation": "Bases oficiales de la Hackatón Global del Quipu 2026, modelo etnohistórico de Huánuco (comunicado por el equipo).",
+      "note": "Servicios estatales: (800 + 700) + 500 = 2000. Servicios locales: (800 + 580) + 500 = 1880. 4000 = cuatro waranqas como referencia administrativa. QU10001 es una reproducción moderna."
+    },
+    {
+      "id": "julien1988",
+      "citation": "Julien, C. J. (1988). How Inca decimal administration worked. Ethnohistory 35(3): 257-279.",
+      "note": "Jerarquía decimal de unidades administrativas (chunka 10, pachaka 100, waranqa 1000)."
+    },
+    {
+      "id": "kryvanta",
+      "citation": "Decisión metodológica de este proyecto (docs/METHODOLOGY.md).",
+      "note": "Interpretación operativa, no respaldada por la fuente."
+    }
+  ],
+  "structure": {
+    "blocks": [
+      {
+        "id": "estatal",
+        "label": "Servicios estatales",
+        "relations": [
+          { "operands": [800, 700], "result": 1500 },
+          { "operands": [1500, 500], "result": 2000 }
+        ],
+        "source": "bases2026",
+        "verification": "verified_source"
+      },
+      {
+        "id": "local",
+        "label": "Servicios locales",
+        "relations": [
+          { "operands": [800, 580], "result": 1380 },
+          { "operands": [1380, 500], "result": 1880 }
+        ],
+        "source": "bases2026",
+        "verification": "verified_source"
+      }
+    ],
+    "symmetry": "not_enforced",
+    "administrative_reference": {
+      "value": 4000,
+      "meaning": "Cuatro waranqas: referencia administrativa. No es un recuento de unidades domésticas ni un total que deba aparecer en las cuerdas; no se usa para puntuar.",
+      "source": "bases2026",
+      "verification": "verified_source"
+    }
+  },
+  "exclusions": [
+    {
+      "code": "QU10001",
+      "reason": "Reproducción moderna, no es un candidato arqueológico.",
+      "source": "bases2026"
+    }
+  ],
+  "eligibility": {
+    "min_cords": 5,
+    "min_value_completeness": 0.0
+  },
+  "expectations": [
+    {
+      "id": "block_values",
+      "label": "Valores de los bloques presentes",
+      "kind": "block_values",
+      "params": { "refine_below": 0.02, "refine_resamples": 199999 },
+      "weight": 0.5,
+      "rationale": "Proporción de valores distintos de cada bloque (800, 700, 1500, 500, 2000 / 800, 580, 1380, 500, 1880) presentes entre los valores completos. Cada bloque se evalúa por separado y sin exigir simetría. Se contrasta con registros simulados del mismo tamaño muestreados del corpus; el refinamiento usa 199 999 remuestreos para que el q-valor mínimo alcanzable (≈ nº de registros / 200 000) no impida la significación.",
+      "source": "bases2026",
+      "verification": "verified_source"
+    },
+    {
+      "id": "block_relations",
+      "label": "Relaciones de suma de los bloques localizadas",
+      "kind": "block_relations",
+      "params": { "window": 12 },
+      "weight": 0.3,
+      "rationale": "Una relación cuenta si sus tres valores están presentes y sus cuerdas comparten grupo validado o caen en una ventana de 12 cuerdas. La aritmética viene de las bases; la exigencia de proximidad es una interpretación.",
+      "source": "kryvanta",
+      "verification": "interpretation"
+    },
+    {
+      "id": "round_values",
+      "label": "Cifras decimales redondas",
+      "kind": "share_multiple_of_10",
+      "params": {},
+      "weight": 0.1,
+      "rationale": "Los valores de los bloques son múltiplos de 10; un registro de cuotas decimales tendería a cifras redondas. Expectativa genérica y débil.",
+      "source": "julien1988",
+      "verification": "interpretation"
+    },
+    {
+      "id": "summation",
+      "label": "Sumas adyacentes frente al azar",
+      "kind": "sum_cords_vs_null",
+      "params": { "max_window": 12, "min_target": 10, "mode": "adjacent", "refine_below": 0.02, "refine_resamples": 4999 },
+      "weight": 0.1,
+      "rationale": "Estructura genérica de subtotales y totales. No es específica de Huánuco.",
+      "source": "julien1988",
+      "verification": "interpretation"
+    }
+  ]
+}

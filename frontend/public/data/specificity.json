@@ -1,0 +1,48 @@
+{
+  "rows": [
+    {
+      "quipu_id": "QU0386",
+      "true_share": 0.6,
+      "decoy_mean_share": 0.0035,
+      "specificity_p": 0.005,
+      "significant_0_05": true
+    },
+    {
+      "quipu_id": "QU0458",
+      "true_share": 0.4,
+      "decoy_mean_share": 0.0,
+      "specificity_p": 0.005,
+      "significant_0_05": true
+    },
+    {
+      "quipu_id": "QU0497",
+      "true_share": 0.3,
+      "decoy_mean_share": 0.002,
+      "specificity_p": 0.005,
+      "significant_0_05": true
+    },
+    {
+      "quipu_id": "QU0078",
+      "true_share": 0.3,
+      "decoy_mean_share": 0.166,
+      "specificity_p": 0.194,
+      "significant_0_05": false
+    },
+    {
+      "quipu_id": "QU0528",
+      "true_share": 0.3,
+      "decoy_mean_share": 0.175,
+      "specificity_p": 0.2289,
+      "significant_0_05": false
+    }
+  ],
+  "corpus_controls": {
+    "max_statistic_p": 0.5323,
+    "records_with_ge3_block_values": 1,
+    "decoy_ge3_mean": 3.165,
+    "decoy_ge3_p": 0.9801,
+    "n_decoys": 200
+  },
+  "conclusion": "Modelo Huánuco v0.2.0 (bloques oficiales). 560 registros evaluados. 1 tienen ≥3 valores de un bloque (media señuelos 3.2, p=0.980). Mejor block_share del corpus frente al mejor señuelo: p_max=0.532. Coincidir con el modelo no identifica ni descifra un quipu.",
+  "reading": "QU0386 supera señuelos en presencia de valores de bloque (p=0.005), pero el estadístico máximo del corpus tiene p=0.532. Interpretar con cautela."
+}

@@ -1,0 +1,527 @@
+{
+  "quipu_id": "QU1001",
+  "alias": "Huánuco (modern reconstruction)",
+  "state_target": 2000,
+  "local_target": 1880,
+  "state_sum": 2000,
+  "local_sum": 1880,
+  "asymmetry_note": "Local suma 1880 (subgrupo 580), no 2000. No forzar simetría.",
+  "groups": [
+    {
+      "id": 1,
+      "name": "estatal_pareja_400",
+      "orders": [
+        1,
+        2
+      ],
+      "sum": 800,
+      "block": "estatal"
+    },
+    {
+      "id": 2,
+      "name": "estatal_yanaconas_mitmas",
+      "orders": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "sum": 700,
+      "block": "estatal"
+    },
+    {
+      "id": 3,
+      "name": "local_extractores_tejedores",
+      "orders": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sum": 800,
+      "block": "local"
+    },
+    {
+      "id": 4,
+      "name": "local_pastores_productores",
+      "orders": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "sum": 580,
+      "block": "local"
+    },
+    {
+      "id": 5,
+      "name": "fuera_de_suma",
+      "orders": [
+        22,
+        23,
+        24
+      ],
+      "sum": 148,
+      "block": "excluido"
+    },
+    {
+      "id": 6,
+      "name": "estatal_terminal_500",
+      "orders": [
+        25
+      ],
+      "sum": 500,
+      "block": "estatal"
+    },
+    {
+      "id": 7,
+      "name": "local_terminal_500",
+      "orders": [
+        26
+      ],
+      "sum": 500,
+      "block": "local"
+    }
+  ],
+  "cords": [
+    {
+      "cord_id": "huanuco:cord:1",
+      "recorded_order": 1,
+      "total_value": 400,
+      "color_pattern": "W",
+      "value_status": "available",
+      "color_status": "complete",
+      "okr_level": 1,
+      "parent_cord_id": null,
+      "okr_group_id": null,
+      "group_spacing_cm": 2.0
+    },
+    {
+      "cord_id": "huanuco:cord:2",
+      "recorded_order": 2,
+      "total_value": 400,
+      "color_pattern": "W:KB",
+      "value_status": "available",
+      "color_status": "complete",
+      "okr_level": 1,
+      "parent_cord_id": null,
+      "okr_group_id": null,
+      "group_spacing_cm": 2.0
+    },
+    {
+      "cord_id": "huanuco:cord:3",
+      "recorded_order": 3,
+      "total_value": 150,
+      "color_pattern": "KB",
+      "value_status": "available",
+      "color_status": "complete",
+      "okr_level": 1,
+      "parent_cord_id": null,
+      "okr_group_id": null,
+      "group_spacing_cm": 4.0
+    },
+    {
+      "cord_id": "huanuco:cord:4",
+      "recorded_order": 4,
+      "total_value": 150,
+      "color_pattern": "KB",
+      "value_status": "available",
+      "color_status": "complete",
+      "okr_level": 1,
+      "parent_cord_id": null,
+      "okr_group_id": null,
+      "group_spacing_cm": 4.0
+    },
+    {
+      "cord_id": "huanuco:cord:5",
+      "recorded_order": 5,
+      "total_value": 200,
+      "color_pattern": "W",
+      "value_status": "available",
+      "color_status": "complete",
+      "okr_level": 1,
+      "parent_cord_id": null,
+      "okr_group_id": null,
+      "group_spacing_cm": 4.0
+    },
+    {
+      "cord_id": "huanuco:cord:6",
+      "recorded_order": 6,
+      "total_value": 200,
+      "color_pattern": "W",
+      "value_status": "available",
+      "color_status": "complete",
+      "okr_level": 1,
+      "parent_cord_id": null,
+      "okr_group_id": null,
+      "group_spacing_cm": 4.0
+    },
+    {
+      "cord_id": "huanuco:cord:7",
+      "recorded_order": 7,
+      "total_value": 120,
+      "color_pattern": "AB",
+      "value_status": "available",
+      "color_status": "complete",
+      "okr_level": 1,
+      "parent_cord_id": null,
+      "okr_group_id": null,
+      "group_spacing_cm": 2.0
+    },
+    {
+      "cord_id": "huanuco:cord:8",
+      "recorded_order": 8,
+      "total_value": 60,
+      "color_pattern": "AB",
+      "value_status": "available",
+      "color_status": "complete",
+      "okr_level": 1,
+      "parent_cord_id": null,
+      "okr_group_id": null,
+      "group_spacing_cm": 2.0
+    },
+    {
+      "cord_id": "huanuco:cord:9",
+      "recorded_order": 9,
+      "total_value": 120,
+      "color_pattern": "AB",
+      "value_status": "available",
+      "color_status": "complete",
+      "okr_level": 1,
+      "parent_cord_id": null,
+      "okr_group_id": null,
+      "group_spacing_cm": 2.0
+    },
+    {
+      "cord_id": "huanuco:cord:10",
+      "recorded_order": 10,
+      "total_value": 60,
+      "color_pattern": "AB",
+      "value_status": "available",
+      "color_status": "complete",
+      "okr_level": 1,
+      "parent_cord_id": null,
+      "okr_group_id": null,
+      "group_spacing_cm": 2.0
+    },
+    {
+      "cord_id": "huanuco:cord:11",
+      "recorded_order": 11,
+      "total_value": 400,
+      "color_pattern": "W",
+      "value_status": "available",
+      "color_status": "complete",
+      "okr_level": 1,
+      "parent_cord_id": null,
+      "okr_group_id": null,
+      "group_spacing_cm": 2.0
+    },
+    {
+      "cord_id": "huanuco:cord:12",
+      "recorded_order": 12,
+      "total_value": 40,
+      "color_pattern": "W",
+      "value_status": "available",
+      "color_status": "complete",
+      "okr_level": 1,
+      "parent_cord_id": null,
+      "okr_group_id": null,
+      "group_spacing_cm": 2.0
+    },
+    {
+      "cord_id": "huanuco:cord:13",
+      "recorded_order": 13,
+      "total_value": 240,
+      "color_pattern": "AB",
+      "value_status": "available",
+      "color_status": "complete",
+      "okr_level": 1,
+      "parent_cord_id": null,
+      "okr_group_id": null,
+      "group_spacing_cm": 3.0
+    },
+    {
+      "cord_id": "huanuco:cord:14",
+      "recorded_order": 14,
+      "total_value": 40,
+      "color_pattern": "W",
+      "value_status": "available",
+      "color_status": "complete",
+      "okr_level": 1,
+      "parent_cord_id": null,
+      "okr_group_id": null,
+      "group_spacing_cm": 3.0
+    },
+    {
+      "cord_id": "huanuco:cord:15",
+      "recorded_order": 15,
+      "total_value": 40,
+      "color_pattern": "W",
+      "value_status": "available",
+      "color_status": "complete",
+      "okr_level": 1,
+      "parent_cord_id": null,
+      "okr_group_id": null,
+      "group_spacing_cm": 3.0
+    },
+    {
+      "cord_id": "huanuco:cord:16",
+      "recorded_order": 16,
+      "total_value": 40,
+      "color_pattern": "W",
+      "value_status": "available",
+      "color_status": "complete",
+      "okr_level": 1,
+      "parent_cord_id": null,
+      "okr_group_id": null,
+      "group_spacing_cm": 3.0
+    },
+    {
+      "cord_id": "huanuco:cord:17",
+      "recorded_order": 17,
+      "total_value": 60,
+      "color_pattern": "W",
+      "value_status": "available",
+      "color_status": "complete",
+      "okr_level": 1,
+      "parent_cord_id": null,
+      "okr_group_id": null,
+      "group_spacing_cm": 3.0
+    },
+    {
+      "cord_id": "huanuco:cord:18",
+      "recorded_order": 18,
+      "total_value": 40,
+      "color_pattern": "AB",
+      "value_status": "available",
+      "color_status": "complete",
+      "okr_level": 1,
+      "parent_cord_id": null,
+      "okr_group_id": null,
+      "group_spacing_cm": 3.0
+    },
+    {
+      "cord_id": "huanuco:cord:19",
+      "recorded_order": 19,
+      "total_value": 40,
+      "color_pattern": "W",
+      "value_status": "available",
+      "color_status": "complete",
+      "okr_level": 1,
+      "parent_cord_id": null,
+      "okr_group_id": null,
+      "group_spacing_cm": 3.0
+    },
+    {
+      "cord_id": "huanuco:cord:20",
+      "recorded_order": 20,
+      "total_value": 40,
+      "color_pattern": "W",
+      "value_status": "available",
+      "color_status": "complete",
+      "okr_level": 1,
+      "parent_cord_id": null,
+      "okr_group_id": null,
+      "group_spacing_cm": 3.0
+    },
+    {
+      "cord_id": "huanuco:cord:21",
+      "recorded_order": 21,
+      "total_value": 40,
+      "color_pattern": "W",
+      "value_status": "available",
+      "color_status": "complete",
+      "okr_level": 1,
+      "parent_cord_id": null,
+      "okr_group_id": null,
+      "group_spacing_cm": 3.0
+    },
+    {
+      "cord_id": "huanuco:cord:22",
+      "recorded_order": 22,
+      "total_value": 68,
+      "color_pattern": "BL",
+      "value_status": "available",
+      "color_status": "complete",
+      "okr_level": 1,
+      "parent_cord_id": null,
+      "okr_group_id": null,
+      "group_spacing_cm": 6.0
+    },
+    {
+      "cord_id": "huanuco:cord:23",
+      "recorded_order": 23,
+      "total_value": 40,
+      "color_pattern": "GG",
+      "value_status": "available",
+      "color_status": "complete",
+      "okr_level": 1,
+      "parent_cord_id": null,
+      "okr_group_id": null,
+      "group_spacing_cm": 6.0
+    },
+    {
+      "cord_id": "huanuco:cord:24",
+      "recorded_order": 24,
+      "total_value": 40,
+      "color_pattern": "GG",
+      "value_status": "available",
+      "color_status": "complete",
+      "okr_level": 1,
+      "parent_cord_id": null,
+      "okr_group_id": null,
+      "group_spacing_cm": 6.0
+    },
+    {
+      "cord_id": "huanuco:cord:25",
+      "recorded_order": 25,
+      "total_value": 500,
+      "color_pattern": "W",
+      "value_status": "available",
+      "color_status": "complete",
+      "okr_level": 1,
+      "parent_cord_id": null,
+      "okr_group_id": null,
+      "group_spacing_cm": 2.0
+    },
+    {
+      "cord_id": "huanuco:cord:26",
+      "recorded_order": 26,
+      "total_value": 500,
+      "color_pattern": "W:KB",
+      "value_status": "available",
+      "color_status": "complete",
+      "okr_level": 1,
+      "parent_cord_id": null,
+      "okr_group_id": null,
+      "group_spacing_cm": null
+    },
+    {
+      "cord_id": "huanuco:cord:3.1",
+      "recorded_order": 1,
+      "total_value": 10,
+      "color_pattern": "BL",
+      "value_status": "available",
+      "color_status": "complete",
+      "okr_level": 2,
+      "parent_cord_id": "huanuco:cord:3",
+      "okr_group_id": null,
+      "group_spacing_cm": null
+    },
+    {
+      "cord_id": "huanuco:cord:4.1",
+      "recorded_order": 1,
+      "total_value": 20,
+      "color_pattern": "BL",
+      "value_status": "available",
+      "color_status": "complete",
+      "okr_level": 2,
+      "parent_cord_id": "huanuco:cord:4",
+      "okr_group_id": null,
+      "group_spacing_cm": null
+    }
+  ],
+  "source": "Visita 1549 chupaychos / modelo Alejo Rojas",
+  "ethno_notes": [
+    "El contraste estatal/local está en la pregunta colonial: servicios al Inca en el Cuzco e fuera de él.",
+    "4000 = 4 waranqas de referencia administrativa, no un censo literal de tributarios.",
+    "400 se lee como unidades domésticas/parejas, no como 200 varones.",
+    "Entre el tramo estatal (hasta #6) y el local (#7…) se espera un corte espacial / salto de espaciado.",
+    "Los colores del modelo QU1001 son asignación analítica del especialista; la visita no registra colores.",
+    "Cuerdas añadidas en otro evento histórico (p.ej. post-1523) no definen el sistema madre ~1490."
+  ],
+  "local_categories": [
+    "Extractores",
+    "Tejedores",
+    "Pastores",
+    "Productores",
+    "Cazadores",
+    "Artesanos"
+  ],
+  "color_policy": {
+    "status": "interpretation",
+    "note": "Color en QU1001 ≠ dato colonial. En el corpus arqueológico el color sí viene de OKR; el contraste cromático del modelo es hipótesis operativa."
+  },
+  "reference": {
+    "id": "huanuco",
+    "version": "0.2.0",
+    "status": "provisional",
+    "blocks": [
+      {
+        "id": "estatal",
+        "label": "Servicios estatales",
+        "relations": [
+          {
+            "operands": [
+              800,
+              700
+            ],
+            "result": 1500
+          },
+          {
+            "operands": [
+              1500,
+              500
+            ],
+            "result": 2000
+          }
+        ],
+        "source": "bases2026",
+        "verification": "verified_source"
+      },
+      {
+        "id": "local",
+        "label": "Servicios locales",
+        "relations": [
+          {
+            "operands": [
+              800,
+              580
+            ],
+            "result": 1380
+          },
+          {
+            "operands": [
+              1380,
+              500
+            ],
+            "result": 1880
+          }
+        ],
+        "source": "bases2026",
+        "verification": "verified_source"
+      }
+    ],
+    "symmetry": "not_enforced",
+    "administrative_reference": {
+      "value": 4000,
+      "meaning": "Cuatro waranqas: referencia administrativa. No es un recuento de unidades domésticas ni un total que deba aparecer en las cuerdas; no se usa para puntuar.",
+      "source": "bases2026",
+      "verification": "verified_source"
+    },
+    "official_values": [
+      [
+        800,
+        700,
+        1500,
+        500,
+        2000
+      ],
+      [
+        800,
+        580,
+        1380,
+        500,
+        1880
+      ]
+    ]
+  },
+  "disclaimer": "Estructura aritmética de dos bloques de servicios (estatales y locales) recogida en las bases oficiales. Se buscan sus valores y relaciones en los registros y se contrastan con modelos nulos y con estructuras señuelo. Una coincidencia no identifica ni descifra ningún quipu."
+}

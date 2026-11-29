@@ -1,0 +1,5588 @@
+{
+  "model": {
+    "quipu_id": "QU1001",
+    "alias": "Huánuco (modern reconstruction)",
+    "state_target": 2000,
+    "local_target": 1880,
+    "state_sum": 2000,
+    "local_sum": 1880,
+    "asymmetry_note": "Local suma 1880 (subgrupo 580), no 2000. No forzar simetría.",
+    "groups": [
+      {
+        "id": 1,
+        "name": "estatal_pareja_400",
+        "orders": [
+          1,
+          2
+        ],
+        "sum": 800,
+        "block": "estatal"
+      },
+      {
+        "id": 2,
+        "name": "estatal_yanaconas_mitmas",
+        "orders": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "sum": 700,
+        "block": "estatal"
+      },
+      {
+        "id": 3,
+        "name": "local_extractores_tejedores",
+        "orders": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "sum": 800,
+        "block": "local"
+      },
+      {
+        "id": 4,
+        "name": "local_pastores_productores",
+        "orders": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "sum": 580,
+        "block": "local"
+      },
+      {
+        "id": 5,
+        "name": "fuera_de_suma",
+        "orders": [
+          22,
+          23,
+          24
+        ],
+        "sum": 148,
+        "block": "excluido"
+      },
+      {
+        "id": 6,
+        "name": "estatal_terminal_500",
+        "orders": [
+          25
+        ],
+        "sum": 500,
+        "block": "estatal"
+      },
+      {
+        "id": 7,
+        "name": "local_terminal_500",
+        "orders": [
+          26
+        ],
+        "sum": 500,
+        "block": "local"
+      }
+    ],
+    "cords": [
+      {
+        "cord_id": "huanuco:cord:1",
+        "recorded_order": 1,
+        "total_value": 400,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": null,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "huanuco:cord:2",
+        "recorded_order": 2,
+        "total_value": 400,
+        "color_pattern": "W:KB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": null,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "huanuco:cord:3",
+        "recorded_order": 3,
+        "total_value": 150,
+        "color_pattern": "KB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": null,
+        "group_spacing_cm": 4.0
+      },
+      {
+        "cord_id": "huanuco:cord:4",
+        "recorded_order": 4,
+        "total_value": 150,
+        "color_pattern": "KB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": null,
+        "group_spacing_cm": 4.0
+      },
+      {
+        "cord_id": "huanuco:cord:5",
+        "recorded_order": 5,
+        "total_value": 200,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": null,
+        "group_spacing_cm": 4.0
+      },
+      {
+        "cord_id": "huanuco:cord:6",
+        "recorded_order": 6,
+        "total_value": 200,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": null,
+        "group_spacing_cm": 4.0
+      },
+      {
+        "cord_id": "huanuco:cord:7",
+        "recorded_order": 7,
+        "total_value": 120,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": null,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "huanuco:cord:8",
+        "recorded_order": 8,
+        "total_value": 60,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": null,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "huanuco:cord:9",
+        "recorded_order": 9,
+        "total_value": 120,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": null,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "huanuco:cord:10",
+        "recorded_order": 10,
+        "total_value": 60,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": null,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "huanuco:cord:11",
+        "recorded_order": 11,
+        "total_value": 400,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": null,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "huanuco:cord:12",
+        "recorded_order": 12,
+        "total_value": 40,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": null,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "huanuco:cord:13",
+        "recorded_order": 13,
+        "total_value": 240,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": null,
+        "group_spacing_cm": 3.0
+      },
+      {
+        "cord_id": "huanuco:cord:14",
+        "recorded_order": 14,
+        "total_value": 40,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": null,
+        "group_spacing_cm": 3.0
+      },
+      {
+        "cord_id": "huanuco:cord:15",
+        "recorded_order": 15,
+        "total_value": 40,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": null,
+        "group_spacing_cm": 3.0
+      },
+      {
+        "cord_id": "huanuco:cord:16",
+        "recorded_order": 16,
+        "total_value": 40,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": null,
+        "group_spacing_cm": 3.0
+      },
+      {
+        "cord_id": "huanuco:cord:17",
+        "recorded_order": 17,
+        "total_value": 60,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": null,
+        "group_spacing_cm": 3.0
+      },
+      {
+        "cord_id": "huanuco:cord:18",
+        "recorded_order": 18,
+        "total_value": 40,
+        "color_pattern": "AB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": null,
+        "group_spacing_cm": 3.0
+      },
+      {
+        "cord_id": "huanuco:cord:19",
+        "recorded_order": 19,
+        "total_value": 40,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": null,
+        "group_spacing_cm": 3.0
+      },
+      {
+        "cord_id": "huanuco:cord:20",
+        "recorded_order": 20,
+        "total_value": 40,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": null,
+        "group_spacing_cm": 3.0
+      },
+      {
+        "cord_id": "huanuco:cord:21",
+        "recorded_order": 21,
+        "total_value": 40,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": null,
+        "group_spacing_cm": 3.0
+      },
+      {
+        "cord_id": "huanuco:cord:22",
+        "recorded_order": 22,
+        "total_value": 68,
+        "color_pattern": "BL",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": null,
+        "group_spacing_cm": 6.0
+      },
+      {
+        "cord_id": "huanuco:cord:23",
+        "recorded_order": 23,
+        "total_value": 40,
+        "color_pattern": "GG",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": null,
+        "group_spacing_cm": 6.0
+      },
+      {
+        "cord_id": "huanuco:cord:24",
+        "recorded_order": 24,
+        "total_value": 40,
+        "color_pattern": "GG",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": null,
+        "group_spacing_cm": 6.0
+      },
+      {
+        "cord_id": "huanuco:cord:25",
+        "recorded_order": 25,
+        "total_value": 500,
+        "color_pattern": "W",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": null,
+        "group_spacing_cm": 2.0
+      },
+      {
+        "cord_id": "huanuco:cord:26",
+        "recorded_order": 26,
+        "total_value": 500,
+        "color_pattern": "W:KB",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 1,
+        "parent_cord_id": null,
+        "okr_group_id": null,
+        "group_spacing_cm": null
+      },
+      {
+        "cord_id": "huanuco:cord:3.1",
+        "recorded_order": 1,
+        "total_value": 10,
+        "color_pattern": "BL",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 2,
+        "parent_cord_id": "huanuco:cord:3",
+        "okr_group_id": null,
+        "group_spacing_cm": null
+      },
+      {
+        "cord_id": "huanuco:cord:4.1",
+        "recorded_order": 1,
+        "total_value": 20,
+        "color_pattern": "BL",
+        "value_status": "available",
+        "color_status": "complete",
+        "okr_level": 2,
+        "parent_cord_id": "huanuco:cord:4",
+        "okr_group_id": null,
+        "group_spacing_cm": null
+      }
+    ],
+    "source": "Visita 1549 chupaychos / modelo Alejo Rojas",
+    "ethno_notes": [
+      "El contraste estatal/local está en la pregunta colonial: servicios al Inca en el Cuzco e fuera de él.",
+      "4000 = 4 waranqas de referencia administrativa, no un censo literal de tributarios.",
+      "400 se lee como unidades domésticas/parejas, no como 200 varones.",
+      "Entre el tramo estatal (hasta #6) y el local (#7…) se espera un corte espacial / salto de espaciado.",
+      "Los colores del modelo QU1001 son asignación analítica del especialista; la visita no registra colores.",
+      "Cuerdas añadidas en otro evento histórico (p.ej. post-1523) no definen el sistema madre ~1490."
+    ],
+    "local_categories": [
+      "Extractores",
+      "Tejedores",
+      "Pastores",
+      "Productores",
+      "Cazadores",
+      "Artesanos"
+    ],
+    "color_policy": {
+      "status": "interpretation",
+      "note": "Color en QU1001 ≠ dato colonial. En el corpus arqueológico el color sí viene de OKR; el contraste cromático del modelo es hipótesis operativa."
+    },
+    "reference": {
+      "id": "huanuco",
+      "version": "0.2.0",
+      "status": "provisional",
+      "blocks": [
+        {
+          "id": "estatal",
+          "label": "Servicios estatales",
+          "relations": [
+            {
+              "operands": [
+                800,
+                700
+              ],
+              "result": 1500
+            },
+            {
+              "operands": [
+                1500,
+                500
+              ],
+              "result": 2000
+            }
+          ],
+          "source": "bases2026",
+          "verification": "verified_source"
+        },
+        {
+          "id": "local",
+          "label": "Servicios locales",
+          "relations": [
+            {
+              "operands": [
+                800,
+                580
+              ],
+              "result": 1380
+            },
+            {
+              "operands": [
+                1380,
+                500
+              ],
+              "result": 1880
+            }
+          ],
+          "source": "bases2026",
+          "verification": "verified_source"
+        }
+      ],
+      "symmetry": "not_enforced",
+      "administrative_reference": {
+        "value": 4000,
+        "meaning": "Cuatro waranqas: referencia administrativa. No es un recuento de unidades domésticas ni un total que deba aparecer en las cuerdas; no se usa para puntuar.",
+        "source": "bases2026",
+        "verification": "verified_source"
+      },
+      "official_values": [
+        [
+          800,
+          700,
+          1500,
+          500,
+          2000
+        ],
+        [
+          800,
+          580,
+          1380,
+          500,
+          1880
+        ]
+      ]
+    },
+    "disclaimer": "Estructura aritmética de dos bloques de servicios (estatales y locales) recogida en las bases oficiales. Se buscan sus valores y relaciones en los registros y se contrastan con modelos nulos y con estructuras señuelo. Una coincidencia no identifica ni descifra ningún quipu."
+  },
+  "method": {
+    "question": 2,
+    "secondary": [
+      1,
+      3
+    ],
+    "hybrid": true,
+    "sources": [
+      "Firma Huánuco (género estructural)",
+      "Kryvanta E07 (bloques + señuelos)"
+    ],
+    "weights": {
+      "block_values": 0.5,
+      "block_relations": 0.3,
+      "genre_signature": 0.2
+    },
+    "n_decoys": 200,
+    "n_perm": 200,
+    "seed": 1549,
+    "null_policy": "NULL / no available → excluded from sums (not zero)",
+    "corpus": "Open Quipu Medium"
+  },
+  "ranking": [
+    {
+      "quipu_id": "QU0386",
+      "alias": "UR162",
+      "museum": "Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",
+      "n_l1": 17,
+      "n_usable": 14,
+      "block_share": 0.6,
+      "relation_score": 0.25,
+      "genre_score": 0.6173,
+      "adjusted": 0.4985,
+      "block_detail": [
+        {
+          "block": "estatal",
+          "values": [
+            800,
+            700,
+            1500,
+            500,
+            2000
+          ],
+          "found": [
+            500,
+            800,
+            1500,
+            2000
+          ],
+          "missing": [
+            700
+          ],
+          "share": 0.8
+        },
+        {
+          "block": "local",
+          "values": [
+            800,
+            580,
+            1380,
+            500,
+            1880
+          ],
+          "found": [
+            500,
+            800
+          ],
+          "missing": [
+            580,
+            1380,
+            1880
+          ],
+          "share": 0.4
+        }
+      ],
+      "relations": {
+        "hit_count": 1,
+        "hit_total": 4,
+        "score": 0.25,
+        "hits": [
+          {
+            "block": "estatal",
+            "operands": [
+              1500,
+              500
+            ],
+            "result": 2000,
+            "span_ok": true
+          }
+        ]
+      },
+      "top_partition": {
+        "cut_after_order": 11,
+        "cut_index": 10,
+        "a_sum": 10660,
+        "b_sum": 17750,
+        "a_n": 9,
+        "b_n": 5,
+        "ratio": 0.6006,
+        "score": 0.40598084507042254
+      },
+      "present_block_values": [
+        500,
+        500,
+        800,
+        800,
+        1500,
+        2000
+      ],
+      "features": [
+        {
+          "name": "dual_block",
+          "score": 0.40598084507042254,
+          "weight": 0.3,
+          "evidence": {
+            "evaluated": true,
+            "best_partition": {
+              "cut_after_order": 11,
+              "cut_index": 10,
+              "a_sum": 10660,
+              "b_sum": 17750,
+              "a_n": 9,
+              "b_n": 5,
+              "ratio": 0.6006,
+              "score": 0.40598084507042254
+            },
+            "total_sum": 28410
+          }
+        },
+        {
+          "name": "paired_equals",
+          "score": 0.40816326530612246,
+          "weight": 0.15,
+          "evidence": {
+            "pair_count": 1,
+            "pairs": [
+              {
+                "orders": [
+                  6,
+                  8
+                ],
+                "value": 500,
+                "gap": true
+              }
+            ],
+            "density": 0.143
+          }
+        },
+        {
+          "name": "terminal_summaries",
+          "score": 1.0,
+          "weight": 0.15,
+          "evidence": {
+            "terminals": [
+              {
+                "order": 16,
+                "value": 2410,
+                "role": "tail"
+              },
+              {
+                "order": 11,
+                "value": 4100,
+                "role": "end_of_A"
+              }
+            ],
+            "near_scale_terminals": 2,
+            "median": 1500
+          }
+        },
+        {
+          "name": "color_contrast_series",
+          "score": 0.36666666666666675,
+          "weight": 0.1,
+          "evidence": {
+            "series_of_three": 0,
+            "verification": "interpretation",
+            "note": "Colores del modelo QU1001 son asignación analítica; la fuente colonial no los registra.",
+            "a_colors": [
+              "AB",
+              "AB:W",
+              "G",
+              "HB",
+              "HB:W",
+              "MB"
+            ],
+            "b_colors": [
+              "AB",
+              "HB",
+              "KB",
+              "LK",
+              "MB",
+              "W"
+            ],
+            "jaccard": 0.333
+          }
+        },
+        {
+          "name": "hierarchical_subtotals",
+          "score": 1.0,
+          "weight": 0.15,
+          "evidence": {
+            "matches": [
+              {
+                "orders": [
+                  5,
+                  7
+                ],
+                "sum": 3300,
+                "target": 3304.6,
+                "frac": 0.31,
+                "prox": 0.995,
+                "block": "A"
+              },
+              {
+                "orders": [
+                  7,
+                  9
+                ],
+                "sum": 4330,
+                "target": 4264.0,
+                "frac": 0.4,
+                "prox": 0.948,
+                "block": "A"
+              },
+              {
+                "orders": [
+                  5,
+                  8
+                ],
+                "sum": 3800,
+                "target": 3731.0,
+                "frac": 0.35,
+                "prox": 0.938,
+                "block": "A"
+              },
+              {
+                "orders": [
+                  15,
+                  17
+                ],
+                "sum": 6270,
+                "target": 6212.5,
+                "frac": 0.35,
+                "prox": 0.969,
+                "block": "B"
+              },
+              {
+                "orders": [
+                  14,
+                  17
+                ],
+                "sum": 7770,
+                "target": 7632.5,
+                "frac": 0.43,
+                "prox": 0.94,
+                "block": "B"
+              },
+              {
+                "orders": [
+                  14,
+                  16
+                ],
+                "sum": 7270,
+                "target": 7100.0,
+                "frac": 0.4,
+                "prox": 0.92,
+                "block": "B"
+              }
+            ],
+            "match_count": 6
+          }
+        },
+        {
+          "name": "spacing_break",
+          "score": 0.75,
+          "weight": 0.08,
+          "evidence": {
+            "n_groups_with_spacing": 4,
+            "spacings": [
+              {
+                "order": 1,
+                "spacing_cm": 2.0,
+                "group_id": 1013869
+              },
+              {
+                "order": 5,
+                "spacing_cm": 1.0,
+                "group_id": 1013870
+              },
+              {
+                "order": 9,
+                "spacing_cm": 1.5,
+                "group_id": 1013871
+              },
+              {
+                "order": 14,
+                "spacing_cm": 6.5,
+                "group_id": 1013872
+              }
+            ],
+            "source": "bases2026 / exposición modelo Huánuco (corte espacial entre bloques)",
+            "verification": "interpretation",
+            "median_positive_cm": 2.0,
+            "max_spacing_cm": 6.5,
+            "max_over_median": 3.25,
+            "near_partition_cut": false
+          }
+        },
+        {
+          "name": "completeness",
+          "score": 0.783726567550097,
+          "weight": 0.08,
+          "evidence": {
+            "n_l1": 17,
+            "n_usable": 14,
+            "n_color_complete": 17
+          }
+        },
+        {
+          "name": "admin_scale",
+          "score": 0.45960030741954483,
+          "weight": 0.12,
+          "evidence": {
+            "total": 28410,
+            "target": 3880
+          }
+        }
+      ],
+      "notes": [
+        "3 cuerdas L1 sin valor usable (NULL≠0); no entran en sumas.",
+        "Mejor partición tras orden 11: A=10660 / B=17750 (ratio 0.6006)."
+      ],
+      "specificity_p": 0.005,
+      "specificity_significant": true,
+      "decoy_mean_share": 0.0035,
+      "order_perm_p": 0.5075,
+      "order_perm_significant": false,
+      "total_score": 0.4985
+    },
+    {
+      "quipu_id": "QU0458",
+      "alias": "UR237",
+      "museum": "Ethnologisches Museum, Berlin, Germany",
+      "n_l1": 30,
+      "n_usable": 26,
+      "block_share": 0.4,
+      "relation_score": 0.0,
+      "genre_score": 0.8078,
+      "adjusted": 0.3616,
+      "block_detail": [
+        {
+          "block": "estatal",
+          "values": [
+            800,
+            700,
+            1500,
+            500,
+            2000
+          ],
+          "found": [
+            500,
+            800
+          ],
+          "missing": [
+            700,
+            1500,
+            2000
+          ],
+          "share": 0.4
+        },
+        {
+          "block": "local",
+          "values": [
+            800,
+            580,
+            1380,
+            500,
+            1880
+          ],
+          "found": [
+            500,
+            800
+          ],
+          "missing": [
+            580,
+            1380,
+            1880
+          ],
+          "share": 0.4
+        }
+      ],
+      "relations": {
+        "hit_count": 0,
+        "hit_total": 4,
+        "score": 0.0,
+        "hits": []
+      },
+      "top_partition": {
+        "cut_after_order": 15,
+        "cut_index": 14,
+        "a_sum": 1505,
+        "b_sum": 1347,
+        "a_n": 14,
+        "b_n": 12,
+        "ratio": 1.1173,
+        "score": 0.8668631158549516
+      },
+      "present_block_values": [
+        500,
+        500,
+        800,
+        800
+      ],
+      "features": [
+        {
+          "name": "dual_block",
+          "score": 0.8668631158549516,
+          "weight": 0.3,
+          "evidence": {
+            "evaluated": true,
+            "best_partition": {
+              "cut_after_order": 15,
+              "cut_index": 14,
+              "a_sum": 1505,
+              "b_sum": 1347,
+              "a_n": 14,
+              "b_n": 12,
+              "ratio": 1.1173,
+              "score": 0.8668631158549516
+            },
+            "total_sum": 2852
+          }
+        },
+        {
+          "name": "paired_equals",
+          "score": 0.6593406593406594,
+          "weight": 0.15,
+          "evidence": {
+            "pair_count": 3,
+            "pairs": [
+              {
+                "orders": [
+                  4,
+                  5
+                ],
+                "value": 10
+              },
+              {
+                "orders": [
+                  5,
+                  6
+                ],
+                "value": 10
+              },
+              {
+                "orders": [
+                  21,
+                  22
+                ],
+                "value": 40
+              }
+            ],
+            "density": 0.231
+          }
+        },
+        {
+          "name": "terminal_summaries",
+          "score": 0.4,
+          "weight": 0.15,
+          "evidence": {
+            "terminals": [
+              {
+                "order": 15,
+                "value": 215,
+                "role": "end_of_A"
+              }
+            ],
+            "near_scale_terminals": 0,
+            "median": 40
+          }
+        },
+        {
+          "name": "color_contrast_series",
+          "score": 0.8625,
+          "weight": 0.1,
+          "evidence": {
+            "series_of_three": 2,
+            "verification": "interpretation",
+            "note": "Colores del modelo QU1001 son asignación analítica; la fuente colonial no los registra.",
+            "a_colors": [
+              "AB",
+              "GG:YB",
+              "KB:MB",
+              "MB",
+              "MB:AB"
+            ],
+            "b_colors": [
+              "AB",
+              "HB",
+              "HB:RL",
+              "MB",
+              "W"
+            ],
+            "jaccard": 0.25
+          }
+        },
+        {
+          "name": "hierarchical_subtotals",
+          "score": 1.0,
+          "weight": 0.15,
+          "evidence": {
+            "matches": [
+              {
+                "orders": [
+                  2,
+                  5
+                ],
+                "sum": 600,
+                "target": 602.0,
+                "frac": 0.4,
+                "prox": 0.989,
+                "block": "A"
+              },
+              {
+                "orders": [
+                  9,
+                  12
+                ],
+                "sum": 378,
+                "target": 376.2,
+                "frac": 0.25,
+                "prox": 0.984,
+                "block": "A"
+              },
+              {
+                "orders": [
+                  1,
+                  4
+                ],
+                "sum": 599,
+                "target": 602.0,
+                "frac": 0.4,
+                "prox": 0.983,
+                "block": "A"
+              },
+              {
+                "orders": [
+                  16,
+                  22
+                ],
+                "sum": 326,
+                "target": 336.8,
+                "frac": 0.25,
+                "prox": 0.894,
+                "block": "B"
+              }
+            ],
+            "match_count": 4
+          }
+        },
+        {
+          "name": "spacing_break",
+          "score": 1.0,
+          "weight": 0.08,
+          "evidence": {
+            "n_groups_with_spacing": 13,
+            "spacings": [
+              {
+                "order": 1,
+                "spacing_cm": 3.5,
+                "group_id": 1018324
+              },
+              {
+                "order": 2,
+                "spacing_cm": 3.5,
+                "group_id": 1018325
+              },
+              {
+                "order": 3,
+                "spacing_cm": 18.5,
+                "group_id": 1018326
+              },
+              {
+                "order": 4,
+                "spacing_cm": 0.5,
+                "group_id": 1018327
+              },
+              {
+                "order": 5,
+                "spacing_cm": 0.5,
+                "group_id": 1018328
+              },
+              {
+                "order": 6,
+                "spacing_cm": 0.5,
+                "group_id": 1018329
+              },
+              {
+                "order": 8,
+                "spacing_cm": 2.0,
+                "group_id": 1018330
+              },
+              {
+                "order": 13,
+                "spacing_cm": 0.0,
+                "group_id": 1018331
+              },
+              {
+                "order": 14,
+                "spacing_cm": 0.5,
+                "group_id": 1018332
+              },
+              {
+                "order": 19,
+                "spacing_cm": 5.5,
+                "group_id": 1018333
+              },
+              {
+                "order": 21,
+                "spacing_cm": 3.5,
+                "group_id": 1018334
+              },
+              {
+                "order": 24,
+                "spacing_cm": 2.0,
+                "group_id": 1018335
+              }
+            ],
+            "source": "bases2026 / exposición modelo Huánuco (corte espacial entre bloques)",
+            "verification": "interpretation",
+            "median_positive_cm": 3.5,
+            "max_spacing_cm": 64.0,
+            "max_over_median": 18.286,
+            "near_partition_cut": false
+          }
+        },
+        {
+          "name": "completeness",
+          "score": 0.845054945054945,
+          "weight": 0.08,
+          "evidence": {
+            "n_l1": 30,
+            "n_usable": 26,
+            "n_color_complete": 26
+          }
+        },
+        {
+          "name": "admin_scale",
+          "score": 0.9164486222410129,
+          "weight": 0.12,
+          "evidence": {
+            "total": 2852,
+            "target": 3880
+          }
+        }
+      ],
+      "notes": [
+        "4 cuerdas L1 sin valor usable (NULL≠0); no entran en sumas.",
+        "Mejor partición tras orden 15: A=1505 / B=1347 (ratio 1.1173)."
+      ],
+      "specificity_p": 0.005,
+      "specificity_significant": true,
+      "decoy_mean_share": 0.0,
+      "order_perm_p": 0.0846,
+      "order_perm_significant": false,
+      "total_score": 0.3616
+    },
+    {
+      "quipu_id": "QU0497",
+      "alias": "UR274A",
+      "museum": "Complejo arqueológico Inkawasi, Cañete, Lima, Peru",
+      "n_l1": 93,
+      "n_usable": 49,
+      "block_share": 0.3,
+      "relation_score": 0.0,
+      "genre_score": 0.5886,
+      "adjusted": 0.2677,
+      "block_detail": [
+        {
+          "block": "estatal",
+          "values": [
+            800,
+            700,
+            1500,
+            500,
+            2000
+          ],
+          "found": [
+            500,
+            700
+          ],
+          "missing": [
+            800,
+            1500,
+            2000
+          ],
+          "share": 0.4
+        },
+        {
+          "block": "local",
+          "values": [
+            800,
+            580,
+            1380,
+            500,
+            1880
+          ],
+          "found": [
+            500
+          ],
+          "missing": [
+            580,
+            800,
+            1380,
+            1880
+          ],
+          "share": 0.2
+        }
+      ],
+      "relations": {
+        "hit_count": 0,
+        "hit_total": 4,
+        "score": 0.0,
+        "hits": []
+      },
+      "top_partition": {
+        "cut_after_order": 29,
+        "cut_index": 28,
+        "a_sum": 6616,
+        "b_sum": 5719,
+        "a_n": 17,
+        "b_n": 32,
+        "ratio": 1.1568,
+        "score": 0.6271639995883609
+      },
+      "present_block_values": [
+        500,
+        500,
+        700
+      ],
+      "features": [
+        {
+          "name": "dual_block",
+          "score": 0.6271639995883609,
+          "weight": 0.3,
+          "evidence": {
+            "evaluated": true,
+            "best_partition": {
+              "cut_after_order": 29,
+              "cut_index": 28,
+              "a_sum": 6616,
+              "b_sum": 5719,
+              "a_n": 17,
+              "b_n": 32,
+              "ratio": 1.1568,
+              "score": 0.6271639995883609
+            },
+            "total_sum": 12335
+          }
+        },
+        {
+          "name": "paired_equals",
+          "score": 0.0,
+          "weight": 0.15,
+          "evidence": {
+            "pair_count": 0,
+            "pairs": [],
+            "density": 0.0
+          }
+        },
+        {
+          "name": "terminal_summaries",
+          "score": 0.4,
+          "weight": 0.15,
+          "evidence": {
+            "terminals": [
+              {
+                "order": 29,
+                "value": 772,
+                "role": "end_of_A"
+              }
+            ],
+            "near_scale_terminals": 0,
+            "median": 30
+          }
+        },
+        {
+          "name": "color_contrast_series",
+          "score": 0.65625,
+          "weight": 0.1,
+          "evidence": {
+            "series_of_three": 2,
+            "verification": "interpretation",
+            "note": "Colores del modelo QU1001 son asignación analítica; la fuente colonial no los registra.",
+            "a_colors": [
+              "AB",
+              "KB",
+              "MB",
+              "NB",
+              "W"
+            ],
+            "b_colors": [
+              "0B",
+              "0G",
+              "AB",
+              "KB",
+              "LG",
+              "MB",
+              "NB",
+              "W"
+            ],
+            "jaccard": 0.625
+          }
+        },
+        {
+          "name": "hierarchical_subtotals",
+          "score": 1.0,
+          "weight": 0.15,
+          "evidence": {
+            "matches": [
+              {
+                "orders": [
+                  12,
+                  17
+                ],
+                "sum": 2050,
+                "target": 2051.0,
+                "frac": 0.31,
+                "prox": 0.998,
+                "block": "A"
+              },
+              {
+                "orders": [
+                  2,
+                  11
+                ],
+                "sum": 1652,
+                "target": 1654.0,
+                "frac": 0.25,
+                "prox": 0.996,
+                "block": "A"
+              },
+              {
+                "orders": [
+                  3,
+                  12
+                ],
+                "sum": 1652,
+                "target": 1654.0,
+                "frac": 0.25,
+                "prox": 0.996,
+                "block": "A"
+              },
+              {
+                "orders": [
+                  41,
+                  46
+                ],
+                "sum": 2003,
+                "target": 2001.6,
+                "frac": 0.35,
+                "prox": 0.998,
+                "block": "B"
+              },
+              {
+                "orders": [
+                  42,
+                  47
+                ],
+                "sum": 2003,
+                "target": 2001.6,
+                "frac": 0.35,
+                "prox": 0.998,
+                "block": "B"
+              },
+              {
+                "orders": [
+                  44,
+                  67
+                ],
+                "sum": 2289,
+                "target": 2287.6,
+                "frac": 0.4,
+                "prox": 0.998,
+                "block": "B"
+              }
+            ],
+            "match_count": 6
+          }
+        },
+        {
+          "name": "spacing_break",
+          "score": 1.0,
+          "weight": 0.08,
+          "evidence": {
+            "n_groups_with_spacing": 31,
+            "spacings": [
+              {
+                "order": 1,
+                "spacing_cm": 1.5,
+                "group_id": 1019453
+              },
+              {
+                "order": 3,
+                "spacing_cm": 2.0,
+                "group_id": 1019454
+              },
+              {
+                "order": 7,
+                "spacing_cm": 2.5,
+                "group_id": 1019455
+              },
+              {
+                "order": 11,
+                "spacing_cm": 0.5,
+                "group_id": 1019456
+              },
+              {
+                "order": 14,
+                "spacing_cm": 1.0,
+                "group_id": 1019457
+              },
+              {
+                "order": 15,
+                "spacing_cm": 1.5,
+                "group_id": 1019458
+              },
+              {
+                "order": 18,
+                "spacing_cm": 0.0,
+                "group_id": 1019459
+              },
+              {
+                "order": 19,
+                "spacing_cm": 2.0,
+                "group_id": 1019460
+              },
+              {
+                "order": 22,
+                "spacing_cm": 0.5,
+                "group_id": 1019461
+              },
+              {
+                "order": 25,
+                "spacing_cm": 0.0,
+                "group_id": 1019462
+              },
+              {
+                "order": 26,
+                "spacing_cm": 3.5,
+                "group_id": 1019463
+              },
+              {
+                "order": 29,
+                "spacing_cm": 1.5,
+                "group_id": 1019464
+              }
+            ],
+            "source": "bases2026 / exposición modelo Huánuco (corte espacial entre bloques)",
+            "verification": "interpretation",
+            "median_positive_cm": 1.5,
+            "max_spacing_cm": 21.5,
+            "max_over_median": 14.333,
+            "near_partition_cut": false
+          }
+        },
+        {
+          "name": "completeness",
+          "score": 0.48709677419354835,
+          "weight": 0.08,
+          "evidence": {
+            "n_l1": 93,
+            "n_usable": 49,
+            "n_color_complete": 87
+          }
+        },
+        {
+          "name": "admin_scale",
+          "score": 0.6860578573552827,
+          "weight": 0.12,
+          "evidence": {
+            "total": 12335,
+            "target": 3880
+          }
+        }
+      ],
+      "notes": [
+        "44 cuerdas L1 sin valor usable (NULL≠0); no entran en sumas.",
+        "Mejor partición tras orden 29: A=6616 / B=5719 (ratio 1.1568)."
+      ],
+      "specificity_p": 0.005,
+      "specificity_significant": true,
+      "decoy_mean_share": 0.002,
+      "order_perm_p": 0.9502,
+      "order_perm_significant": false,
+      "total_score": 0.2677
+    },
+    {
+      "quipu_id": "QU0078",
+      "alias": "AS068;UR281",
+      "museum": "Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",
+      "n_l1": 215,
+      "n_usable": 200,
+      "block_share": 0.3,
+      "relation_score": 0.0,
+      "genre_score": 0.5882,
+      "adjusted": 0.2676,
+      "block_detail": [
+        {
+          "block": "estatal",
+          "values": [
+            800,
+            700,
+            1500,
+            500,
+            2000
+          ],
+          "found": [
+            500,
+            2000
+          ],
+          "missing": [
+            700,
+            800,
+            1500
+          ],
+          "share": 0.4
+        },
+        {
+          "block": "local",
+          "values": [
+            800,
+            580,
+            1380,
+            500,
+            1880
+          ],
+          "found": [
+            500
+          ],
+          "missing": [
+            580,
+            800,
+            1380,
+            1880
+          ],
+          "share": 0.2
+        }
+      ],
+      "relations": {
+        "hit_count": 0,
+        "hit_total": 4,
+        "score": 0.0,
+        "hits": []
+      },
+      "top_partition": {
+        "cut_after_order": 110,
+        "cut_index": 109,
+        "a_sum": 27066,
+        "b_sum": 26027,
+        "a_n": 103,
+        "b_n": 97,
+        "ratio": 1.0399,
+        "score": 0.6794936576997523
+      },
+      "present_block_values": [
+        500,
+        500,
+        2000
+      ],
+      "features": [
+        {
+          "name": "dual_block",
+          "score": 0.6794936576997523,
+          "weight": 0.3,
+          "evidence": {
+            "evaluated": true,
+            "best_partition": {
+              "cut_after_order": 110,
+              "cut_index": 109,
+              "a_sum": 27066,
+              "b_sum": 26027,
+              "a_n": 103,
+              "b_n": 97,
+              "ratio": 1.0399,
+              "score": 0.6794936576997523
+            },
+            "total_sum": 53093
+          }
+        },
+        {
+          "name": "paired_equals",
+          "score": 0.14285714285714288,
+          "weight": 0.15,
+          "evidence": {
+            "pair_count": 5,
+            "pairs": [
+              {
+                "orders": [
+                  86,
+                  88
+                ],
+                "value": 32,
+                "gap": true
+              },
+              {
+                "orders": [
+                  94,
+                  95
+                ],
+                "value": 14
+              },
+              {
+                "orders": [
+                  100,
+                  101
+                ],
+                "value": 14
+              },
+              {
+                "orders": [
+                  208,
+                  210
+                ],
+                "value": 10,
+                "gap": true
+              },
+              {
+                "orders": [
+                  212,
+                  213
+                ],
+                "value": 53
+              }
+            ],
+            "density": 0.05
+          }
+        },
+        {
+          "name": "terminal_summaries",
+          "score": 0.6000000000000001,
+          "weight": 0.15,
+          "evidence": {
+            "terminals": [],
+            "near_scale_terminals": 2,
+            "median": 49
+          }
+        },
+        {
+          "name": "color_contrast_series",
+          "score": 0.275,
+          "weight": 0.1,
+          "evidence": {
+            "series_of_three": 0,
+            "verification": "interpretation",
+            "note": "Colores del modelo QU1001 son asignación analítica; la fuente colonial no los registra.",
+            "a_colors": [
+              "AB",
+              "BG",
+              "KB",
+              "KB:AB",
+              "KB:W",
+              "MB",
+              "W",
+              "W-KB"
+            ],
+            "b_colors": [
+              "AB",
+              "BG",
+              "DB",
+              "GA",
+              "GL",
+              "KB",
+              "KB:W",
+              "MB"
+            ],
+            "jaccard": 0.5
+          }
+        },
+        {
+          "name": "hierarchical_subtotals",
+          "score": 1.0,
+          "weight": 0.15,
+          "evidence": {
+            "matches": [
+              {
+                "orders": [
+                  13,
+                  72
+                ],
+                "sum": 10827,
+                "target": 10826.4,
+                "frac": 0.4,
+                "prox": 1.0,
+                "block": "A"
+              },
+              {
+                "orders": [
+                  13,
+                  100
+                ],
+                "sum": 11640,
+                "target": 11638.4,
+                "frac": 0.43,
+                "prox": 1.0,
+                "block": "A"
+              },
+              {
+                "orders": [
+                  19,
+                  71
+                ],
+                "sum": 8391,
+                "target": 8390.5,
+                "frac": 0.31,
+                "prox": 1.0,
+                "block": "A"
+              },
+              {
+                "orders": [
+                  120,
+                  190
+                ],
+                "sum": 10410,
+                "target": 10410.8,
+                "frac": 0.4,
+                "prox": 1.0,
+                "block": "B"
+              },
+              {
+                "orders": [
+                  129,
+                  213
+                ],
+                "sum": 8069,
+                "target": 8068.4,
+                "frac": 0.31,
+                "prox": 1.0,
+                "block": "B"
+              },
+              {
+                "orders": [
+                  114,
+                  119
+                ],
+                "sum": 6509,
+                "target": 6506.8,
+                "frac": 0.25,
+                "prox": 0.999,
+                "block": "B"
+              }
+            ],
+            "match_count": 6
+          }
+        },
+        {
+          "name": "spacing_break",
+          "score": 1.0,
+          "weight": 0.08,
+          "evidence": {
+            "n_groups_with_spacing": 36,
+            "spacings": [
+              {
+                "order": 1,
+                "spacing_cm": 1.0,
+                "group_id": 1019721
+              },
+              {
+                "order": 8,
+                "spacing_cm": 0.5,
+                "group_id": 1019722
+              },
+              {
+                "order": 11,
+                "spacing_cm": 1.0,
+                "group_id": 1019723
+              },
+              {
+                "order": 13,
+                "spacing_cm": 0.5,
+                "group_id": 1019724
+              },
+              {
+                "order": 16,
+                "spacing_cm": 1.0,
+                "group_id": 1019725
+              },
+              {
+                "order": 19,
+                "spacing_cm": 1.0,
+                "group_id": 1019726
+              },
+              {
+                "order": 26,
+                "spacing_cm": 1.0,
+                "group_id": 1019727
+              },
+              {
+                "order": 33,
+                "spacing_cm": 1.0,
+                "group_id": 1019728
+              },
+              {
+                "order": 40,
+                "spacing_cm": 1.0,
+                "group_id": 1019729
+              },
+              {
+                "order": 41,
+                "spacing_cm": 0.5,
+                "group_id": 1019730
+              },
+              {
+                "order": 48,
+                "spacing_cm": 0.5,
+                "group_id": 1019731
+              },
+              {
+                "order": 52,
+                "spacing_cm": 1.0,
+                "group_id": 1019732
+              }
+            ],
+            "source": "bases2026 / exposición modelo Huánuco (corte espacial entre bloques)",
+            "verification": "interpretation",
+            "median_positive_cm": 1.0,
+            "max_spacing_cm": 12.0,
+            "max_over_median": 12.0,
+            "near_partition_cut": false
+          }
+        },
+        {
+          "name": "completeness",
+          "score": 0.7133720930232557,
+          "weight": 0.08,
+          "evidence": {
+            "n_l1": 215,
+            "n_usable": 200,
+            "n_color_complete": 215
+          }
+        },
+        {
+          "name": "admin_scale",
+          "score": 0.2898715374458338,
+          "weight": 0.12,
+          "evidence": {
+            "total": 53093,
+            "target": 3880
+          }
+        }
+      ],
+      "notes": [
+        "15 cuerdas L1 sin valor usable (NULL≠0); no entran en sumas.",
+        "Mejor partición tras orden 110: A=27066 / B=26027 (ratio 1.0399)."
+      ],
+      "specificity_p": 0.194,
+      "specificity_significant": false,
+      "decoy_mean_share": 0.166,
+      "order_perm_p": 0.9801,
+      "order_perm_significant": false,
+      "total_score": 0.2676
+    },
+    {
+      "quipu_id": "QU0528",
+      "alias": "PE011",
+      "museum": "Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",
+      "n_l1": 28,
+      "n_usable": 20,
+      "block_share": 0.3,
+      "relation_score": 0.0,
+      "genre_score": 0.5817,
+      "adjusted": 0.2663,
+      "block_detail": [
+        {
+          "block": "estatal",
+          "values": [
+            800,
+            700,
+            1500,
+            500,
+            2000
+          ],
+          "found": [
+            500,
+            2000
+          ],
+          "missing": [
+            700,
+            800,
+            1500
+          ],
+          "share": 0.4
+        },
+        {
+          "block": "local",
+          "values": [
+            800,
+            580,
+            1380,
+            500,
+            1880
+          ],
+          "found": [
+            500
+          ],
+          "missing": [
+            580,
+            800,
+            1380,
+            1880
+          ],
+          "share": 0.2
+        }
+      ],
+      "relations": {
+        "hit_count": 0,
+        "hit_total": 4,
+        "score": 0.0,
+        "hits": []
+      },
+      "top_partition": {
+        "cut_after_order": 8,
+        "cut_index": 7,
+        "a_sum": 5888,
+        "b_sum": 4574,
+        "a_n": 6,
+        "b_n": 14,
+        "ratio": 1.2873,
+        "score": 0.5636180330712304
+      },
+      "present_block_values": [
+        500,
+        500,
+        2000
+      ],
+      "features": [
+        {
+          "name": "dual_block",
+          "score": 0.5636180330712304,
+          "weight": 0.3,
+          "evidence": {
+            "evaluated": true,
+            "best_partition": {
+              "cut_after_order": 8,
+              "cut_index": 7,
+              "a_sum": 5888,
+              "b_sum": 4574,
+              "a_n": 6,
+              "b_n": 14,
+              "ratio": 1.2873,
+              "score": 0.5636180330712304
+            },
+            "total_sum": 10462
+          }
+        },
+        {
+          "name": "paired_equals",
+          "score": 0.0,
+          "weight": 0.15,
+          "evidence": {
+            "pair_count": 0,
+            "pairs": [],
+            "density": 0.0
+          }
+        },
+        {
+          "name": "terminal_summaries",
+          "score": 0.4,
+          "weight": 0.15,
+          "evidence": {
+            "terminals": [
+              {
+                "order": 8,
+                "value": 1737,
+                "role": "end_of_A"
+              }
+            ],
+            "near_scale_terminals": 0,
+            "median": 284
+          }
+        },
+        {
+          "name": "color_contrast_series",
+          "score": 0.446875,
+          "weight": 0.1,
+          "evidence": {
+            "series_of_three": 0,
+            "verification": "interpretation",
+            "note": "Colores del modelo QU1001 son asignación analítica; la fuente colonial no los registra.",
+            "a_colors": [
+              "AB",
+              "GG:RB",
+              "KB",
+              "W",
+              "W | RB | MB:GG",
+              "W:KB",
+              "W:MB"
+            ],
+            "b_colors": [
+              "AB",
+              "GG",
+              "GG%AB",
+              "GG:W",
+              "KB",
+              "KB | MB:KB-GG",
+              "MB",
+              "MB%W"
+            ],
+            "jaccard": 0.188
+          }
+        },
+        {
+          "name": "hierarchical_subtotals",
+          "score": 1.0,
+          "weight": 0.15,
+          "evidence": {
+            "matches": [
+              {
+                "orders": [
+                  5,
+                  8
+                ],
+                "sum": 2387,
+                "target": 2355.2,
+                "frac": 0.4,
+                "prox": 0.955,
+                "block": "A"
+              },
+              {
+                "orders": [
+                  6,
+                  8
+                ],
+                "sum": 2387,
+                "target": 2355.2,
+                "frac": 0.4,
+                "prox": 0.955,
+                "block": "A"
+              },
+              {
+                "orders": [
+                  3,
+                  4
+                ],
+                "sum": 1501,
+                "target": 1472.0,
+                "frac": 0.25,
+                "prox": 0.934,
+                "block": "A"
+              },
+              {
+                "orders": [
+                  12,
+                  18
+                ],
+                "sum": 1150,
+                "target": 1143.5,
+                "frac": 0.25,
+                "prox": 0.981,
+                "block": "B"
+              },
+              {
+                "orders": [
+                  13,
+                  21
+                ],
+                "sum": 1841,
+                "target": 1829.6,
+                "frac": 0.4,
+                "prox": 0.979,
+                "block": "B"
+              },
+              {
+                "orders": [
+                  11,
+                  18
+                ],
+                "sum": 1434,
+                "target": 1417.9,
+                "frac": 0.31,
+                "prox": 0.962,
+                "block": "B"
+              }
+            ],
+            "match_count": 6
+          }
+        },
+        {
+          "name": "spacing_break",
+          "score": 1.0,
+          "weight": 0.08,
+          "evidence": {
+            "n_groups_with_spacing": 3,
+            "spacings": [
+              {
+                "order": 1,
+                "spacing_cm": 0.8,
+                "group_id": 1014875
+              },
+              {
+                "order": 7,
+                "spacing_cm": 1.5,
+                "group_id": 1014876
+              },
+              {
+                "order": 20,
+                "spacing_cm": 21.2,
+                "group_id": 1014877
+              }
+            ],
+            "source": "bases2026 / exposición modelo Huánuco (corte espacial entre bloques)",
+            "verification": "interpretation",
+            "median_positive_cm": 1.5,
+            "max_spacing_cm": 21.2,
+            "max_over_median": 14.133,
+            "near_partition_cut": false
+          }
+        },
+        {
+          "name": "completeness",
+          "score": 0.8225274725274726,
+          "weight": 0.08,
+          "evidence": {
+            "n_l1": 28,
+            "n_usable": 20,
+            "n_color_complete": 28
+          }
+        },
+        {
+          "name": "admin_scale",
+          "score": 0.7307606311892438,
+          "weight": 0.12,
+          "evidence": {
+            "total": 10462,
+            "target": 3880
+          }
+        }
+      ],
+      "notes": [
+        "8 cuerdas L1 sin valor usable (NULL≠0); no entran en sumas.",
+        "Mejor partición tras orden 8: A=5888 / B=4574 (ratio 1.2873)."
+      ],
+      "specificity_p": 0.2289,
+      "specificity_significant": false,
+      "decoy_mean_share": 0.175,
+      "order_perm_p": 0.791,
+      "order_perm_significant": false,
+      "total_score": 0.2663
+    }
+  ],
+  "full_ranking_size": 560,
+  "all_scores": [
+    {
+      "quipu_id": "QU0386",
+      "score": 0.4985,
+      "block_share": 0.6,
+      "n_l1": 17
+    },
+    {
+      "quipu_id": "QU0458",
+      "score": 0.3616,
+      "block_share": 0.4,
+      "n_l1": 30
+    },
+    {
+      "quipu_id": "QU0497",
+      "score": 0.2677,
+      "block_share": 0.3,
+      "n_l1": 93
+    },
+    {
+      "quipu_id": "QU0078",
+      "score": 0.2676,
+      "block_share": 0.3,
+      "n_l1": 215
+    },
+    {
+      "quipu_id": "QU0528",
+      "score": 0.2663,
+      "block_share": 0.3,
+      "n_l1": 28
+    },
+    {
+      "quipu_id": "QU0161",
+      "score": 0.2598,
+      "block_share": 0.3,
+      "n_l1": 112
+    },
+    {
+      "quipu_id": "QU0493",
+      "score": 0.2589,
+      "block_share": 0.2,
+      "n_l1": 32
+    },
+    {
+      "quipu_id": "QU0004",
+      "score": 0.2572,
+      "block_share": 0.2,
+      "n_l1": 19
+    },
+    {
+      "quipu_id": "QU0552",
+      "score": 0.2565,
+      "block_share": 0.2,
+      "n_l1": 26
+    },
+    {
+      "quipu_id": "QU0118",
+      "score": 0.2563,
+      "block_share": 0.2,
+      "n_l1": 29
+    },
+    {
+      "quipu_id": "QU0230",
+      "score": 0.2388,
+      "block_share": 0.2,
+      "n_l1": 406
+    },
+    {
+      "quipu_id": "QU0244",
+      "score": 0.229,
+      "block_share": 0.2,
+      "n_l1": 65
+    },
+    {
+      "quipu_id": "QU0134",
+      "score": 0.2271,
+      "block_share": 0.2,
+      "n_l1": 70
+    },
+    {
+      "quipu_id": "QU0156",
+      "score": 0.226,
+      "block_share": 0.2,
+      "n_l1": 62
+    },
+    {
+      "quipu_id": "QU0371",
+      "score": 0.225,
+      "block_share": 0.2,
+      "n_l1": 43
+    },
+    {
+      "quipu_id": "QU0094",
+      "score": 0.2185,
+      "block_share": 0.2,
+      "n_l1": 319
+    },
+    {
+      "quipu_id": "QU0184",
+      "score": 0.2182,
+      "block_share": 0.2,
+      "n_l1": 32
+    },
+    {
+      "quipu_id": "QU0240",
+      "score": 0.2178,
+      "block_share": 0.2,
+      "n_l1": 176
+    },
+    {
+      "quipu_id": "QU0490",
+      "score": 0.2121,
+      "block_share": 0.2,
+      "n_l1": 131
+    },
+    {
+      "quipu_id": "QU0425",
+      "score": 0.2036,
+      "block_share": 0.1,
+      "n_l1": 77
+    },
+    {
+      "quipu_id": "QU0440",
+      "score": 0.1792,
+      "block_share": 0.1,
+      "n_l1": 87
+    },
+    {
+      "quipu_id": "QU0377",
+      "score": 0.179,
+      "block_share": 0.1,
+      "n_l1": 51
+    },
+    {
+      "quipu_id": "QU0459",
+      "score": 0.1783,
+      "block_share": 0.1,
+      "n_l1": 38
+    },
+    {
+      "quipu_id": "QU0413",
+      "score": 0.178,
+      "block_share": 0.0,
+      "n_l1": 395
+    },
+    {
+      "quipu_id": "QU0136",
+      "score": 0.1776,
+      "block_share": 0.1,
+      "n_l1": 23
+    },
+    {
+      "quipu_id": "QU0138",
+      "score": 0.1748,
+      "block_share": 0.0,
+      "n_l1": 104
+    },
+    {
+      "quipu_id": "QU0041",
+      "score": 0.1739,
+      "block_share": 0.0,
+      "n_l1": 108
+    },
+    {
+      "quipu_id": "QU0150",
+      "score": 0.1728,
+      "block_share": 0.0,
+      "n_l1": 35
+    },
+    {
+      "quipu_id": "QU0477",
+      "score": 0.1712,
+      "block_share": 0.1,
+      "n_l1": 118
+    },
+    {
+      "quipu_id": "QU0434",
+      "score": 0.1712,
+      "block_share": 0.0,
+      "n_l1": 95
+    },
+    {
+      "quipu_id": "QU0007",
+      "score": 0.1709,
+      "block_share": 0.0,
+      "n_l1": 146
+    },
+    {
+      "quipu_id": "QU0572",
+      "score": 0.1696,
+      "block_share": 0.0,
+      "n_l1": 162
+    },
+    {
+      "quipu_id": "QU0182",
+      "score": 0.169,
+      "block_share": 0.1,
+      "n_l1": 101
+    },
+    {
+      "quipu_id": "QU0442",
+      "score": 0.1677,
+      "block_share": 0.0,
+      "n_l1": 65
+    },
+    {
+      "quipu_id": "QU0491",
+      "score": 0.1672,
+      "block_share": 0.1,
+      "n_l1": 289
+    },
+    {
+      "quipu_id": "QU0487",
+      "score": 0.167,
+      "block_share": 0.1,
+      "n_l1": 132
+    },
+    {
+      "quipu_id": "QU0498",
+      "score": 0.1665,
+      "block_share": 0.1,
+      "n_l1": 101
+    },
+    {
+      "quipu_id": "QU0060",
+      "score": 0.166,
+      "block_share": 0.1,
+      "n_l1": 313
+    },
+    {
+      "quipu_id": "QU0309",
+      "score": 0.1647,
+      "block_share": 0.0,
+      "n_l1": 107
+    },
+    {
+      "quipu_id": "QU0547",
+      "score": 0.1633,
+      "block_share": 0.1,
+      "n_l1": 107
+    },
+    {
+      "quipu_id": "QU0168",
+      "score": 0.1631,
+      "block_share": 0.0,
+      "n_l1": 65
+    },
+    {
+      "quipu_id": "QU0283",
+      "score": 0.1631,
+      "block_share": 0.0,
+      "n_l1": 133
+    },
+    {
+      "quipu_id": "QU0046",
+      "score": 0.1627,
+      "block_share": 0.0,
+      "n_l1": 74
+    },
+    {
+      "quipu_id": "QU0286",
+      "score": 0.1617,
+      "block_share": 0.0,
+      "n_l1": 22
+    },
+    {
+      "quipu_id": "QU0246",
+      "score": 0.1615,
+      "block_share": 0.0,
+      "n_l1": 95
+    },
+    {
+      "quipu_id": "QU0310",
+      "score": 0.1614,
+      "block_share": 0.0,
+      "n_l1": 306
+    },
+    {
+      "quipu_id": "QU0101",
+      "score": 0.1612,
+      "block_share": 0.0,
+      "n_l1": 89
+    },
+    {
+      "quipu_id": "QU0333",
+      "score": 0.1605,
+      "block_share": 0.0,
+      "n_l1": 332
+    },
+    {
+      "quipu_id": "QU0312",
+      "score": 0.1604,
+      "block_share": 0.0,
+      "n_l1": 206
+    },
+    {
+      "quipu_id": "QU0405",
+      "score": 0.1602,
+      "block_share": 0.0,
+      "n_l1": 30
+    },
+    {
+      "quipu_id": "QU0479",
+      "score": 0.1601,
+      "block_share": 0.0,
+      "n_l1": 41
+    },
+    {
+      "quipu_id": "QU0347",
+      "score": 0.16,
+      "block_share": 0.0,
+      "n_l1": 61
+    },
+    {
+      "quipu_id": "QU0258",
+      "score": 0.1594,
+      "block_share": 0.0,
+      "n_l1": 38
+    },
+    {
+      "quipu_id": "QU0047",
+      "score": 0.1593,
+      "block_share": 0.0,
+      "n_l1": 78
+    },
+    {
+      "quipu_id": "QU0467",
+      "score": 0.1586,
+      "block_share": 0.0,
+      "n_l1": 34
+    },
+    {
+      "quipu_id": "QU0505",
+      "score": 0.1584,
+      "block_share": 0.0,
+      "n_l1": 32
+    },
+    {
+      "quipu_id": "QU0048",
+      "score": 0.1581,
+      "block_share": 0.1,
+      "n_l1": 108
+    },
+    {
+      "quipu_id": "QU0239",
+      "score": 0.1577,
+      "block_share": 0.0,
+      "n_l1": 159
+    },
+    {
+      "quipu_id": "QU0250",
+      "score": 0.1572,
+      "block_share": 0.0,
+      "n_l1": 136
+    },
+    {
+      "quipu_id": "QU0445",
+      "score": 0.1572,
+      "block_share": 0.0,
+      "n_l1": 44
+    },
+    {
+      "quipu_id": "QU0055",
+      "score": 0.157,
+      "block_share": 0.0,
+      "n_l1": 40
+    },
+    {
+      "quipu_id": "QU0140",
+      "score": 0.1569,
+      "block_share": 0.0,
+      "n_l1": 269
+    },
+    {
+      "quipu_id": "QU0481",
+      "score": 0.1565,
+      "block_share": 0.0,
+      "n_l1": 24
+    },
+    {
+      "quipu_id": "QU0067",
+      "score": 0.1563,
+      "block_share": 0.0,
+      "n_l1": 557
+    },
+    {
+      "quipu_id": "QU0456",
+      "score": 0.1562,
+      "block_share": 0.1,
+      "n_l1": 98
+    },
+    {
+      "quipu_id": "QU0418",
+      "score": 0.156,
+      "block_share": 0.0,
+      "n_l1": 134
+    },
+    {
+      "quipu_id": "QU0457",
+      "score": 0.156,
+      "block_share": 0.0,
+      "n_l1": 130
+    },
+    {
+      "quipu_id": "QU0110",
+      "score": 0.1557,
+      "block_share": 0.0,
+      "n_l1": 66
+    },
+    {
+      "quipu_id": "QU0494",
+      "score": 0.1554,
+      "block_share": 0.0,
+      "n_l1": 173
+    },
+    {
+      "quipu_id": "QU0245",
+      "score": 0.1553,
+      "block_share": 0.0,
+      "n_l1": 222
+    },
+    {
+      "quipu_id": "QU0316",
+      "score": 0.1547,
+      "block_share": 0.0,
+      "n_l1": 223
+    },
+    {
+      "quipu_id": "QU0450",
+      "score": 0.1543,
+      "block_share": 0.0,
+      "n_l1": 75
+    },
+    {
+      "quipu_id": "QU0080",
+      "score": 0.1538,
+      "block_share": 0.0,
+      "n_l1": 88
+    },
+    {
+      "quipu_id": "QU0260",
+      "score": 0.1536,
+      "block_share": 0.0,
+      "n_l1": 87
+    },
+    {
+      "quipu_id": "QU0421",
+      "score": 0.153,
+      "block_share": 0.0,
+      "n_l1": 257
+    },
+    {
+      "quipu_id": "QU0085",
+      "score": 0.1528,
+      "block_share": 0.0,
+      "n_l1": 186
+    },
+    {
+      "quipu_id": "QU0514",
+      "score": 0.1527,
+      "block_share": 0.0,
+      "n_l1": 166
+    },
+    {
+      "quipu_id": "QU0300",
+      "score": 0.1526,
+      "block_share": 0.0,
+      "n_l1": 24
+    },
+    {
+      "quipu_id": "QU0288",
+      "score": 0.1525,
+      "block_share": 0.0,
+      "n_l1": 71
+    },
+    {
+      "quipu_id": "QU0226",
+      "score": 0.1519,
+      "block_share": 0.0,
+      "n_l1": 65
+    },
+    {
+      "quipu_id": "QU0045",
+      "score": 0.1512,
+      "block_share": 0.0,
+      "n_l1": 37
+    },
+    {
+      "quipu_id": "QU0298",
+      "score": 0.151,
+      "block_share": 0.0,
+      "n_l1": 66
+    },
+    {
+      "quipu_id": "QU0125",
+      "score": 0.1509,
+      "block_share": 0.0,
+      "n_l1": 339
+    },
+    {
+      "quipu_id": "QU0287",
+      "score": 0.1508,
+      "block_share": 0.0,
+      "n_l1": 111
+    },
+    {
+      "quipu_id": "QU0436",
+      "score": 0.1505,
+      "block_share": 0.0,
+      "n_l1": 102
+    },
+    {
+      "quipu_id": "QU0262",
+      "score": 0.1504,
+      "block_share": 0.0,
+      "n_l1": 167
+    },
+    {
+      "quipu_id": "QU0465",
+      "score": 0.1503,
+      "block_share": 0.0,
+      "n_l1": 72
+    },
+    {
+      "quipu_id": "QU0568",
+      "score": 0.1503,
+      "block_share": 0.0,
+      "n_l1": 40
+    },
+    {
+      "quipu_id": "QU0112",
+      "score": 0.1501,
+      "block_share": 0.0,
+      "n_l1": 16
+    },
+    {
+      "quipu_id": "QU0409",
+      "score": 0.15,
+      "block_share": 0.0,
+      "n_l1": 58
+    },
+    {
+      "quipu_id": "QU0219",
+      "score": 0.1499,
+      "block_share": 0.0,
+      "n_l1": 201
+    },
+    {
+      "quipu_id": "QU0376",
+      "score": 0.1499,
+      "block_share": 0.0,
+      "n_l1": 24
+    },
+    {
+      "quipu_id": "QU0037",
+      "score": 0.1495,
+      "block_share": 0.0,
+      "n_l1": 25
+    },
+    {
+      "quipu_id": "QU0064",
+      "score": 0.1494,
+      "block_share": 0.0,
+      "n_l1": 21
+    },
+    {
+      "quipu_id": "QU0235",
+      "score": 0.1494,
+      "block_share": 0.0,
+      "n_l1": 570
+    },
+    {
+      "quipu_id": "QU0420",
+      "score": 0.1494,
+      "block_share": 0.0,
+      "n_l1": 216
+    },
+    {
+      "quipu_id": "QU0551",
+      "score": 0.1494,
+      "block_share": 0.0,
+      "n_l1": 82
+    },
+    {
+      "quipu_id": "QU0233",
+      "score": 0.1493,
+      "block_share": 0.0,
+      "n_l1": 472
+    },
+    {
+      "quipu_id": "QU0293",
+      "score": 0.1491,
+      "block_share": 0.0,
+      "n_l1": 32
+    },
+    {
+      "quipu_id": "QU0419",
+      "score": 0.1491,
+      "block_share": 0.0,
+      "n_l1": 78
+    },
+    {
+      "quipu_id": "QU0292",
+      "score": 0.1489,
+      "block_share": 0.0,
+      "n_l1": 73
+    },
+    {
+      "quipu_id": "QU0476",
+      "score": 0.1487,
+      "block_share": 0.0,
+      "n_l1": 86
+    },
+    {
+      "quipu_id": "QU0010",
+      "score": 0.1484,
+      "block_share": 0.0,
+      "n_l1": 25
+    },
+    {
+      "quipu_id": "QU0461",
+      "score": 0.1479,
+      "block_share": 0.0,
+      "n_l1": 67
+    },
+    {
+      "quipu_id": "QU0576",
+      "score": 0.1479,
+      "block_share": 0.0,
+      "n_l1": 39
+    },
+    {
+      "quipu_id": "QU0354",
+      "score": 0.1477,
+      "block_share": 0.0,
+      "n_l1": 56
+    },
+    {
+      "quipu_id": "QU0451",
+      "score": 0.1477,
+      "block_share": 0.0,
+      "n_l1": 189
+    },
+    {
+      "quipu_id": "QU0145",
+      "score": 0.1473,
+      "block_share": 0.0,
+      "n_l1": 47
+    },
+    {
+      "quipu_id": "QU0158",
+      "score": 0.1467,
+      "block_share": 0.0,
+      "n_l1": 110
+    },
+    {
+      "quipu_id": "QU0229",
+      "score": 0.1467,
+      "block_share": 0.0,
+      "n_l1": 29
+    },
+    {
+      "quipu_id": "QU0504",
+      "score": 0.1467,
+      "block_share": 0.0,
+      "n_l1": 37
+    },
+    {
+      "quipu_id": "QU0435",
+      "score": 0.1466,
+      "block_share": 0.0,
+      "n_l1": 195
+    },
+    {
+      "quipu_id": "QU0565",
+      "score": 0.1466,
+      "block_share": 0.0,
+      "n_l1": 20
+    },
+    {
+      "quipu_id": "QU0392",
+      "score": 0.1461,
+      "block_share": 0.0,
+      "n_l1": 41
+    },
+    {
+      "quipu_id": "QU0548",
+      "score": 0.1461,
+      "block_share": 0.0,
+      "n_l1": 43
+    },
+    {
+      "quipu_id": "QU0218",
+      "score": 0.146,
+      "block_share": 0.0,
+      "n_l1": 30
+    },
+    {
+      "quipu_id": "QU0027",
+      "score": 0.1459,
+      "block_share": 0.0,
+      "n_l1": 105
+    },
+    {
+      "quipu_id": "QU0566",
+      "score": 0.1452,
+      "block_share": 0.0,
+      "n_l1": 32
+    },
+    {
+      "quipu_id": "QU0032",
+      "score": 0.1451,
+      "block_share": 0.0,
+      "n_l1": 54
+    },
+    {
+      "quipu_id": "QU0379",
+      "score": 0.145,
+      "block_share": 0.0,
+      "n_l1": 30
+    },
+    {
+      "quipu_id": "QU0222",
+      "score": 0.1449,
+      "block_share": 0.0,
+      "n_l1": 168
+    },
+    {
+      "quipu_id": "QU0407",
+      "score": 0.1449,
+      "block_share": 0.0,
+      "n_l1": 21
+    },
+    {
+      "quipu_id": "QU0232",
+      "score": 0.1448,
+      "block_share": 0.0,
+      "n_l1": 281
+    },
+    {
+      "quipu_id": "QU0426",
+      "score": 0.1447,
+      "block_share": 0.0,
+      "n_l1": 113
+    },
+    {
+      "quipu_id": "QU0471",
+      "score": 0.1447,
+      "block_share": 0.0,
+      "n_l1": 19
+    },
+    {
+      "quipu_id": "QU0534",
+      "score": 0.1444,
+      "block_share": 0.0,
+      "n_l1": 100
+    },
+    {
+      "quipu_id": "QU0070",
+      "score": 0.1441,
+      "block_share": 0.0,
+      "n_l1": 15
+    },
+    {
+      "quipu_id": "QU0076",
+      "score": 0.1441,
+      "block_share": 0.0,
+      "n_l1": 147
+    },
+    {
+      "quipu_id": "QU0412",
+      "score": 0.1441,
+      "block_share": 0.0,
+      "n_l1": 49
+    },
+    {
+      "quipu_id": "QU0416",
+      "score": 0.1441,
+      "block_share": 0.0,
+      "n_l1": 99
+    },
+    {
+      "quipu_id": "QU0464",
+      "score": 0.144,
+      "block_share": 0.0,
+      "n_l1": 28
+    },
+    {
+      "quipu_id": "QU0005",
+      "score": 0.1439,
+      "block_share": 0.0,
+      "n_l1": 40
+    },
+    {
+      "quipu_id": "QU0455",
+      "score": 0.1439,
+      "block_share": 0.0,
+      "n_l1": 126
+    },
+    {
+      "quipu_id": "QU0303",
+      "score": 0.1438,
+      "block_share": 0.0,
+      "n_l1": 30
+    },
+    {
+      "quipu_id": "QU0400",
+      "score": 0.1438,
+      "block_share": 0.0,
+      "n_l1": 31
+    },
+    {
+      "quipu_id": "QU0317",
+      "score": 0.1437,
+      "block_share": 0.0,
+      "n_l1": 25
+    },
+    {
+      "quipu_id": "QU0393",
+      "score": 0.1437,
+      "block_share": 0.0,
+      "n_l1": 68
+    },
+    {
+      "quipu_id": "QU0088",
+      "score": 0.1436,
+      "block_share": 0.0,
+      "n_l1": 27
+    },
+    {
+      "quipu_id": "QU0463",
+      "score": 0.1435,
+      "block_share": 0.0,
+      "n_l1": 206
+    },
+    {
+      "quipu_id": "QU0193",
+      "score": 0.1434,
+      "block_share": 0.0,
+      "n_l1": 41
+    },
+    {
+      "quipu_id": "QU0462",
+      "score": 0.1433,
+      "block_share": 0.0,
+      "n_l1": 44
+    },
+    {
+      "quipu_id": "QU0171",
+      "score": 0.1431,
+      "block_share": 0.0,
+      "n_l1": 35
+    },
+    {
+      "quipu_id": "QU0192",
+      "score": 0.1431,
+      "block_share": 0.0,
+      "n_l1": 27
+    },
+    {
+      "quipu_id": "QU0485",
+      "score": 0.1431,
+      "block_share": 0.0,
+      "n_l1": 211
+    },
+    {
+      "quipu_id": "QU0238",
+      "score": 0.1429,
+      "block_share": 0.0,
+      "n_l1": 149
+    },
+    {
+      "quipu_id": "QU0415",
+      "score": 0.1429,
+      "block_share": 0.0,
+      "n_l1": 59
+    },
+    {
+      "quipu_id": "QU0438",
+      "score": 0.1429,
+      "block_share": 0.0,
+      "n_l1": 137
+    },
+    {
+      "quipu_id": "QU0561",
+      "score": 0.1429,
+      "block_share": 0.0,
+      "n_l1": 61
+    },
+    {
+      "quipu_id": "QU0325",
+      "score": 0.1428,
+      "block_share": 0.0,
+      "n_l1": 63
+    },
+    {
+      "quipu_id": "QU0427",
+      "score": 0.1427,
+      "block_share": 0.0,
+      "n_l1": 30
+    },
+    {
+      "quipu_id": "QU0575",
+      "score": 0.1427,
+      "block_share": 0.0,
+      "n_l1": 85
+    },
+    {
+      "quipu_id": "QU0056",
+      "score": 0.1424,
+      "block_share": 0.0,
+      "n_l1": 79
+    },
+    {
+      "quipu_id": "QU0152",
+      "score": 0.1424,
+      "block_share": 0.0,
+      "n_l1": 180
+    },
+    {
+      "quipu_id": "QU0508",
+      "score": 0.1424,
+      "block_share": 0.0,
+      "n_l1": 14
+    },
+    {
+      "quipu_id": "QU0106",
+      "score": 0.1423,
+      "block_share": 0.0,
+      "n_l1": 66
+    },
+    {
+      "quipu_id": "QU0103",
+      "score": 0.1422,
+      "block_share": 0.0,
+      "n_l1": 70
+    },
+    {
+      "quipu_id": "QU0486",
+      "score": 0.1421,
+      "block_share": 0.0,
+      "n_l1": 14
+    },
+    {
+      "quipu_id": "QU0267",
+      "score": 0.142,
+      "block_share": 0.0,
+      "n_l1": 123
+    },
+    {
+      "quipu_id": "QU0269",
+      "score": 0.1418,
+      "block_share": 0.0,
+      "n_l1": 43
+    },
+    {
+      "quipu_id": "QU0473",
+      "score": 0.1418,
+      "block_share": 0.0,
+      "n_l1": 62
+    },
+    {
+      "quipu_id": "QU0277",
+      "score": 0.1417,
+      "block_share": 0.0,
+      "n_l1": 28
+    },
+    {
+      "quipu_id": "QU0011",
+      "score": 0.1416,
+      "block_share": 0.1,
+      "n_l1": 15
+    },
+    {
+      "quipu_id": "QU0311",
+      "score": 0.1416,
+      "block_share": 0.0,
+      "n_l1": 54
+    },
+    {
+      "quipu_id": "QU0446",
+      "score": 0.1415,
+      "block_share": 0.0,
+      "n_l1": 80
+    },
+    {
+      "quipu_id": "QU0454",
+      "score": 0.1415,
+      "block_share": 0.0,
+      "n_l1": 125
+    },
+    {
+      "quipu_id": "QU0225",
+      "score": 0.1413,
+      "block_share": 0.0,
+      "n_l1": 50
+    },
+    {
+      "quipu_id": "QU0102",
+      "score": 0.1409,
+      "block_share": 0.0,
+      "n_l1": 56
+    },
+    {
+      "quipu_id": "QU0006",
+      "score": 0.1407,
+      "block_share": 0.0,
+      "n_l1": 42
+    },
+    {
+      "quipu_id": "QU0180",
+      "score": 0.1405,
+      "block_share": 0.0,
+      "n_l1": 18
+    },
+    {
+      "quipu_id": "QU0356",
+      "score": 0.1405,
+      "block_share": 0.0,
+      "n_l1": 59
+    },
+    {
+      "quipu_id": "QU0449",
+      "score": 0.1405,
+      "block_share": 0.0,
+      "n_l1": 24
+    },
+    {
+      "quipu_id": "QU0059",
+      "score": 0.1404,
+      "block_share": 0.0,
+      "n_l1": 61
+    },
+    {
+      "quipu_id": "QU0256",
+      "score": 0.1404,
+      "block_share": 0.0,
+      "n_l1": 76
+    },
+    {
+      "quipu_id": "QU0084",
+      "score": 0.1403,
+      "block_share": 0.0,
+      "n_l1": 93
+    },
+    {
+      "quipu_id": "QU0212",
+      "score": 0.1403,
+      "block_share": 0.0,
+      "n_l1": 37
+    },
+    {
+      "quipu_id": "QU0189",
+      "score": 0.1401,
+      "block_share": 0.0,
+      "n_l1": 15
+    },
+    {
+      "quipu_id": "QU0550",
+      "score": 0.1398,
+      "block_share": 0.0,
+      "n_l1": 24
+    },
+    {
+      "quipu_id": "QU0176",
+      "score": 0.1396,
+      "block_share": 0.0,
+      "n_l1": 22
+    },
+    {
+      "quipu_id": "QU0278",
+      "score": 0.1396,
+      "block_share": 0.0,
+      "n_l1": 38
+    },
+    {
+      "quipu_id": "QU0501",
+      "score": 0.1395,
+      "block_share": 0.0,
+      "n_l1": 150
+    },
+    {
+      "quipu_id": "QU0540",
+      "score": 0.1395,
+      "block_share": 0.0,
+      "n_l1": 20
+    },
+    {
+      "quipu_id": "QU0432",
+      "score": 0.1394,
+      "block_share": 0.0,
+      "n_l1": 71
+    },
+    {
+      "quipu_id": "QU0484",
+      "score": 0.1394,
+      "block_share": 0.0,
+      "n_l1": 236
+    },
+    {
+      "quipu_id": "QU0387",
+      "score": 0.1393,
+      "block_share": 0.2,
+      "n_l1": 7
+    },
+    {
+      "quipu_id": "QU0143",
+      "score": 0.1393,
+      "block_share": 0.0,
+      "n_l1": 146
+    },
+    {
+      "quipu_id": "QU0365",
+      "score": 0.1391,
+      "block_share": 0.0,
+      "n_l1": 24
+    },
+    {
+      "quipu_id": "QU0165",
+      "score": 0.1389,
+      "block_share": 0.0,
+      "n_l1": 21
+    },
+    {
+      "quipu_id": "QU0224",
+      "score": 0.1389,
+      "block_share": 0.0,
+      "n_l1": 30
+    },
+    {
+      "quipu_id": "QU0096",
+      "score": 0.1388,
+      "block_share": 0.0,
+      "n_l1": 45
+    },
+    {
+      "quipu_id": "QU0228",
+      "score": 0.1387,
+      "block_share": 0.0,
+      "n_l1": 20
+    },
+    {
+      "quipu_id": "QU0053",
+      "score": 0.1386,
+      "block_share": 0.0,
+      "n_l1": 27
+    },
+    {
+      "quipu_id": "QU0159",
+      "score": 0.1382,
+      "block_share": 0.0,
+      "n_l1": 18
+    },
+    {
+      "quipu_id": "QU0266",
+      "score": 0.1381,
+      "block_share": 0.0,
+      "n_l1": 25
+    },
+    {
+      "quipu_id": "QU0569",
+      "score": 0.138,
+      "block_share": 0.0,
+      "n_l1": 50
+    },
+    {
+      "quipu_id": "QU0437",
+      "score": 0.1379,
+      "block_share": 0.0,
+      "n_l1": 17
+    },
+    {
+      "quipu_id": "QU0126",
+      "score": 0.1378,
+      "block_share": 0.0,
+      "n_l1": 48
+    },
+    {
+      "quipu_id": "QU0036",
+      "score": 0.1374,
+      "block_share": 0.0,
+      "n_l1": 15
+    },
+    {
+      "quipu_id": "QU0120",
+      "score": 0.1374,
+      "block_share": 0.0,
+      "n_l1": 287
+    },
+    {
+      "quipu_id": "QU0428",
+      "score": 0.1374,
+      "block_share": 0.0,
+      "n_l1": 21
+    },
+    {
+      "quipu_id": "QU0567",
+      "score": 0.1372,
+      "block_share": 0.0,
+      "n_l1": 34
+    },
+    {
+      "quipu_id": "QU0148",
+      "score": 0.1371,
+      "block_share": 0.0,
+      "n_l1": 181
+    },
+    {
+      "quipu_id": "QU0329",
+      "score": 0.1371,
+      "block_share": 0.0,
+      "n_l1": 25
+    },
+    {
+      "quipu_id": "QU0507",
+      "score": 0.1371,
+      "block_share": 0.0,
+      "n_l1": 22
+    },
+    {
+      "quipu_id": "QU0344",
+      "score": 0.137,
+      "block_share": 0.0,
+      "n_l1": 69
+    },
+    {
+      "quipu_id": "QU0570",
+      "score": 0.137,
+      "block_share": 0.0,
+      "n_l1": 19
+    },
+    {
+      "quipu_id": "QU0113",
+      "score": 0.1368,
+      "block_share": 0.0,
+      "n_l1": 18
+    },
+    {
+      "quipu_id": "QU0255",
+      "score": 0.1367,
+      "block_share": 0.0,
+      "n_l1": 14
+    },
+    {
+      "quipu_id": "QU0391",
+      "score": 0.1366,
+      "block_share": 0.0,
+      "n_l1": 17
+    },
+    {
+      "quipu_id": "QU0536",
+      "score": 0.1364,
+      "block_share": 0.0,
+      "n_l1": 22
+    },
+    {
+      "quipu_id": "QU0124",
+      "score": 0.1362,
+      "block_share": 0.0,
+      "n_l1": 163
+    },
+    {
+      "quipu_id": "QU0251",
+      "score": 0.1362,
+      "block_share": 0.0,
+      "n_l1": 266
+    },
+    {
+      "quipu_id": "QU0368",
+      "score": 0.1361,
+      "block_share": 0.0,
+      "n_l1": 96
+    },
+    {
+      "quipu_id": "QU0423",
+      "score": 0.136,
+      "block_share": 0.0,
+      "n_l1": 86
+    },
+    {
+      "quipu_id": "QU0452",
+      "score": 0.136,
+      "block_share": 0.0,
+      "n_l1": 36
+    },
+    {
+      "quipu_id": "QU0531",
+      "score": 0.136,
+      "block_share": 0.0,
+      "n_l1": 59
+    },
+    {
+      "quipu_id": "QU0050",
+      "score": 0.1359,
+      "block_share": 0.0,
+      "n_l1": 27
+    },
+    {
+      "quipu_id": "QU0163",
+      "score": 0.1356,
+      "block_share": 0.0,
+      "n_l1": 23
+    },
+    {
+      "quipu_id": "QU0201",
+      "score": 0.1354,
+      "block_share": 0.0,
+      "n_l1": 23
+    },
+    {
+      "quipu_id": "QU0021",
+      "score": 0.1353,
+      "block_share": 0.0,
+      "n_l1": 54
+    },
+    {
+      "quipu_id": "QU0030",
+      "score": 0.1353,
+      "block_share": 0.0,
+      "n_l1": 87
+    },
+    {
+      "quipu_id": "QU0108",
+      "score": 0.1353,
+      "block_share": 0.0,
+      "n_l1": 80
+    },
+    {
+      "quipu_id": "QU0537",
+      "score": 0.1353,
+      "block_share": 0.0,
+      "n_l1": 26
+    },
+    {
+      "quipu_id": "QU0520",
+      "score": 0.1352,
+      "block_share": 0.0,
+      "n_l1": 80
+    },
+    {
+      "quipu_id": "QU0417",
+      "score": 0.135,
+      "block_share": 0.0,
+      "n_l1": 35
+    },
+    {
+      "quipu_id": "QU0012",
+      "score": 0.1348,
+      "block_share": 0.0,
+      "n_l1": 85
+    },
+    {
+      "quipu_id": "QU0560",
+      "score": 0.1348,
+      "block_share": 0.0,
+      "n_l1": 54
+    },
+    {
+      "quipu_id": "QU0254",
+      "score": 0.1347,
+      "block_share": 0.0,
+      "n_l1": 46
+    },
+    {
+      "quipu_id": "QU0313",
+      "score": 0.1347,
+      "block_share": 0.0,
+      "n_l1": 108
+    },
+    {
+      "quipu_id": "QU0336",
+      "score": 0.1345,
+      "block_share": 0.0,
+      "n_l1": 80
+    },
+    {
+      "quipu_id": "QU0433",
+      "score": 0.1344,
+      "block_share": 0.0,
+      "n_l1": 70
+    },
+    {
+      "quipu_id": "QU0355",
+      "score": 0.1343,
+      "block_share": 0.0,
+      "n_l1": 66
+    },
+    {
+      "quipu_id": "QU0431",
+      "score": 0.1343,
+      "block_share": 0.0,
+      "n_l1": 148
+    },
+    {
+      "quipu_id": "QU0058",
+      "score": 0.1342,
+      "block_share": 0.0,
+      "n_l1": 52
+    },
+    {
+      "quipu_id": "QU0296",
+      "score": 0.1342,
+      "block_share": 0.0,
+      "n_l1": 61
+    },
+    {
+      "quipu_id": "QU0162",
+      "score": 0.1341,
+      "block_share": 0.0,
+      "n_l1": 27
+    },
+    {
+      "quipu_id": "QU0373",
+      "score": 0.1341,
+      "block_share": 0.0,
+      "n_l1": 148
+    },
+    {
+      "quipu_id": "QU0031",
+      "score": 0.134,
+      "block_share": 0.0,
+      "n_l1": 22
+    },
+    {
+      "quipu_id": "QU0077",
+      "score": 0.134,
+      "block_share": 0.0,
+      "n_l1": 140
+    },
+    {
+      "quipu_id": "QU0087",
+      "score": 0.134,
+      "block_share": 0.0,
+      "n_l1": 33
+    },
+    {
+      "quipu_id": "QU0320",
+      "score": 0.134,
+      "block_share": 0.0,
+      "n_l1": 81
+    },
+    {
+      "quipu_id": "QU0395",
+      "score": 0.134,
+      "block_share": 0.0,
+      "n_l1": 28
+    },
+    {
+      "quipu_id": "QU0399",
+      "score": 0.134,
+      "block_share": 0.0,
+      "n_l1": 96
+    },
+    {
+      "quipu_id": "QU0422",
+      "score": 0.1338,
+      "block_share": 0.0,
+      "n_l1": 126
+    },
+    {
+      "quipu_id": "QU0057",
+      "score": 0.1331,
+      "block_share": 0.0,
+      "n_l1": 81
+    },
+    {
+      "quipu_id": "QU0375",
+      "score": 0.133,
+      "block_share": 0.0,
+      "n_l1": 12
+    },
+    {
+      "quipu_id": "QU0098",
+      "score": 0.1326,
+      "block_share": 0.0,
+      "n_l1": 87
+    },
+    {
+      "quipu_id": "QU0297",
+      "score": 0.1326,
+      "block_share": 0.0,
+      "n_l1": 74
+    },
+    {
+      "quipu_id": "QU0049",
+      "score": 0.1324,
+      "block_share": 0.0,
+      "n_l1": 36
+    },
+    {
+      "quipu_id": "QU0147",
+      "score": 0.1324,
+      "block_share": 0.0,
+      "n_l1": 22
+    },
+    {
+      "quipu_id": "QU0107",
+      "score": 0.1323,
+      "block_share": 0.0,
+      "n_l1": 64
+    },
+    {
+      "quipu_id": "QU0527",
+      "score": 0.1323,
+      "block_share": 0.0,
+      "n_l1": 27
+    },
+    {
+      "quipu_id": "QU0015",
+      "score": 0.1321,
+      "block_share": 0.0,
+      "n_l1": 12
+    },
+    {
+      "quipu_id": "QU0242",
+      "score": 0.1321,
+      "block_share": 0.0,
+      "n_l1": 24
+    },
+    {
+      "quipu_id": "QU0160",
+      "score": 0.1319,
+      "block_share": 0.0,
+      "n_l1": 20
+    },
+    {
+      "quipu_id": "QU0334",
+      "score": 0.1319,
+      "block_share": 0.0,
+      "n_l1": 219
+    },
+    {
+      "quipu_id": "QU0406",
+      "score": 0.1319,
+      "block_share": 0.0,
+      "n_l1": 33
+    },
+    {
+      "quipu_id": "QU0353",
+      "score": 0.1317,
+      "block_share": 0.0,
+      "n_l1": 59
+    },
+    {
+      "quipu_id": "QU0546",
+      "score": 0.1315,
+      "block_share": 0.0,
+      "n_l1": 63
+    },
+    {
+      "quipu_id": "QU0062",
+      "score": 0.1314,
+      "block_share": 0.0,
+      "n_l1": 20
+    },
+    {
+      "quipu_id": "QU0105",
+      "score": 0.131,
+      "block_share": 0.0,
+      "n_l1": 146
+    },
+    {
+      "quipu_id": "QU0314",
+      "score": 0.131,
+      "block_share": 0.0,
+      "n_l1": 90
+    },
+    {
+      "quipu_id": "QU0557",
+      "score": 0.131,
+      "block_share": 0.0,
+      "n_l1": 11
+    },
+    {
+      "quipu_id": "QU0234",
+      "score": 0.1309,
+      "block_share": 0.0,
+      "n_l1": 49
+    },
+    {
+      "quipu_id": "QU0512",
+      "score": 0.1309,
+      "block_share": 0.0,
+      "n_l1": 35
+    },
+    {
+      "quipu_id": "QU0215",
+      "score": 0.1305,
+      "block_share": 0.0,
+      "n_l1": 37
+    },
+    {
+      "quipu_id": "QU0086",
+      "score": 0.1304,
+      "block_share": 0.0,
+      "n_l1": 15
+    },
+    {
+      "quipu_id": "QU0211",
+      "score": 0.1304,
+      "block_share": 0.0,
+      "n_l1": 73
+    },
+    {
+      "quipu_id": "QU0378",
+      "score": 0.1304,
+      "block_share": 0.0,
+      "n_l1": 20
+    },
+    {
+      "quipu_id": "QU0174",
+      "score": 0.1302,
+      "block_share": 0.0,
+      "n_l1": 21
+    },
+    {
+      "quipu_id": "QU0284",
+      "score": 0.1302,
+      "block_share": 0.0,
+      "n_l1": 112
+    },
+    {
+      "quipu_id": "QU0051",
+      "score": 0.1301,
+      "block_share": 0.0,
+      "n_l1": 32
+    },
+    {
+      "quipu_id": "QU0364",
+      "score": 0.1295,
+      "block_share": 0.0,
+      "n_l1": 38
+    },
+    {
+      "quipu_id": "QU0035",
+      "score": 0.1294,
+      "block_share": 0.0,
+      "n_l1": 18
+    },
+    {
+      "quipu_id": "QU0257",
+      "score": 0.1293,
+      "block_share": 0.0,
+      "n_l1": 35
+    },
+    {
+      "quipu_id": "QU0265",
+      "score": 0.1292,
+      "block_share": 0.0,
+      "n_l1": 43
+    },
+    {
+      "quipu_id": "QU0308",
+      "score": 0.1292,
+      "block_share": 0.0,
+      "n_l1": 152
+    },
+    {
+      "quipu_id": "QU0447",
+      "score": 0.1292,
+      "block_share": 0.0,
+      "n_l1": 23
+    },
+    {
+      "quipu_id": "QU0475",
+      "score": 0.1291,
+      "block_share": 0.0,
+      "n_l1": 16
+    },
+    {
+      "quipu_id": "QU0153",
+      "score": 0.129,
+      "block_share": 0.0,
+      "n_l1": 20
+    },
+    {
+      "quipu_id": "QU0384",
+      "score": 0.129,
+      "block_share": 0.0,
+      "n_l1": 18
+    },
+    {
+      "quipu_id": "QU0164",
+      "score": 0.1289,
+      "block_share": 0.0,
+      "n_l1": 80
+    },
+    {
+      "quipu_id": "QU0522",
+      "score": 0.1289,
+      "block_share": 0.0,
+      "n_l1": 21
+    },
+    {
+      "quipu_id": "QU0342",
+      "score": 0.1287,
+      "block_share": 0.0,
+      "n_l1": 145
+    },
+    {
+      "quipu_id": "QU0223",
+      "score": 0.1286,
+      "block_share": 0.0,
+      "n_l1": 56
+    },
+    {
+      "quipu_id": "QU0129",
+      "score": 0.1285,
+      "block_share": 0.0,
+      "n_l1": 15
+    },
+    {
+      "quipu_id": "QU0026",
+      "score": 0.1284,
+      "block_share": 0.0,
+      "n_l1": 54
+    },
+    {
+      "quipu_id": "QU0276",
+      "score": 0.1284,
+      "block_share": 0.0,
+      "n_l1": 70
+    },
+    {
+      "quipu_id": "QU0221",
+      "score": 0.1283,
+      "block_share": 0.0,
+      "n_l1": 14
+    },
+    {
+      "quipu_id": "QU0175",
+      "score": 0.1282,
+      "block_share": 0.0,
+      "n_l1": 26
+    },
+    {
+      "quipu_id": "QU0177",
+      "score": 0.128,
+      "block_share": 0.0,
+      "n_l1": 19
+    },
+    {
+      "quipu_id": "QU0033",
+      "score": 0.1279,
+      "block_share": 0.0,
+      "n_l1": 415
+    },
+    {
+      "quipu_id": "QU0008",
+      "score": 0.1277,
+      "block_share": 0.0,
+      "n_l1": 225
+    },
+    {
+      "quipu_id": "QU0013",
+      "score": 0.1277,
+      "block_share": 0.0,
+      "n_l1": 89
+    },
+    {
+      "quipu_id": "QU0114",
+      "score": 0.1277,
+      "block_share": 0.0,
+      "n_l1": 43
+    },
+    {
+      "quipu_id": "QU0337",
+      "score": 0.1276,
+      "block_share": 0.0,
+      "n_l1": 22
+    },
+    {
+      "quipu_id": "QU0338",
+      "score": 0.1272,
+      "block_share": 0.0,
+      "n_l1": 13
+    },
+    {
+      "quipu_id": "QU0054",
+      "score": 0.1271,
+      "block_share": 0.0,
+      "n_l1": 87
+    },
+    {
+      "quipu_id": "QU0285",
+      "score": 0.127,
+      "block_share": 0.0,
+      "n_l1": 41
+    },
+    {
+      "quipu_id": "QU0063",
+      "score": 0.1268,
+      "block_share": 0.0,
+      "n_l1": 20
+    },
+    {
+      "quipu_id": "QU0453",
+      "score": 0.1266,
+      "block_share": 0.0,
+      "n_l1": 864
+    },
+    {
+      "quipu_id": "QU0460",
+      "score": 0.1266,
+      "block_share": 0.0,
+      "n_l1": 50
+    },
+    {
+      "quipu_id": "QU0474",
+      "score": 0.1266,
+      "block_share": 0.0,
+      "n_l1": 59
+    },
+    {
+      "quipu_id": "QU0270",
+      "score": 0.1265,
+      "block_share": 0.0,
+      "n_l1": 45
+    },
+    {
+      "quipu_id": "QU0017",
+      "score": 0.1261,
+      "block_share": 0.0,
+      "n_l1": 20
+    },
+    {
+      "quipu_id": "QU0390",
+      "score": 0.1261,
+      "block_share": 0.0,
+      "n_l1": 37
+    },
+    {
+      "quipu_id": "QU0555",
+      "score": 0.1261,
+      "block_share": 0.0,
+      "n_l1": 22
+    },
+    {
+      "quipu_id": "QU0488",
+      "score": 0.126,
+      "block_share": 0.0,
+      "n_l1": 82
+    },
+    {
+      "quipu_id": "QU0178",
+      "score": 0.1257,
+      "block_share": 0.0,
+      "n_l1": 222
+    },
+    {
+      "quipu_id": "QU0275",
+      "score": 0.1256,
+      "block_share": 0.0,
+      "n_l1": 72
+    },
+    {
+      "quipu_id": "QU0374",
+      "score": 0.1255,
+      "block_share": 0.0,
+      "n_l1": 17
+    },
+    {
+      "quipu_id": "QU0001",
+      "score": 0.1251,
+      "block_share": 0.0,
+      "n_l1": 14
+    },
+    {
+      "quipu_id": "QU0014",
+      "score": 0.1251,
+      "block_share": 0.0,
+      "n_l1": 42
+    },
+    {
+      "quipu_id": "QU0137",
+      "score": 0.1251,
+      "block_share": 0.0,
+      "n_l1": 16
+    },
+    {
+      "quipu_id": "QU0191",
+      "score": 0.125,
+      "block_share": 0.0,
+      "n_l1": 27
+    },
+    {
+      "quipu_id": "QU0332",
+      "score": 0.1247,
+      "block_share": 0.0,
+      "n_l1": 149
+    },
+    {
+      "quipu_id": "QU0157",
+      "score": 0.1245,
+      "block_share": 0.0,
+      "n_l1": 88
+    },
+    {
+      "quipu_id": "QU0188",
+      "score": 0.1245,
+      "block_share": 0.0,
+      "n_l1": 219
+    },
+    {
+      "quipu_id": "QU0183",
+      "score": 0.1244,
+      "block_share": 0.0,
+      "n_l1": 23
+    },
+    {
+      "quipu_id": "QU0441",
+      "score": 0.1243,
+      "block_share": 0.0,
+      "n_l1": 62
+    },
+    {
+      "quipu_id": "QU0236",
+      "score": 0.1242,
+      "block_share": 0.0,
+      "n_l1": 45
+    },
+    {
+      "quipu_id": "QU0350",
+      "score": 0.124,
+      "block_share": 0.0,
+      "n_l1": 22
+    },
+    {
+      "quipu_id": "QU0220",
+      "score": 0.1239,
+      "block_share": 0.0,
+      "n_l1": 17
+    },
+    {
+      "quipu_id": "QU0282",
+      "score": 0.1239,
+      "block_share": 0.0,
+      "n_l1": 48
+    },
+    {
+      "quipu_id": "QU0483",
+      "score": 0.1237,
+      "block_share": 0.0,
+      "n_l1": 138
+    },
+    {
+      "quipu_id": "QU0249",
+      "score": 0.1234,
+      "block_share": 0.0,
+      "n_l1": 24
+    },
+    {
+      "quipu_id": "QU0135",
+      "score": 0.1232,
+      "block_share": 0.0,
+      "n_l1": 35
+    },
+    {
+      "quipu_id": "QU0081",
+      "score": 0.123,
+      "block_share": 0.0,
+      "n_l1": 252
+    },
+    {
+      "quipu_id": "QU0190",
+      "score": 0.123,
+      "block_share": 0.0,
+      "n_l1": 29
+    },
+    {
+      "quipu_id": "QU0100",
+      "score": 0.1224,
+      "block_share": 0.0,
+      "n_l1": 56
+    },
+    {
+      "quipu_id": "QU0185",
+      "score": 0.1222,
+      "block_share": 0.0,
+      "n_l1": 13
+    },
+    {
+      "quipu_id": "QU0341",
+      "score": 0.122,
+      "block_share": 0.0,
+      "n_l1": 24
+    },
+    {
+      "quipu_id": "QU0029",
+      "score": 0.1218,
+      "block_share": 0.0,
+      "n_l1": 49
+    },
+    {
+      "quipu_id": "QU0281",
+      "score": 0.1218,
+      "block_share": 0.0,
+      "n_l1": 58
+    },
+    {
+      "quipu_id": "QU0187",
+      "score": 0.1217,
+      "block_share": 0.0,
+      "n_l1": 224
+    },
+    {
+      "quipu_id": "QU0018",
+      "score": 0.1215,
+      "block_share": 0.0,
+      "n_l1": 9
+    },
+    {
+      "quipu_id": "QU0213",
+      "score": 0.1215,
+      "block_share": 0.0,
+      "n_l1": 10
+    },
+    {
+      "quipu_id": "QU0089",
+      "score": 0.1214,
+      "block_share": 0.0,
+      "n_l1": 74
+    },
+    {
+      "quipu_id": "QU0554",
+      "score": 0.1213,
+      "block_share": 0.0,
+      "n_l1": 100
+    },
+    {
+      "quipu_id": "QU0502",
+      "score": 0.1211,
+      "block_share": 0.0,
+      "n_l1": 298
+    },
+    {
+      "quipu_id": "QU0524",
+      "score": 0.1207,
+      "block_share": 0.0,
+      "n_l1": 24
+    },
+    {
+      "quipu_id": "QU0061",
+      "score": 0.1206,
+      "block_share": 0.0,
+      "n_l1": 30
+    },
+    {
+      "quipu_id": "QU0389",
+      "score": 0.1205,
+      "block_share": 0.0,
+      "n_l1": 30
+    },
+    {
+      "quipu_id": "QU0343",
+      "score": 0.1202,
+      "block_share": 0.0,
+      "n_l1": 173
+    },
+    {
+      "quipu_id": "QU0186",
+      "score": 0.1201,
+      "block_share": 0.0,
+      "n_l1": 13
+    },
+    {
+      "quipu_id": "QU0154",
+      "score": 0.12,
+      "block_share": 0.0,
+      "n_l1": 12
+    },
+    {
+      "quipu_id": "QU0430",
+      "score": 0.12,
+      "block_share": 0.0,
+      "n_l1": 117
+    },
+    {
+      "quipu_id": "QU0370",
+      "score": 0.1198,
+      "block_share": 0.0,
+      "n_l1": 46
+    },
+    {
+      "quipu_id": "QU0079",
+      "score": 0.1196,
+      "block_share": 0.0,
+      "n_l1": 1650
+    },
+    {
+      "quipu_id": "QU0410",
+      "score": 0.1196,
+      "block_share": 0.0,
+      "n_l1": 54
+    },
+    {
+      "quipu_id": "QU0117",
+      "score": 0.1195,
+      "block_share": 0.0,
+      "n_l1": 49
+    },
+    {
+      "quipu_id": "QU0198",
+      "score": 0.1195,
+      "block_share": 0.0,
+      "n_l1": 32
+    },
+    {
+      "quipu_id": "QU0132",
+      "score": 0.1192,
+      "block_share": 0.0,
+      "n_l1": 280
+    },
+    {
+      "quipu_id": "QU0525",
+      "score": 0.1192,
+      "block_share": 0.0,
+      "n_l1": 12
+    },
+    {
+      "quipu_id": "QU0073",
+      "score": 0.1191,
+      "block_share": 0.0,
+      "n_l1": 33
+    },
+    {
+      "quipu_id": "QU0444",
+      "score": 0.119,
+      "block_share": 0.0,
+      "n_l1": 10
+    },
+    {
+      "quipu_id": "QU0511",
+      "score": 0.1188,
+      "block_share": 0.0,
+      "n_l1": 29
+    },
+    {
+      "quipu_id": "QU0529",
+      "score": 0.1188,
+      "block_share": 0.0,
+      "n_l1": 51
+    },
+    {
+      "quipu_id": "QU0349",
+      "score": 0.1185,
+      "block_share": 0.0,
+      "n_l1": 8
+    },
+    {
+      "quipu_id": "QU0562",
+      "score": 0.1182,
+      "block_share": 0.0,
+      "n_l1": 32
+    },
+    {
+      "quipu_id": "QU0131",
+      "score": 0.1181,
+      "block_share": 0.0,
+      "n_l1": 32
+    },
+    {
+      "quipu_id": "QU0339",
+      "score": 0.1181,
+      "block_share": 0.0,
+      "n_l1": 11
+    },
+    {
+      "quipu_id": "QU0448",
+      "score": 0.118,
+      "block_share": 0.0,
+      "n_l1": 36
+    },
+    {
+      "quipu_id": "QU0241",
+      "score": 0.1179,
+      "block_share": 0.0,
+      "n_l1": 50
+    },
+    {
+      "quipu_id": "QU0271",
+      "score": 0.1176,
+      "block_share": 0.0,
+      "n_l1": 238
+    },
+    {
+      "quipu_id": "QU0181",
+      "score": 0.1173,
+      "block_share": 0.0,
+      "n_l1": 30
+    },
+    {
+      "quipu_id": "QU0299",
+      "score": 0.1173,
+      "block_share": 0.0,
+      "n_l1": 13
+    },
+    {
+      "quipu_id": "QU0009",
+      "score": 0.1171,
+      "block_share": 0.0,
+      "n_l1": 28
+    },
+    {
+      "quipu_id": "QU0381",
+      "score": 0.1171,
+      "block_share": 0.0,
+      "n_l1": 10
+    },
+    {
+      "quipu_id": "QU0172",
+      "score": 0.1169,
+      "block_share": 0.0,
+      "n_l1": 23
+    },
+    {
+      "quipu_id": "QU0539",
+      "score": 0.1169,
+      "block_share": 0.0,
+      "n_l1": 18
+    },
+    {
+      "quipu_id": "QU0231",
+      "score": 0.1168,
+      "block_share": 0.0,
+      "n_l1": 72
+    },
+    {
+      "quipu_id": "QU0489",
+      "score": 0.1168,
+      "block_share": 0.0,
+      "n_l1": 103
+    },
+    {
+      "quipu_id": "QU0492",
+      "score": 0.1168,
+      "block_share": 0.0,
+      "n_l1": 162
+    },
+    {
+      "quipu_id": "QU0496",
+      "score": 0.1165,
+      "block_share": 0.0,
+      "n_l1": 114
+    },
+    {
+      "quipu_id": "QU0227",
+      "score": 0.1164,
+      "block_share": 0.0,
+      "n_l1": 18
+    },
+    {
+      "quipu_id": "QU0272",
+      "score": 0.1164,
+      "block_share": 0.0,
+      "n_l1": 49
+    },
+    {
+      "quipu_id": "QU0127",
+      "score": 0.116,
+      "block_share": 0.0,
+      "n_l1": 13
+    },
+    {
+      "quipu_id": "QU0243",
+      "score": 0.1155,
+      "block_share": 0.0,
+      "n_l1": 23
+    },
+    {
+      "quipu_id": "QU0470",
+      "score": 0.1155,
+      "block_share": 0.0,
+      "n_l1": 14
+    },
+    {
+      "quipu_id": "QU0315",
+      "score": 0.1151,
+      "block_share": 0.0,
+      "n_l1": 60
+    },
+    {
+      "quipu_id": "QU0346",
+      "score": 0.115,
+      "block_share": 0.0,
+      "n_l1": 72
+    },
+    {
+      "quipu_id": "QU0252",
+      "score": 0.1148,
+      "block_share": 0.0,
+      "n_l1": 10
+    },
+    {
+      "quipu_id": "QU0480",
+      "score": 0.1148,
+      "block_share": 0.0,
+      "n_l1": 13
+    },
+    {
+      "quipu_id": "QU0142",
+      "score": 0.1147,
+      "block_share": 0.0,
+      "n_l1": 16
+    },
+    {
+      "quipu_id": "QU0369",
+      "score": 0.1147,
+      "block_share": 0.0,
+      "n_l1": 32
+    },
+    {
+      "quipu_id": "QU0109",
+      "score": 0.1143,
+      "block_share": 0.0,
+      "n_l1": 48
+    },
+    {
+      "quipu_id": "QU0204",
+      "score": 0.114,
+      "block_share": 0.0,
+      "n_l1": 10
+    },
+    {
+      "quipu_id": "QU0214",
+      "score": 0.1137,
+      "block_share": 0.0,
+      "n_l1": 30
+    },
+    {
+      "quipu_id": "QU0571",
+      "score": 0.1137,
+      "block_share": 0.0,
+      "n_l1": 189
+    },
+    {
+      "quipu_id": "QU0388",
+      "score": 0.1133,
+      "block_share": 0.0,
+      "n_l1": 85
+    },
+    {
+      "quipu_id": "QU0197",
+      "score": 0.113,
+      "block_share": 0.0,
+      "n_l1": 23
+    },
+    {
+      "quipu_id": "QU0247",
+      "score": 0.1129,
+      "block_share": 0.0,
+      "n_l1": 31
+    },
+    {
+      "quipu_id": "QU0535",
+      "score": 0.1129,
+      "block_share": 0.0,
+      "n_l1": 28
+    },
+    {
+      "quipu_id": "QU0090",
+      "score": 0.1128,
+      "block_share": 0.0,
+      "n_l1": 16
+    },
+    {
+      "quipu_id": "QU0424",
+      "score": 0.1126,
+      "block_share": 0.0,
+      "n_l1": 110
+    },
+    {
+      "quipu_id": "QU0506",
+      "score": 0.1125,
+      "block_share": 0.0,
+      "n_l1": 183
+    },
+    {
+      "quipu_id": "QU0279",
+      "score": 0.1123,
+      "block_share": 0.0,
+      "n_l1": 24
+    },
+    {
+      "quipu_id": "QU0558",
+      "score": 0.1121,
+      "block_share": 0.0,
+      "n_l1": 15
+    },
+    {
+      "quipu_id": "QU0363",
+      "score": 0.1119,
+      "block_share": 0.0,
+      "n_l1": 102
+    },
+    {
+      "quipu_id": "QU0362",
+      "score": 0.1118,
+      "block_share": 0.0,
+      "n_l1": 22
+    },
+    {
+      "quipu_id": "QU0072",
+      "score": 0.1115,
+      "block_share": 0.0,
+      "n_l1": 16
+    },
+    {
+      "quipu_id": "QU0044",
+      "score": 0.1114,
+      "block_share": 0.0,
+      "n_l1": 8
+    },
+    {
+      "quipu_id": "QU0039",
+      "score": 0.1113,
+      "block_share": 0.0,
+      "n_l1": 21
+    },
+    {
+      "quipu_id": "QU0119",
+      "score": 0.1112,
+      "block_share": 0.0,
+      "n_l1": 34
+    },
+    {
+      "quipu_id": "QU0573",
+      "score": 0.1111,
+      "block_share": 0.0,
+      "n_l1": 32
+    },
+    {
+      "quipu_id": "QU0510",
+      "score": 0.111,
+      "block_share": 0.0,
+      "n_l1": 55
+    },
+    {
+      "quipu_id": "QU0318",
+      "score": 0.1108,
+      "block_share": 0.0,
+      "n_l1": 26
+    },
+    {
+      "quipu_id": "QU0394",
+      "score": 0.1108,
+      "block_share": 0.0,
+      "n_l1": 40
+    },
+    {
+      "quipu_id": "QU0559",
+      "score": 0.1106,
+      "block_share": 0.0,
+      "n_l1": 51
+    },
+    {
+      "quipu_id": "QU0196",
+      "score": 0.1105,
+      "block_share": 0.0,
+      "n_l1": 9
+    },
+    {
+      "quipu_id": "QU0472",
+      "score": 0.1104,
+      "block_share": 0.0,
+      "n_l1": 30
+    },
+    {
+      "quipu_id": "QU0515",
+      "score": 0.1098,
+      "block_share": 0.0,
+      "n_l1": 53
+    },
+    {
+      "quipu_id": "QU0499",
+      "score": 0.1096,
+      "block_share": 0.0,
+      "n_l1": 112
+    },
+    {
+      "quipu_id": "QU0443",
+      "score": 0.1095,
+      "block_share": 0.0,
+      "n_l1": 9
+    },
+    {
+      "quipu_id": "QU0028",
+      "score": 0.1093,
+      "block_share": 0.0,
+      "n_l1": 19
+    },
+    {
+      "quipu_id": "QU0503",
+      "score": 0.1093,
+      "block_share": 0.0,
+      "n_l1": 12
+    },
+    {
+      "quipu_id": "QU0404",
+      "score": 0.1092,
+      "block_share": 0.0,
+      "n_l1": 8
+    },
+    {
+      "quipu_id": "QU0170",
+      "score": 0.1091,
+      "block_share": 0.0,
+      "n_l1": 18
+    },
+    {
+      "quipu_id": "QU0217",
+      "score": 0.1091,
+      "block_share": 0.0,
+      "n_l1": 10
+    },
+    {
+      "quipu_id": "QU0069",
+      "score": 0.109,
+      "block_share": 0.0,
+      "n_l1": 8
+    },
+    {
+      "quipu_id": "QU0274",
+      "score": 0.1087,
+      "block_share": 0.0,
+      "n_l1": 61
+    },
+    {
+      "quipu_id": "QU0280",
+      "score": 0.1085,
+      "block_share": 0.0,
+      "n_l1": 21
+    },
+    {
+      "quipu_id": "QU0253",
+      "score": 0.1076,
+      "block_share": 0.0,
+      "n_l1": 10
+    },
+    {
+      "quipu_id": "QU0335",
+      "score": 0.1076,
+      "block_share": 0.0,
+      "n_l1": 29
+    },
+    {
+      "quipu_id": "QU0348",
+      "score": 0.1075,
+      "block_share": 0.0,
+      "n_l1": 43
+    },
+    {
+      "quipu_id": "QU0361",
+      "score": 0.1074,
+      "block_share": 0.0,
+      "n_l1": 21
+    },
+    {
+      "quipu_id": "QU0518",
+      "score": 0.1074,
+      "block_share": 0.0,
+      "n_l1": 14
+    },
+    {
+      "quipu_id": "QU0495",
+      "score": 0.1073,
+      "block_share": 0.0,
+      "n_l1": 83
+    },
+    {
+      "quipu_id": "QU0111",
+      "score": 0.1072,
+      "block_share": 0.0,
+      "n_l1": 9
+    },
+    {
+      "quipu_id": "QU0519",
+      "score": 0.1071,
+      "block_share": 0.0,
+      "n_l1": 30
+    },
+    {
+      "quipu_id": "QU0273",
+      "score": 0.1069,
+      "block_share": 0.0,
+      "n_l1": 36
+    },
+    {
+      "quipu_id": "QU0115",
+      "score": 0.1068,
+      "block_share": 0.0,
+      "n_l1": 21
+    },
+    {
+      "quipu_id": "QU0173",
+      "score": 0.1067,
+      "block_share": 0.0,
+      "n_l1": 8
+    },
+    {
+      "quipu_id": "QU0521",
+      "score": 0.1066,
+      "block_share": 0.0,
+      "n_l1": 13
+    },
+    {
+      "quipu_id": "QU0366",
+      "score": 0.1063,
+      "block_share": 0.0,
+      "n_l1": 21
+    },
+    {
+      "quipu_id": "QU0155",
+      "score": 0.1062,
+      "block_share": 0.0,
+      "n_l1": 30
+    },
+    {
+      "quipu_id": "QU0210",
+      "score": 0.1061,
+      "block_share": 0.0,
+      "n_l1": 19
+    },
+    {
+      "quipu_id": "QU0358",
+      "score": 0.1058,
+      "block_share": 0.0,
+      "n_l1": 12
+    },
+    {
+      "quipu_id": "QU0401",
+      "score": 0.105,
+      "block_share": 0.0,
+      "n_l1": 14
+    },
+    {
+      "quipu_id": "QU0290",
+      "score": 0.1047,
+      "block_share": 0.0,
+      "n_l1": 32
+    },
+    {
+      "quipu_id": "QU0128",
+      "score": 0.1046,
+      "block_share": 0.0,
+      "n_l1": 11
+    },
+    {
+      "quipu_id": "QU0385",
+      "score": 0.1044,
+      "block_share": 0.0,
+      "n_l1": 15
+    },
+    {
+      "quipu_id": "QU0367",
+      "score": 0.1043,
+      "block_share": 0.0,
+      "n_l1": 22
+    },
+    {
+      "quipu_id": "QU0345",
+      "score": 0.1028,
+      "block_share": 0.0,
+      "n_l1": 23
+    },
+    {
+      "quipu_id": "QU0179",
+      "score": 0.1025,
+      "block_share": 0.0,
+      "n_l1": 9
+    },
+    {
+      "quipu_id": "QU0263",
+      "score": 0.1021,
+      "block_share": 0.0,
+      "n_l1": 39
+    },
+    {
+      "quipu_id": "QU0146",
+      "score": 0.1018,
+      "block_share": 0.0,
+      "n_l1": 13
+    },
+    {
+      "quipu_id": "QU0469",
+      "score": 0.1017,
+      "block_share": 0.0,
+      "n_l1": 21
+    },
+    {
+      "quipu_id": "QU0151",
+      "score": 0.1005,
+      "block_share": 0.0,
+      "n_l1": 13
+    },
+    {
+      "quipu_id": "QU0116",
+      "score": 0.1001,
+      "block_share": 0.0,
+      "n_l1": 12
+    },
+    {
+      "quipu_id": "QU0141",
+      "score": 0.1001,
+      "block_share": 0.0,
+      "n_l1": 14
+    },
+    {
+      "quipu_id": "QU0411",
+      "score": 0.0998,
+      "block_share": 0.0,
+      "n_l1": 64
+    },
+    {
+      "quipu_id": "QU0397",
+      "score": 0.0991,
+      "block_share": 0.0,
+      "n_l1": 8
+    },
+    {
+      "quipu_id": "QU0068",
+      "score": 0.0989,
+      "block_share": 0.0,
+      "n_l1": 38
+    },
+    {
+      "quipu_id": "QU0544",
+      "score": 0.0986,
+      "block_share": 0.0,
+      "n_l1": 53
+    },
+    {
+      "quipu_id": "QU0326",
+      "score": 0.0979,
+      "block_share": 0.0,
+      "n_l1": 16
+    },
+    {
+      "quipu_id": "QU0357",
+      "score": 0.0976,
+      "block_share": 0.0,
+      "n_l1": 9
+    },
+    {
+      "quipu_id": "QU0526",
+      "score": 0.0976,
+      "block_share": 0.0,
+      "n_l1": 9
+    },
+    {
+      "quipu_id": "QU0200",
+      "score": 0.0971,
+      "block_share": 0.0,
+      "n_l1": 12
+    },
+    {
+      "quipu_id": "QU0121",
+      "score": 0.097,
+      "block_share": 0.0,
+      "n_l1": 20
+    },
+    {
+      "quipu_id": "QU0097",
+      "score": 0.0961,
+      "block_share": 0.0,
+      "n_l1": 89
+    },
+    {
+      "quipu_id": "QU0209",
+      "score": 0.0959,
+      "block_share": 0.0,
+      "n_l1": 9
+    },
+    {
+      "quipu_id": "QU0264",
+      "score": 0.0959,
+      "block_share": 0.0,
+      "n_l1": 33
+    },
+    {
+      "quipu_id": "QU0468",
+      "score": 0.0949,
+      "block_share": 0.0,
+      "n_l1": 15
+    },
+    {
+      "quipu_id": "QU0020",
+      "score": 0.0948,
+      "block_share": 0.0,
+      "n_l1": 10
+    },
+    {
+      "quipu_id": "QU0538",
+      "score": 0.0944,
+      "block_share": 0.0,
+      "n_l1": 8
+    },
+    {
+      "quipu_id": "QU0352",
+      "score": 0.0937,
+      "block_share": 0.0,
+      "n_l1": 14
+    },
+    {
+      "quipu_id": "QU0351",
+      "score": 0.0912,
+      "block_share": 0.0,
+      "n_l1": 41
+    },
+    {
+      "quipu_id": "QU0549",
+      "score": 0.0905,
+      "block_share": 0.0,
+      "n_l1": 15
+    },
+    {
+      "quipu_id": "QU0429",
+      "score": 0.0899,
+      "block_share": 0.0,
+      "n_l1": 8
+    },
+    {
+      "quipu_id": "QU0478",
+      "score": 0.0897,
+      "block_share": 0.0,
+      "n_l1": 10
+    },
+    {
+      "quipu_id": "QU0133",
+      "score": 0.0878,
+      "block_share": 0.0,
+      "n_l1": 8
+    },
+    {
+      "quipu_id": "QU0099",
+      "score": 0.0876,
+      "block_share": 0.0,
+      "n_l1": 27
+    },
+    {
+      "quipu_id": "QU0414",
+      "score": 0.0872,
+      "block_share": 0.0,
+      "n_l1": 23
+    },
+    {
+      "quipu_id": "QU0169",
+      "score": 0.0863,
+      "block_share": 0.0,
+      "n_l1": 18
+    },
+    {
+      "quipu_id": "QU0291",
+      "score": 0.0816,
+      "block_share": 0.0,
+      "n_l1": 32
+    },
+    {
+      "quipu_id": "QU0122",
+      "score": 0.0792,
+      "block_share": 0.0,
+      "n_l1": 7
+    },
+    {
+      "quipu_id": "QU0052",
+      "score": 0.0742,
+      "block_share": 0.0,
+      "n_l1": 11
+    },
+    {
+      "quipu_id": "QU0553",
+      "score": 0.072,
+      "block_share": 0.0,
+      "n_l1": 30
+    },
+    {
+      "quipu_id": "QU0304",
+      "score": 0.0647,
+      "block_share": 0.0,
+      "n_l1": 14
+    },
+    {
+      "quipu_id": "QU0340",
+      "score": 0.0612,
+      "block_share": 0.0,
+      "n_l1": 9
+    },
+    {
+      "quipu_id": "QU0092",
+      "score": 0.059,
+      "block_share": 0.0,
+      "n_l1": 6
+    },
+    {
+      "quipu_id": "QU0205",
+      "score": 0.0562,
+      "block_share": 0.0,
+      "n_l1": 8
+    },
+    {
+      "quipu_id": "QU0261",
+      "score": 0.0557,
+      "block_share": 0.0,
+      "n_l1": 7
+    },
+    {
+      "quipu_id": "QU0203",
+      "score": 0.0548,
+      "block_share": 0.0,
+      "n_l1": 7
+    },
+    {
+      "quipu_id": "QU0194",
+      "score": 0.0534,
+      "block_share": 0.0,
+      "n_l1": 6
+    },
+    {
+      "quipu_id": "QU0016",
+      "score": 0.0531,
+      "block_share": 0.0,
+      "n_l1": 7
+    },
+    {
+      "quipu_id": "QU0509",
+      "score": 0.0531,
+      "block_share": 0.0,
+      "n_l1": 6
+    },
+    {
+      "quipu_id": "QU0307",
+      "score": 0.0528,
+      "block_share": 0.0,
+      "n_l1": 6
+    },
+    {
+      "quipu_id": "QU0259",
+      "score": 0.0525,
+      "block_share": 0.0,
+      "n_l1": 7
+    },
+    {
+      "quipu_id": "QU0466",
+      "score": 0.0482,
+      "block_share": 0.0,
+      "n_l1": 7
+    },
+    {
+      "quipu_id": "QU0302",
+      "score": 0.0462,
+      "block_share": 0.0,
+      "n_l1": 11
+    },
+    {
+      "quipu_id": "QU0075",
+      "score": 0.0451,
+      "block_share": 0.0,
+      "n_l1": 10
+    },
+    {
+      "quipu_id": "QU0216",
+      "score": 0.0411,
+      "block_share": 0.0,
+      "n_l1": 12
+    },
+    {
+      "quipu_id": "QU0577",
+      "score": 0.0409,
+      "block_share": 0.0,
+      "n_l1": 60
+    },
+    {
+      "quipu_id": "QU0513",
+      "score": 0.0407,
+      "block_share": 0.0,
+      "n_l1": 8
+    },
+    {
+      "quipu_id": "QU0482",
+      "score": 0.0394,
+      "block_share": 0.0,
+      "n_l1": 12
+    },
+    {
+      "quipu_id": "QU0556",
+      "score": 0.0394,
+      "block_share": 0.0,
+      "n_l1": 53
+    },
+    {
+      "quipu_id": "QU0289",
+      "score": 0.0387,
+      "block_share": 0.0,
+      "n_l1": 6
+    },
+    {
+      "quipu_id": "QU0095",
+      "score": 0.0382,
+      "block_share": 0.0,
+      "n_l1": 42
+    },
+    {
+      "quipu_id": "QU0023",
+      "score": 0.038,
+      "block_share": 0.0,
+      "n_l1": 7
+    },
+    {
+      "quipu_id": "QU0301",
+      "score": 0.0375,
+      "block_share": 0.0,
+      "n_l1": 12
+    },
+    {
+      "quipu_id": "QU0248",
+      "score": 0.0364,
+      "block_share": 0.0,
+      "n_l1": 13
+    },
+    {
+      "quipu_id": "QU0398",
+      "score": 0.0359,
+      "block_share": 0.0,
+      "n_l1": 6
+    },
+    {
+      "quipu_id": "QU0359",
+      "score": 0.0357,
+      "block_share": 0.0,
+      "n_l1": 5
+    },
+    {
+      "quipu_id": "QU0330",
+      "score": 0.0353,
+      "block_share": 0.0,
+      "n_l1": 7
+    },
+    {
+      "quipu_id": "QU0066",
+      "score": 0.0348,
+      "block_share": 0.0,
+      "n_l1": 8
+    },
+    {
+      "quipu_id": "QU0237",
+      "score": 0.0347,
+      "block_share": 0.0,
+      "n_l1": 6
+    },
+    {
+      "quipu_id": "QU0328",
+      "score": 0.0343,
+      "block_share": 0.0,
+      "n_l1": 7
+    },
+    {
+      "quipu_id": "QU0074",
+      "score": 0.034,
+      "block_share": 0.0,
+      "n_l1": 7
+    },
+    {
+      "quipu_id": "QU0530",
+      "score": 0.0326,
+      "block_share": 0.0,
+      "n_l1": 12
+    },
+    {
+      "quipu_id": "QU0144",
+      "score": 0.0325,
+      "block_share": 0.0,
+      "n_l1": 11
+    },
+    {
+      "quipu_id": "QU0083",
+      "score": 0.0318,
+      "block_share": 0.0,
+      "n_l1": 25
+    },
+    {
+      "quipu_id": "QU0268",
+      "score": 0.0316,
+      "block_share": 0.0,
+      "n_l1": 76
+    },
+    {
+      "quipu_id": "QU0019",
+      "score": 0.028,
+      "block_share": 0.0,
+      "n_l1": 9
+    },
+    {
+      "quipu_id": "QU0003",
+      "score": 0.0278,
+      "block_share": 0.0,
+      "n_l1": 7
+    },
+    {
+      "quipu_id": "QU0130",
+      "score": 0.0277,
+      "block_share": 0.0,
+      "n_l1": 7
+    },
+    {
+      "quipu_id": "QU0523",
+      "score": 0.026,
+      "block_share": 0.0,
+      "n_l1": 8
+    },
+    {
+      "quipu_id": "QU0396",
+      "score": 0.0251,
+      "block_share": 0.0,
+      "n_l1": 7
+    },
+    {
+      "quipu_id": "QU0002",
+      "score": 0.025,
+      "block_share": 0.0,
+      "n_l1": 7
+    },
+    {
+      "quipu_id": "QU0532",
+      "score": 0.024,
+      "block_share": 0.0,
+      "n_l1": 9
+    },
+    {
+      "quipu_id": "QU0071",
+      "score": 0.0234,
+      "block_share": 0.0,
+      "n_l1": 8
+    },
+    {
+      "quipu_id": "QU0040",
+      "score": 0.0217,
+      "block_share": 0.0,
+      "n_l1": 9
+    },
+    {
+      "quipu_id": "QU0294",
+      "score": 0.0209,
+      "block_share": 0.0,
+      "n_l1": 26
+    },
+    {
+      "quipu_id": "QU0295",
+      "score": 0.0209,
+      "block_share": 0.0,
+      "n_l1": 26
+    },
+    {
+      "quipu_id": "QU0139",
+      "score": 0.0207,
+      "block_share": 0.0,
+      "n_l1": 6
+    },
+    {
+      "quipu_id": "QU0305",
+      "score": 0.0198,
+      "block_share": 0.0,
+      "n_l1": 6
+    },
+    {
+      "quipu_id": "QU0574",
+      "score": 0.0194,
+      "block_share": 0.0,
+      "n_l1": 33
+    },
+    {
+      "quipu_id": "QU0543",
+      "score": 0.0191,
+      "block_share": 0.0,
+      "n_l1": 17
+    },
+    {
+      "quipu_id": "QU0306",
+      "score": 0.0174,
+      "block_share": 0.0,
+      "n_l1": 44
+    },
+    {
+      "quipu_id": "QU0542",
+      "score": 0.0173,
+      "block_share": 0.0,
+      "n_l1": 55
+    },
+    {
+      "quipu_id": "QU0372",
+      "score": 0.0165,
+      "block_share": 0.0,
+      "n_l1": 7
+    },
+    {
+      "quipu_id": "QU0167",
+      "score": 0.0159,
+      "block_share": 0.0,
+      "n_l1": 6
+    },
+    {
+      "quipu_id": "QU0208",
+      "score": 0.0159,
+      "block_share": 0.0,
+      "n_l1": 5
+    },
+    {
+      "quipu_id": "QU0500",
+      "score": 0.0146,
+      "block_share": 0.0,
+      "n_l1": 5
+    },
+    {
+      "quipu_id": "QU0034",
+      "score": 0.0144,
+      "block_share": 0.0,
+      "n_l1": 12
+    },
+    {
+      "quipu_id": "QU0517",
+      "score": 0.0143,
+      "block_share": 0.0,
+      "n_l1": 5
+    },
+    {
+      "quipu_id": "QU0580",
+      "score": 0.0142,
+      "block_share": 0.0,
+      "n_l1": 89
+    },
+    {
+      "quipu_id": "QU0582",
+      "score": 0.0142,
+      "block_share": 0.0,
+      "n_l1": 160
+    },
+    {
+      "quipu_id": "QU0584",
+      "score": 0.0142,
+      "block_share": 0.0,
+      "n_l1": 120
+    },
+    {
+      "quipu_id": "QU0042",
+      "score": 0.0141,
+      "block_share": 0.0,
+      "n_l1": 16
+    },
+    {
+      "quipu_id": "QU0403",
+      "score": 0.0132,
+      "block_share": 0.0,
+      "n_l1": 12
+    },
+    {
+      "quipu_id": "QU0382",
+      "score": 0.0125,
+      "block_share": 0.0,
+      "n_l1": 24
+    },
+    {
+      "quipu_id": "QU0380",
+      "score": 0.0116,
+      "block_share": 0.0,
+      "n_l1": 5
+    },
+    {
+      "quipu_id": "QU0383",
+      "score": 0.0116,
+      "block_share": 0.0,
+      "n_l1": 5
+    },
+    {
+      "quipu_id": "QU0579",
+      "score": 0.0114,
+      "block_share": 0.0,
+      "n_l1": 18
+    },
+    {
+      "quipu_id": "QU0202",
+      "score": 0.0112,
+      "block_share": 0.0,
+      "n_l1": 101
+    },
+    {
+      "quipu_id": "QU0104",
+      "score": 0.0109,
+      "block_share": 0.0,
+      "n_l1": 6
+    },
+    {
+      "quipu_id": "QU0091",
+      "score": 0.0098,
+      "block_share": 0.0,
+      "n_l1": 8
+    },
+    {
+      "quipu_id": "QU0123",
+      "score": 0.0098,
+      "block_share": 0.0,
+      "n_l1": 42
+    },
+    {
+      "quipu_id": "QU0439",
+      "score": 0.0095,
+      "block_share": 0.0,
+      "n_l1": 32
+    },
+    {
+      "quipu_id": "QU0402",
+      "score": 0.0092,
+      "block_share": 0.0,
+      "n_l1": 18
+    },
+    {
+      "quipu_id": "QU0331",
+      "score": 0.0091,
+      "block_share": 0.0,
+      "n_l1": 10
+    },
+    {
+      "quipu_id": "QU0564",
+      "score": 0.0082,
+      "block_share": 0.0,
+      "n_l1": 7
+    },
+    {
+      "quipu_id": "QU0545",
+      "score": 0.0076,
+      "block_share": 0.0,
+      "n_l1": 10
+    },
+    {
+      "quipu_id": "QU0563",
+      "score": 0.007,
+      "block_share": 0.0,
+      "n_l1": 9
+    },
+    {
+      "quipu_id": "QU0321",
+      "score": 0.0062,
+      "block_share": 0.0,
+      "n_l1": 5
+    },
+    {
+      "quipu_id": "QU0581",
+      "score": 0.0026,
+      "block_share": 0.0,
+      "n_l1": 21
+    },
+    {
+      "quipu_id": "QU0578",
+      "score": 0.0,
+      "block_share": 0.0,
+      "n_l1": 57
+    },
+    {
+      "quipu_id": "QU0583",
+      "score": 0.0,
+      "block_share": 0.0,
+      "n_l1": 45
+    }
+  ],
+  "corpus_controls": {
+    "max_statistic_p": 0.5323,
+    "records_with_ge3_block_values": 1,
+    "decoy_ge3_mean": 3.165,
+    "decoy_ge3_p": 0.9801,
+    "n_decoys": 200
+  },
+  "specificity": [
+    {
+      "quipu_id": "QU0386",
+      "true_share": 0.6,
+      "decoy_mean_share": 0.0035,
+      "specificity_p": 0.005,
+      "significant_0_05": true
+    },
+    {
+      "quipu_id": "QU0458",
+      "true_share": 0.4,
+      "decoy_mean_share": 0.0,
+      "specificity_p": 0.005,
+      "significant_0_05": true
+    },
+    {
+      "quipu_id": "QU0497",
+      "true_share": 0.3,
+      "decoy_mean_share": 0.002,
+      "specificity_p": 0.005,
+      "significant_0_05": true
+    },
+    {
+      "quipu_id": "QU0078",
+      "true_share": 0.3,
+      "decoy_mean_share": 0.166,
+      "specificity_p": 0.194,
+      "significant_0_05": false
+    },
+    {
+      "quipu_id": "QU0528",
+      "true_share": 0.3,
+      "decoy_mean_share": 0.175,
+      "specificity_p": 0.2289,
+      "significant_0_05": false
+    }
+  ],
+  "conclusion": "Modelo Huánuco v0.2.0 (bloques oficiales). 560 registros evaluados. 1 tienen ≥3 valores de un bloque (media señuelos 3.2, p=0.980). Mejor block_share del corpus frente al mejor señuelo: p_max=0.532. Coincidir con el modelo no identifica ni descifra un quipu.",
+  "reading": "QU0386 supera señuelos en presencia de valores de bloque (p=0.005), pero el estadístico máximo del corpus tiene p=0.532. Interpretar con cautela."
+}

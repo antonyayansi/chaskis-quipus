@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+frontend/node_modules/
+frontend/dist/
+.DS_Store
+*.log
+.idea/
+.vscode/
+.env
+.env.local
+
+# Uso interno del equipo (no se sube al repo)
+docs/

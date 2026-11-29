@@ -1,0 +1,36 @@
+# Vista pública → http://TU_VPS:3002
+# Arranque:
+#   cp .env.example .env   # pon OPENAI_API_KEY si quieres agente LLM
+#   docker compose up -d --build
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    env_file:
+      - .env
+    environment:
+      ASSISTANT_HOST: "0.0.0.0"
+      ASSISTANT_PORT: "8008"
+      ANALYSIS_DB: /app/frontend/public/data/analysis.sqlite
+    # Opcional: corpus completo en el VPS
+    # volumes:
+    #   - /data/quipus.sqlite:/data/quipus.sqlite:ro
+    #   - /data/huanuco.sqlite:/data/huanuco.sqlite:ro
+    # environment:
+    #   CORPUS_DB: /data/quipus.sqlite
+    #   HUANUCO_DB: /data/huanuco.sqlite
+    restart: unless-stopped
+    expose:
+      - "8008"
+
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile.web
+    ports:
+      - "3002:80"
+    depends_on:
+      - api
+    restart: unless-stopped

@@ -1,0 +1,62 @@
+[
+  {
+    "quipu_id": "QU0386",
+    "n_perm": 200,
+    "seed": 1549,
+    "observed_score": 0.6173,
+    "null_mean": 0.6179,
+    "null_max": 0.7487,
+    "null_min": 0.4943,
+    "p_value": 0.5075,
+    "significant_0_05": false,
+    "interpretation": "El score no supera claramente el azar de reordenar las mismas cuerdas."
+  },
+  {
+    "quipu_id": "QU0458",
+    "n_perm": 200,
+    "seed": 1549,
+    "observed_score": 0.8078,
+    "null_mean": 0.7525,
+    "null_max": 0.8493,
+    "null_min": 0.6642,
+    "p_value": 0.0846,
+    "significant_0_05": false,
+    "interpretation": "El score no supera claramente el azar de reordenar las mismas cuerdas."
+  },
+  {
+    "quipu_id": "QU0497",
+    "n_perm": 200,
+    "seed": 1549,
+    "observed_score": 0.5886,
+    "null_mean": 0.6587,
+    "null_max": 0.7469,
+    "null_min": 0.5267,
+    "p_value": 0.9502,
+    "significant_0_05": false,
+    "interpretation": "El score no supera claramente el azar de reordenar las mismas cuerdas."
+  },
+  {
+    "quipu_id": "QU0078",
+    "n_perm": 200,
+    "seed": 1549,
+    "observed_score": 0.5882,
+    "null_mean": 0.6369,
+    "null_max": 0.6847,
+    "null_min": 0.5749,
+    "p_value": 0.9801,
+    "significant_0_05": false,
+    "interpretation": "El score no supera claramente el azar de reordenar las mismas cuerdas."
+  },
+  {
+    "quipu_id": "QU0528",
+    "n_perm": 200,
+    "seed": 1549,
+    "observed_score": 0.5817,
+    "null_mean": 0.6057,
+    "null_max": 0.6804,
+    "null_min": 0.5287,
+    "p_value": 0.791,
+    "significant_0_05": false,
+    "interpretation": "El score no supera claramente el azar de reordenar las mismas cuerdas."
+  }
+]
